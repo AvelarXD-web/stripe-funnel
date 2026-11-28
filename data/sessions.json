@@ -35,8 +35,8 @@
       "content": "Novo anúncio de Vendas|120251925756790223"
     },
     "firstSeen": 1795884322537,
-    "lastSeen": 1795884796552,
-    "currentStep": "resultado_botao_clicado",
+    "lastSeen": 1795884829512,
+    "currentStep": "etapa_3_resultado_aberto",
     "steps": {
       "vsl_2m": 1795884322581,
       "vsl_30s": 1795884322537,
@@ -46,7 +46,7 @@
       "vsl_3m": 1795884670443,
       "vsl_5m": 1795884670443,
       "vsl_cta_clicked": 1795884674819,
-      "resultado_view": 1795884676719,
+      "resultado_view": 1795884829512,
       "scroll_50": 1795884745512,
       "scroll_25": 1795884745512,
       "btn_in_view": 1795884761347,
@@ -629,14 +629,36 @@
       "content": "Novo anúncio de Vendas|120251925756790223"
     },
     "firstSeen": 1795884690913,
-    "lastSeen": 1795884750965,
-    "currentStep": "vsl_1m",
+    "lastSeen": 1795884810977,
+    "currentStep": "vsl_2m",
     "steps": {
       "form_submit": 1795884690927,
       "vsl_1m": 1795884750965,
-      "vsl_30s": 1795884750965
+      "vsl_30s": 1795884750965,
+      "vsl_2m": 1795884810977
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 60
+    "vslSecondsWatched": 120
+  },
+  {
+    "sessionId": "s_iovz0vj_mx0ng3a6",
+    "ip": "178.138***",
+    "country": "RO",
+    "city": "Bucharest",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251925756790223"
+    },
+    "firstSeen": 1795884809294,
+    "lastSeen": 1795884809294,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795884809294
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
   }
 ]
