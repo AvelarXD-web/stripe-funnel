@@ -12,16 +12,17 @@
       "content": "Novo anúncio de Vendas|120251925756790223"
     },
     "firstSeen": 1795881367776,
-    "lastSeen": 1795881492794,
-    "currentStep": "vsl_2m",
+    "lastSeen": 1795881552796,
+    "currentStep": "vsl_3m",
     "steps": {
       "vsl_start": 1795881367776,
       "vsl_30s": 1795881397742,
       "vsl_1m": 1795881432873,
-      "vsl_2m": 1795881492794
+      "vsl_2m": 1795881492794,
+      "vsl_3m": 1795881552796
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 125
+    "vslSecondsWatched": 185
   },
   {
     "sessionId": "s_y38zjm6_mx0la9et",
@@ -82,16 +83,17 @@
       "content": "Novo anúncio de Vendas|120251925756790223"
     },
     "firstSeen": 1795881437534,
-    "lastSeen": 1795881497547,
-    "currentStep": "vsl_1m",
+    "lastSeen": 1795881557559,
+    "currentStep": "vsl_2m",
     "steps": {
       "form_submit": 1795881437534,
       "vsl_start": 1795881437558,
       "vsl_30s": 1795881467597,
-      "vsl_1m": 1795881497547
+      "vsl_1m": 1795881497547,
+      "vsl_2m": 1795881557559
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 60
+    "vslSecondsWatched": 120
   },
   {
     "sessionId": "s_9qnduw5_mwz3l1bp",
@@ -110,6 +112,27 @@
     "currentStep": "etapa_1_formulario",
     "steps": {
       "form_view": 1795881522715
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_002h8xa_mx0lixlz",
+    "ip": "187.189***",
+    "country": "MX",
+    "city": "Mexico City",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251925756790223"
+    },
+    "firstSeen": 1795881582609,
+    "lastSeen": 1795881582609,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795881582609
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
