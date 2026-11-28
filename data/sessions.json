@@ -33,10 +33,10 @@
       "content": "N"
     },
     "firstSeen": 1795880230912,
-    "lastSeen": 1795880283422,
-    "currentStep": "resultado_scroll_100",
+    "lastSeen": 1795883469593,
+    "currentStep": "etapa_3_resultado_aberto",
     "steps": {
-      "resultado_view": 1795880230912,
+      "resultado_view": 1795883469593,
       "scroll_25": 1795880234866,
       "scroll_50": 1795880237508,
       "btn_in_view": 1795880273676,
@@ -316,8 +316,8 @@
       "content": "Novo anúncio de Vendas|120251925756790223"
     },
     "firstSeen": 1795882788374,
-    "lastSeen": 1795883297630,
-    "currentStep": "vsl_cta_clicado",
+    "lastSeen": 1795883470147,
+    "currentStep": "resultado_scroll_75",
     "steps": {
       "form_view": 1795882792544,
       "vsl_start": 1795882824779,
@@ -328,9 +328,13 @@
       "vsl_cta_revealed": 1795883289996,
       "vsl_7m45s": 1795883290015,
       "vsl_5m": 1795883290015,
-      "vsl_cta_clicked": 1795883297630
+      "vsl_cta_clicked": 1795883297630,
+      "scroll_25": 1795883364932,
+      "scroll_50": 1795883374047,
+      "btn_in_view": 1795883406862,
+      "scroll_75": 1795883470147
     },
-    "maxScroll": 0,
+    "maxScroll": 76,
     "vslSecondsWatched": 465
   },
   {
@@ -350,6 +354,27 @@
     "currentStep": "etapa_1_formulario",
     "steps": {
       "form_view": 1795883360453
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_47efj5j_mx0ml3bd",
+    "ip": "69.112.***",
+    "country": "US",
+    "city": "Huntington",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251925756790223"
+    },
+    "firstSeen": 1795883362892,
+    "lastSeen": 1795883362916,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795883362916
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
