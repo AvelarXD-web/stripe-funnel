@@ -81,8 +81,8 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795943883169,
-    "lastSeen": 1795945059604,
-    "currentStep": "resultado_botao_visivel_na_tela",
+    "lastSeen": 1795945080124,
+    "currentStep": "resultado_botao_clicado",
     "steps": {
       "form_view": 1795943883192,
       "form_submit": 1795944463478,
@@ -97,9 +97,12 @@
       "resultado_view": 1795944942269,
       "scroll_25": 1795944991725,
       "scroll_50": 1795945032562,
-      "btn_in_view": 1795945059604
+      "btn_in_view": 1795945059604,
+      "scroll_75": 1795945060871,
+      "scroll_100": 1795945073480,
+      "btn_clicked": 1795945080124
     },
-    "maxScroll": 51,
+    "maxScroll": 91,
     "vslSecondsWatched": 465
   },
   {
@@ -141,10 +144,63 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795945041096,
-    "lastSeen": 1795945041096,
-    "currentStep": "etapa_1_numero_enviado",
+    "lastSeen": 1795945379705,
+    "currentStep": "vsl_5m",
     "steps": {
-      "form_submit": 1795945041096
+      "form_submit": 1795945041096,
+      "vsl_start": 1795945078276,
+      "vsl_30s": 1795945108256,
+      "vsl_1m": 1795945138310,
+      "vsl_2m": 1795945198346,
+      "vsl_3m": 1795945299789,
+      "vsl_5m": 1795945379705
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 301
+  },
+  {
+    "sessionId": "s_f1ecgoh_mx1naeao",
+    "ip": "181.45.***",
+    "country": "AR",
+    "city": "Laferrere",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795945156332,
+    "lastSeen": 1795945456474,
+    "currentStep": "vsl_5m",
+    "steps": {
+      "vsl_start": 1795945156332,
+      "vsl_30s": 1795945186246,
+      "vsl_1m": 1795945216267,
+      "vsl_2m": 1795945276314,
+      "vsl_3m": 1795945336464,
+      "vsl_5m": 1795945456474
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 300
+  },
+  {
+    "sessionId": "s_t55i13z_mx1nl6mo",
+    "ip": "70.45.1***",
+    "country": "PR",
+    "city": "San Juan",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795945513044,
+    "lastSeen": 1795945513631,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795945513631
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
