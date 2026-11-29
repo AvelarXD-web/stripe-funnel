@@ -145,14 +145,20 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795964669435,
-    "lastSeen": 1795964780026,
-    "currentStep": "etapa_1_numero_enviado",
+    "lastSeen": 1795965251617,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
       "form_view": 1795964759312,
-      "form_submit": 1795964780026,
-      "vsl_30s": 1795964735345
+      "form_submit": 1795964780047,
+      "vsl_30s": 1795964810032,
+      "vsl_1m": 1795964840272,
+      "vsl_2m": 1795964900120,
+      "vsl_5m": 1795965080278,
+      "vsl_3m": 1795965080278,
+      "vsl_cta_revealed": 1795965245055,
+      "vsl_cta_clicked": 1795965251617
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 30
+    "vslSecondsWatched": 300
   }
 ]
