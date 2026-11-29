@@ -20,5 +20,26 @@
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_j0gi71s_mx23cigk",
+    "ip": "50.26.2***",
+    "country": "US",
+    "city": "Midland",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795977348652,
+    "lastSeen": 1795977348652,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795977348652
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
   }
 ]
