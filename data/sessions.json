@@ -55,8 +55,8 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795956143923,
-    "lastSeen": 1795956640041,
-    "currentStep": "vsl_cta_clicado",
+    "lastSeen": 1795956641061,
+    "currentStep": "etapa_3_resultado_aberto",
     "steps": {
       "form_view": 1795956143923,
       "form_submit": 1795956166156,
@@ -68,7 +68,8 @@
       "vsl_cta_revealed": 1795956631400,
       "vsl_7m45s": 1795956632052,
       "vsl_5m": 1795956632052,
-      "vsl_cta_clicked": 1795956640041
+      "vsl_cta_clicked": 1795956640041,
+      "resultado_view": 1795956641061
     },
     "maxScroll": 0,
     "vslSecondsWatched": 465
@@ -112,16 +113,17 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795956409651,
-    "lastSeen": 1795956610221,
-    "currentStep": "vsl_2m",
+    "lastSeen": 1795956670203,
+    "currentStep": "vsl_3m",
     "steps": {
       "form_view": 1795956409651,
       "vsl_start": 1795956490441,
       "vsl_30s": 1795956520214,
       "vsl_1m": 1795956550225,
-      "vsl_2m": 1795956610221
+      "vsl_2m": 1795956610221,
+      "vsl_3m": 1795956670203
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 120
+    "vslSecondsWatched": 180
   }
 ]
