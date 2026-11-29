@@ -1,31 +1,26 @@
 [
   {
-    "sessionId": "s_43nch0i_mx1hkdbm",
-    "ip": "98.235.***",
-    "country": "US",
-    "city": "Hummelstown",
-    "device": "iPhone (iOS)",
+    "sessionId": "s_dr098r4_mx1jljtx",
+    "ip": "37.29.1***",
+    "country": "ES",
+    "city": "Loja",
+    "device": "Android Móvel",
     "utm": {
       "source": "FB",
       "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "2|120251948648090223"
     },
-    "firstSeen": 1795935398010,
-    "lastSeen": 1795935887012,
-    "currentStep": "vsl_7m45s",
+    "firstSeen": 1795938812576,
+    "lastSeen": 1795938867419,
+    "currentStep": "vsl_30s",
     "steps": {
-      "form_view": 1795935398010,
-      "form_submit": 1795935421829,
-      "vsl_30s": 1795935451675,
-      "vsl_1m": 1795935483753,
-      "vsl_2m": 1795935555501,
-      "vsl_3m": 1795935605482,
-      "vsl_5m": 1795935801634,
-      "vsl_cta_revealed": 1795935886729,
-      "vsl_7m45s": 1795935887012
+      "form_view": 1795938812576,
+      "form_submit": 1795938837289,
+      "vsl_start": 1795938837314,
+      "vsl_30s": 1795938867419
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 465
+    "vslSecondsWatched": 30
   }
 ]
