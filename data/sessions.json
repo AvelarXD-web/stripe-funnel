@@ -95,8 +95,8 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795929389672,
-    "lastSeen": 1795929855245,
-    "currentStep": "vsl_7m45s",
+    "lastSeen": 1795929860635,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
       "vsl_start": 1795929389672,
       "vsl_30s": 1795929419708,
@@ -105,7 +105,8 @@
       "vsl_5m": 1795929690112,
       "vsl_3m": 1795929690112,
       "vsl_cta_revealed": 1795929854722,
-      "vsl_7m45s": 1795929855245
+      "vsl_7m45s": 1795929855245,
+      "vsl_cta_clicked": 1795929860635
     },
     "maxScroll": 0,
     "vslSecondsWatched": 465
@@ -148,6 +149,48 @@
     "currentStep": "etapa_1_formulario",
     "steps": {
       "form_view": 1795929506542
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_xp954ch_mx1e9q6c",
+    "ip": "97.162.***",
+    "country": "US",
+    "city": "Houston",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0bb52381dddca027532f65",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTJC0h2YQImd1xm6ZQMThjuzxS4ynGFkaWQBqziCmz5fj3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpys_uO7DXEvOjKrZuc2ONCKWxiDDDuVeTxiabvmYp1g2-w3HLKeKP3Itb3Md_aem_AGFjFrjY_ZdQ7_Z0PDUarQ::"
+    },
+    "firstSeen": 1795929861893,
+    "lastSeen": 1795929861893,
+    "currentStep": "etapa_3_resultado_aberto",
+    "steps": {
+      "resultado_view": 1795929861893
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_278sbmw_mx1eaf62",
+    "ip": "152.231***",
+    "country": "NI",
+    "city": "Managua",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795929894753,
+    "lastSeen": 1795929894753,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795929894753
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
