@@ -27,5 +27,28 @@
     },
     "maxScroll": 0,
     "vslSecondsWatched": 465
+  },
+  {
+    "sessionId": "s_2x4a7we_mx24sjb0",
+    "ip": "172.56.***",
+    "country": "US",
+    "city": "Birmingham",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795974563821,
+    "lastSeen": 1795974623785,
+    "currentStep": "vsl_1m",
+    "steps": {
+      "vsl_start": 1795974563821,
+      "vsl_30s": 1795974593813,
+      "vsl_1m": 1795974623785
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 60
   }
 ]
