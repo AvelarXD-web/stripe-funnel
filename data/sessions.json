@@ -1,30 +1,9 @@
 [
   {
-    "sessionId": "s_n5rubk2_mx19qm9c",
-    "ip": "57.141.***",
+    "sessionId": "s_izjcszj_mx19qlxg",
+    "ip": "173.252***",
     "country": "US",
-    "city": "Dallas",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FB",
-      "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP+%28TODAS%29%5D+-+%5BDESATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D+%E2%80%94+C%C3%B3pia|120251948652700223",
-      "medium": "Novo",
-      "content": null
-    },
-    "firstSeen": 1795922252681,
-    "lastSeen": 1795922252681,
-    "currentStep": "etapa_1_formulario",
-    "steps": {
-      "form_view": 1795922252681
-    },
-    "maxScroll": 0,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_6jd3tkk_mx19qmvz",
-    "ip": "35.176.***",
-    "country": "GB",
-    "city": "London",
+    "city": "Fort Worth",
     "device": "iPhone (iOS)",
     "utm": {
       "source": "FB",
@@ -32,58 +11,11 @@
       "medium": "Novo",
       "content": null
     },
-    "firstSeen": 1795922252816,
-    "lastSeen": 1795922252943,
+    "firstSeen": 1795922252327,
+    "lastSeen": 1795922252327,
     "currentStep": "etapa_1_formulario",
     "steps": {
-      "form_view": 1795922252943
-    },
-    "maxScroll": 0,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_18khp6k_mx10f0w3",
-    "ip": "189.223***",
-    "country": "MX",
-    "city": "Tijuana",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FBjLj6b0a5fa2452c56ce87e90f15",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
-      "content": "N"
-    },
-    "firstSeen": 1795906595663,
-    "lastSeen": 1795906690582,
-    "currentStep": "resultado_scroll_75",
-    "steps": {
-      "resultado_view": 1795906595663,
-      "scroll_25": 1795906649513,
-      "scroll_50": 1795906658190,
-      "btn_in_view": 1795906689547,
-      "scroll_75": 1795906690582
-    },
-    "maxScroll": 78,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_zququ7s_mx19qm7j",
-    "ip": "66.220.***",
-    "country": "US",
-    "city": "Prineville",
-    "device": "Mac",
-    "utm": {
-      "source": "FB",
-      "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP+%28TODAS%29%5D+-+%5BDESATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D+%E2%80%94+C%C3%B3pia|120251948652700223",
-      "medium": "Novo",
-      "content": null
-    },
-    "firstSeen": 1795922266544,
-    "lastSeen": 1795922267693,
-    "currentStep": "etapa_3_resultado_aberto",
-    "steps": {
-      "vsl_cta_clicked": 1795922266837,
-      "resultado_view": 1795922267693
+      "form_view": 1795922252327
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
@@ -100,12 +32,11 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
       "content": "2|120251948652710223"
     },
-    "firstSeen": 1795922684105,
-    "lastSeen": 1795922689836,
-    "currentStep": "etapa_2_vsl_iniciada",
+    "firstSeen": 1795922689823,
+    "lastSeen": 1795922689823,
+    "currentStep": "etapa_1_numero_enviado",
     "steps": {
-      "form_view": 1795922684143,
-      "vsl_start": 1795922689836
+      "form_submit": 1795922689823
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
@@ -122,29 +53,56 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
       "content": "2|120251948652710223"
     },
-    "firstSeen": 1795923178342,
-    "lastSeen": 1795923945425,
-    "currentStep": "vsl_3m",
+    "firstSeen": 1795923192303,
+    "lastSeen": 1795924229382,
+    "currentStep": "vsl_7m45s",
     "steps": {
-      "form_view": 1795923754007,
-      "form_submit": 1795923761446,
-      "vsl_start": 1795923761473,
-      "vsl_30s": 1795923794325,
-      "vsl_1m": 1795923824363,
-      "vsl_2m": 1795923884393,
-      "vsl_3m": 1795923945425,
-      "vsl_5m": 1795923494348,
-      "vsl_cta_revealed": 1795923657563,
-      "vsl_7m45s": 1795923659444,
-      "vsl_cta_clicked": 1795923660163,
-      "resultado_view": 1795923661918,
-      "scroll_50": 1795923701231,
-      "scroll_25": 1795923701231,
-      "btn_in_view": 1795923714557,
-      "scroll_75": 1795923716267,
-      "scroll_100": 1795923726515
+      "form_submit": 1795923761448,
+      "vsl_30s": 1795923794358,
+      "vsl_1m": 1795923824337,
+      "vsl_2m": 1795923884395,
+      "vsl_3m": 1795923945461,
+      "vsl_5m": 1795924064526,
+      "vsl_7m45s": 1795924229382,
+      "vsl_cta_clicked": 1795923660156,
+      "resultado_view": 1795923661935,
+      "scroll_25": 1795923681743,
+      "scroll_50": 1795923701233,
+      "btn_in_view": 1795923714541,
+      "scroll_100": 1795923726522,
+      "scroll_75": 1795923726522,
+      "form_view": 1795923753987,
+      "vsl_start": 1795923761466,
+      "vsl_cta_revealed": 1795924226489
     },
     "maxScroll": 90,
     "vslSecondsWatched": 467
+  },
+  {
+    "sessionId": "s_gggig62_mx1armtm",
+    "ip": "67.11.6***",
+    "country": "US",
+    "city": "Austin",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795923978905,
+    "lastSeen": 1795924206234,
+    "currentStep": "vsl_3m",
+    "steps": {
+      "form_view": 1795923979041,
+      "form_submit": 1795924025909,
+      "vsl_start": 1795924025930,
+      "vsl_30s": 1795924055936,
+      "vsl_1m": 1795924085987,
+      "vsl_2m": 1795924146106,
+      "vsl_3m": 1795924206234
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 180
   }
 ]
