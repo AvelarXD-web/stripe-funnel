@@ -11,14 +11,39 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "2|120251948648090223"
     },
-    "firstSeen": 1795933242104,
-    "lastSeen": 1795933320563,
+    "firstSeen": 1795933242121,
+    "lastSeen": 1795933410481,
+    "currentStep": "vsl_2m",
+    "steps": {
+      "form_view": 1795933242121,
+      "form_submit": 1795933290517,
+      "vsl_start": 1795933290535,
+      "vsl_30s": 1795933320541,
+      "vsl_1m": 1795933350486,
+      "vsl_2m": 1795933410481
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 120
+  },
+  {
+    "sessionId": "s_oqomvnp_mx1gc57d",
+    "ip": "201.165***",
+    "country": "MX",
+    "city": "San Cristóbal de las Casas",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795933349343,
+    "lastSeen": 1795933413269,
     "currentStep": "vsl_30s",
     "steps": {
-      "form_view": 1795933242104,
-      "form_submit": 1795933290515,
-      "vsl_start": 1795933290531,
-      "vsl_30s": 1795933320563
+      "form_submit": 1795933349343,
+      "vsl_start": 1795933383279,
+      "vsl_30s": 1795933413269
     },
     "maxScroll": 0,
     "vslSecondsWatched": 30
