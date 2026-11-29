@@ -11,13 +11,12 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "2|120251948648090223"
     },
-    "firstSeen": 1795976783620,
-    "lastSeen": 1795976849325,
-    "currentStep": "etapa_2_vsl_iniciada",
+    "firstSeen": 1795977314367,
+    "lastSeen": 1795977319018,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
-      "form_view": 1795976783620,
-      "form_submit": 1795976849300,
-      "vsl_start": 1795976849325
+      "vsl_cta_revealed": 1795977314367,
+      "vsl_cta_clicked": 1795977319018
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
