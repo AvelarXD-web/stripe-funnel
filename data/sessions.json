@@ -1,58 +1,5 @@
 [
   {
-    "sessionId": "s_2lmakm0_mx1xfcdw",
-    "ip": "24.173.***",
-    "country": "US",
-    "city": "San Antonio",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
-      "content": "2|120251948652710223"
-    },
-    "firstSeen": 1795963118948,
-    "lastSeen": 1795963223270,
-    "currentStep": "resultado_scroll_75",
-    "steps": {
-      "vsl_cta_revealed": 1795963118948,
-      "vsl_cta_clicked": 1795963124311,
-      "resultado_view": 1795963125838,
-      "scroll_25": 1795963196837,
-      "scroll_50": 1795963218609,
-      "btn_in_view": 1795963222043,
-      "scroll_75": 1795963223270
-    },
-    "maxScroll": 77,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_xqc3tzk_mx1xf0g9",
-    "ip": "154.59.***",
-    "country": "DO",
-    "city": "Santo Domingo Oeste",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
-      "content": "2|120251948652710223"
-    },
-    "firstSeen": 1795962597774,
-    "lastSeen": 1795962638643,
-    "currentStep": "resultado_botao_clicado",
-    "steps": {
-      "vsl_cta_revealed": 1795962597774,
-      "scroll_100": 1795962632209,
-      "scroll_25": 1795962632209,
-      "scroll_50": 1795962632209,
-      "scroll_75": 1795962632209,
-      "btn_clicked": 1795962638643
-    },
-    "maxScroll": 97,
-    "vslSecondsWatched": 0
-  },
-  {
     "sessionId": "s_ku1x8jw_mx1y2vya",
     "ip": "90.168.***",
     "country": "ES",
@@ -64,16 +11,18 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
       "content": "2|120251948652710223"
     },
-    "firstSeen": 1795963145561,
-    "lastSeen": 1795963205540,
-    "currentStep": "vsl_1m",
+    "firstSeen": 1795963145585,
+    "lastSeen": 1795963325653,
+    "currentStep": "vsl_3m",
     "steps": {
-      "form_submit": 1795963145561,
-      "vsl_30s": 1795963175528,
-      "vsl_1m": 1795963205540
+      "vsl_start": 1795963145585,
+      "vsl_30s": 1795963175563,
+      "vsl_1m": 1795963205553,
+      "vsl_2m": 1795963265595,
+      "vsl_3m": 1795963325653
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 60
+    "vslSecondsWatched": 180
   },
   {
     "sessionId": "s_1bluq12_mx1y3zie",
@@ -87,13 +36,39 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
       "content": "2|120251948652710223"
     },
-    "firstSeen": 1795963186477,
-    "lastSeen": 1795963186477,
+    "firstSeen": 1795963186518,
+    "lastSeen": 1795963186518,
     "currentStep": "etapa_1_formulario",
     "steps": {
-      "form_view": 1795963186477
+      "form_view": 1795963186518
     },
     "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_2lmakm0_mx1xfcdw",
+    "ip": "24.173.***",
+    "country": "US",
+    "city": "San Antonio",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223::IwZXh0bgNhZW0BMABwZG9mAWFkaWQBqziCmzl9j3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxY8eMhaPDeTXm1KRSY86qj6vD5Ua5tXwcP-8jY1lw69BvJM4oFEhJS8SMoH_aem_jFlv4qCXKYdvJmfnn9PhIw::"
+    },
+    "firstSeen": 1795963196808,
+    "lastSeen": 1795963261844,
+    "currentStep": "resultado_botao_clicado",
+    "steps": {
+      "scroll_25": 1795963196808,
+      "scroll_50": 1795963218597,
+      "btn_in_view": 1795963222064,
+      "scroll_75": 1795963223263,
+      "scroll_100": 1795963226641,
+      "btn_clicked": 1795963261844
+    },
+    "maxScroll": 90,
     "vslSecondsWatched": 0
   }
 ]
