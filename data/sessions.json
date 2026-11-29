@@ -123,8 +123,8 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795923178342,
-    "lastSeen": 1795924248613,
-    "currentStep": "resultado_scroll_25",
+    "lastSeen": 1795924261766,
+    "currentStep": "resultado_botao_visivel_na_tela",
     "steps": {
       "form_view": 1795923754007,
       "form_submit": 1795923761446,
@@ -138,9 +138,9 @@
       "vsl_7m45s": 1795924229361,
       "vsl_cta_clicked": 1795924231697,
       "resultado_view": 1795924233527,
-      "scroll_50": 1795923701231,
+      "scroll_50": 1795924254900,
       "scroll_25": 1795924248613,
-      "btn_in_view": 1795923714557,
+      "btn_in_view": 1795924261766,
       "scroll_75": 1795923716267,
       "scroll_100": 1795923726515
     },
@@ -160,17 +160,39 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795924025924,
-    "lastSeen": 1795924206232,
-    "currentStep": "vsl_3m",
+    "lastSeen": 1795924326460,
+    "currentStep": "vsl_5m",
     "steps": {
       "form_submit": 1795924025924,
       "vsl_start": 1795924025948,
       "vsl_30s": 1795924055933,
       "vsl_1m": 1795924085982,
       "vsl_2m": 1795924146109,
-      "vsl_3m": 1795924206232
+      "vsl_3m": 1795924206232,
+      "vsl_5m": 1795924326460
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 180
+    "vslSecondsWatched": 300
+  },
+  {
+    "sessionId": "s_mljeuiq_mx1b1tar",
+    "ip": "38.52.1***",
+    "country": "VE",
+    "city": "Porlamar",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795924454180,
+    "lastSeen": 1795924454180,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795924454180
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
   }
 ]
