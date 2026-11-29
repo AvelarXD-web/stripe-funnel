@@ -196,16 +196,43 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795927361582,
-    "lastSeen": 1795927442831,
-    "currentStep": "vsl_1m",
+    "lastSeen": 1795927682988,
+    "currentStep": "vsl_5m",
     "steps": {
       "form_view": 1795927361582,
       "form_submit": 1795927370928,
       "vsl_start": 1795927382819,
       "vsl_30s": 1795927412837,
-      "vsl_1m": 1795927442831
+      "vsl_1m": 1795927442831,
+      "vsl_2m": 1795927502833,
+      "vsl_3m": 1795927562833,
+      "vsl_5m": 1795927682988
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 60
+    "vslSecondsWatched": 300
+  },
+  {
+    "sessionId": "s_92jawqw_mx1cu90n",
+    "ip": "70.45.8***",
+    "country": "PR",
+    "city": "Juana Díaz",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795927460233,
+    "lastSeen": 1795927653162,
+    "currentStep": "vsl_30s",
+    "steps": {
+      "form_view": 1795927460233,
+      "form_submit": 1795927513667,
+      "vsl_start": 1795927623168,
+      "vsl_30s": 1795927653162
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 30
   }
 ]
