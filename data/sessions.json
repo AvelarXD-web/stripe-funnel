@@ -12,14 +12,17 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795935397896,
-    "lastSeen": 1795935451638,
-    "currentStep": "vsl_30s",
+    "lastSeen": 1795935605463,
+    "currentStep": "vsl_3m",
     "steps": {
       "form_view": 1795935397896,
       "vsl_start": 1795935421832,
-      "vsl_30s": 1795935451638
+      "vsl_30s": 1795935451638,
+      "vsl_2m": 1795935555552,
+      "vsl_1m": 1795935555552,
+      "vsl_3m": 1795935605463
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 30
+    "vslSecondsWatched": 183
   }
 ]
