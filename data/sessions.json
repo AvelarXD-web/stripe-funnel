@@ -1,5 +1,55 @@
 [
   {
+    "sessionId": "s_ymlz0yc_mx1bfyp6",
+    "ip": "38.248.***",
+    "country": "VE",
+    "city": "Guanare",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0ba1f3229450a3ae240bd7",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTKfdR5FzZaW0_oJ1r0DUlLFhHFds2FkaWQBqziCmzl9j3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9jEGhk6wmUu1PN24bt_lYmyCe3wqunEpdIrCqTU8_7dCI0Hve_V_BfalYK2_aem_eFVCWTCQvZMlEy8ijbqcTg::"
+    },
+    "firstSeen": 1795925114041,
+    "lastSeen": 1795925640608,
+    "currentStep": "vsl_30s",
+    "steps": {
+      "resultado_view": 1795925114041,
+      "scroll_25": 1795925139464,
+      "scroll_50": 1795925147056,
+      "btn_in_view": 1795925150043,
+      "scroll_75": 1795925150566,
+      "scroll_100": 1795925153344,
+      "vsl_30s": 1795925640608
+    },
+    "maxScroll": 91,
+    "vslSecondsWatched": 30
+  },
+  {
+    "sessionId": "s_ufkp22j_mx1bn3rp",
+    "ip": "138.84.***",
+    "country": "MX",
+    "city": "Mexico City",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795925447293,
+    "lastSeen": 1795925501294,
+    "currentStep": "etapa_2_vsl_iniciada",
+    "steps": {
+      "form_view": 1795925447293,
+      "form_submit": 1795925501281,
+      "vsl_start": 1795925501294
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
     "sessionId": "s_mljeuiq_mx1b1tar",
     "ip": "38.52.1***",
     "country": "VE",
@@ -67,55 +117,6 @@
     "currentStep": "etapa_1_formulario",
     "steps": {
       "form_view": 1795925108542
-    },
-    "maxScroll": 0,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_ymlz0yc_mx1bfyp6",
-    "ip": "38.248.***",
-    "country": "VE",
-    "city": "Guanare",
-    "device": "iPhone (iOS)",
-    "utm": {
-      "source": "FBjLj6b0ba1f3229450a3ae240bd7",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
-      "content": "2|120251948652710223::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTKfdR5FzZaW0_oJ1r0DUlLFhHFds2FkaWQBqziCmzl9j3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9jEGhk6wmUu1PN24bt_lYmyCe3wqunEpdIrCqTU8_7dCI0Hve_V_BfalYK2_aem_eFVCWTCQvZMlEy8ijbqcTg::"
-    },
-    "firstSeen": 1795925114041,
-    "lastSeen": 1795925153344,
-    "currentStep": "resultado_scroll_100",
-    "steps": {
-      "resultado_view": 1795925114041,
-      "scroll_25": 1795925139464,
-      "scroll_50": 1795925147056,
-      "btn_in_view": 1795925150043,
-      "scroll_75": 1795925150566,
-      "scroll_100": 1795925153344
-    },
-    "maxScroll": 91,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_ufkp22j_mx1bn3rp",
-    "ip": "138.84.***",
-    "country": "MX",
-    "city": "Mexico City",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
-      "content": "2|120251948652710223"
-    },
-    "firstSeen": 1795925447293,
-    "lastSeen": 1795925501294,
-    "currentStep": "etapa_2_vsl_iniciada",
-    "steps": {
-      "form_view": 1795925447293,
-      "form_submit": 1795925501281,
-      "vsl_start": 1795925501294
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
