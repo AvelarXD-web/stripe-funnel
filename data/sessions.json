@@ -160,8 +160,8 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795924025924,
-    "lastSeen": 1795924326460,
-    "currentStep": "vsl_5m",
+    "lastSeen": 1795924496913,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
       "form_submit": 1795924025924,
       "vsl_start": 1795924025948,
@@ -169,10 +169,13 @@
       "vsl_1m": 1795924085982,
       "vsl_2m": 1795924146109,
       "vsl_3m": 1795924206232,
-      "vsl_5m": 1795924326460
+      "vsl_5m": 1795924326460,
+      "vsl_cta_revealed": 1795924490924,
+      "vsl_7m45s": 1795924491793,
+      "vsl_cta_clicked": 1795924496913
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 300
+    "vslSecondsWatched": 465
   },
   {
     "sessionId": "s_mljeuiq_mx1b1tar",
@@ -193,6 +196,50 @@
       "form_view": 1795924454180
     },
     "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_mh8m74f_mx1b1z7x",
+    "ip": "38.248.***",
+    "country": "VE",
+    "city": "Guanare",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795924461530,
+    "lastSeen": 1795924461712,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795924461712
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_qq6zhv1_mx1b2ra5",
+    "ip": "67.11.6***",
+    "country": "US",
+    "city": "Austin",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0ba013920349f69c00062a",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223::IwZXh0bgNhZW0BMABwZG9mAWZkaWQWUTKkWzVH_gjNRNxQjFhF9rAd2ZpEImFkaWQBqziCmzl9j3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9p3Oj59h8qpNjgZcaP-0egDi_ao8ZiL9mk7YofFx6qDp0f9znxmGLwujsoSQ_aem_VCSGG09A21IU0TIlsMP9lQ::"
+    },
+    "firstSeen": 1795924497934,
+    "lastSeen": 1795924542557,
+    "currentStep": "resultado_scroll_50",
+    "steps": {
+      "resultado_view": 1795924498011,
+      "scroll_25": 1795924532998,
+      "scroll_50": 1795924542557
+    },
+    "maxScroll": 51,
     "vslSecondsWatched": 0
   }
 ]
