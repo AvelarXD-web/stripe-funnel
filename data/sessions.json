@@ -12,13 +12,16 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795977314367,
-    "lastSeen": 1795977319018,
-    "currentStep": "vsl_cta_clicado",
+    "lastSeen": 1795977390186,
+    "currentStep": "resultado_scroll_75",
     "steps": {
       "vsl_cta_revealed": 1795977314367,
-      "vsl_cta_clicked": 1795977319018
+      "vsl_cta_clicked": 1795977319018,
+      "scroll_25": 1795977356572,
+      "scroll_50": 1795977362209,
+      "scroll_75": 1795977390186
     },
-    "maxScroll": 0,
+    "maxScroll": 78,
     "vslSecondsWatched": 0
   },
   {
