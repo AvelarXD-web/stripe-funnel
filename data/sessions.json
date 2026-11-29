@@ -1,9 +1,9 @@
 [
   {
     "sessionId": "s_43nch0i_mx1hkdbm",
-    "ip": "174.219***",
+    "ip": "98.235.***",
     "country": "US",
-    "city": "New Castle",
+    "city": "Hummelstown",
     "device": "iPhone (iOS)",
     "utm": {
       "source": "FB",
@@ -11,18 +11,21 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "2|120251948648090223"
     },
-    "firstSeen": 1795935397896,
-    "lastSeen": 1795935605463,
-    "currentStep": "vsl_3m",
+    "firstSeen": 1795935398010,
+    "lastSeen": 1795935887012,
+    "currentStep": "vsl_7m45s",
     "steps": {
-      "form_view": 1795935397896,
-      "vsl_start": 1795935421832,
-      "vsl_30s": 1795935451638,
-      "vsl_2m": 1795935555552,
-      "vsl_1m": 1795935555552,
-      "vsl_3m": 1795935605463
+      "form_view": 1795935398010,
+      "form_submit": 1795935421829,
+      "vsl_30s": 1795935451675,
+      "vsl_1m": 1795935483753,
+      "vsl_2m": 1795935555501,
+      "vsl_3m": 1795935605482,
+      "vsl_5m": 1795935801634,
+      "vsl_cta_revealed": 1795935886729,
+      "vsl_7m45s": 1795935887012
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 183
+    "vslSecondsWatched": 465
   }
 ]
