@@ -11,20 +11,22 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
       "content": "2|120251948652710223"
     },
-    "firstSeen": 1795962597778,
-    "lastSeen": 1795962607856,
-    "currentStep": "vsl_cta_clicado",
+    "firstSeen": 1795962597854,
+    "lastSeen": 1795962630922,
+    "currentStep": "resultado_scroll_50",
     "steps": {
-      "vsl_cta_revealed": 1795962597778,
-      "vsl_7m45s": 1795962597836,
-      "vsl_30s": 1795962597836,
-      "vsl_1m": 1795962597836,
-      "vsl_2m": 1795962597836,
-      "vsl_3m": 1795962597836,
-      "vsl_5m": 1795962597836,
-      "vsl_cta_clicked": 1795962607856
+      "vsl_7m45s": 1795962597854,
+      "vsl_30s": 1795962597854,
+      "vsl_1m": 1795962597854,
+      "vsl_2m": 1795962597854,
+      "vsl_3m": 1795962597854,
+      "vsl_5m": 1795962597854,
+      "vsl_cta_clicked": 1795962607831,
+      "resultado_view": 1795962609967,
+      "scroll_25": 1795962629745,
+      "scroll_50": 1795962630922
     },
-    "maxScroll": 0,
+    "maxScroll": 51,
     "vslSecondsWatched": 465
   }
 ]
