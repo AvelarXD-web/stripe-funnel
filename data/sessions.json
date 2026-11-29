@@ -159,16 +159,18 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795945542041,
-    "lastSeen": 1795945662143,
-    "currentStep": "vsl_2m",
+    "lastSeen": 1795945842426,
+    "currentStep": "vsl_5m",
     "steps": {
       "vsl_start": 1795945542041,
       "vsl_1m": 1795945602109,
       "vsl_30s": 1795945602109,
-      "vsl_2m": 1795945662143
+      "vsl_2m": 1795945662143,
+      "vsl_3m": 1795945722204,
+      "vsl_5m": 1795945842426
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 120
+    "vslSecondsWatched": 300
   },
   {
     "sessionId": "s_ef2xo8x_mx1nnmh2",
@@ -183,13 +185,39 @@
       "content": "2|120251948648090223::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTKmPTiO1gWUUCMrfsfg6K0GDGcrdmFkaWQBqziCmz5fj3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8Edi46svMIRCHZP_CLqQBOS0QHufuOkYZRROE2gTnErIjTBC4aEw3OA-JzBQ_aem_Y57YuxsWmtn5avyx5m3_VA::"
     },
     "firstSeen": 1795945626870,
-    "lastSeen": 1795945660923,
-    "currentStep": "resultado_scroll_25",
+    "lastSeen": 1795945690906,
+    "currentStep": "resultado_botao_visivel_na_tela",
     "steps": {
       "resultado_view": 1795945626870,
-      "scroll_25": 1795945660923
+      "scroll_25": 1795945660923,
+      "scroll_50": 1795945675902,
+      "btn_in_view": 1795945690906
     },
-    "maxScroll": 25,
+    "maxScroll": 50,
     "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_8lggyaq_mx1ntbca",
+    "ip": "70.45.1***",
+    "country": "PR",
+    "city": "San Juan",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223"
+    },
+    "firstSeen": 1795945892405,
+    "lastSeen": 1795945939410,
+    "currentStep": "vsl_30s",
+    "steps": {
+      "form_view": 1795945892405,
+      "form_submit": 1795945909394,
+      "vsl_start": 1795945909411,
+      "vsl_30s": 1795945939410
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 30
   }
 ]
