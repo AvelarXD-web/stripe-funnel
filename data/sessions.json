@@ -171,8 +171,8 @@
       "content": "2|120251948652710223"
     },
     "firstSeen": 1795924642495,
-    "lastSeen": 1795925107336,
-    "currentStep": "vsl_cta_liberado",
+    "lastSeen": 1795925112840,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
       "form_submit": 1795924642517,
       "vsl_30s": 1795924672316,
@@ -180,9 +180,54 @@
       "vsl_2m": 1795924762385,
       "vsl_3m": 1795924822445,
       "vsl_5m": 1795924946482,
-      "vsl_cta_revealed": 1795925107336
+      "vsl_cta_revealed": 1795925107336,
+      "vsl_7m45s": 1795925111363,
+      "vsl_cta_clicked": 1795925112840
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 303
+    "vslSecondsWatched": 469
+  },
+  {
+    "sessionId": "s_ip17uhq_mx1bfuby",
+    "ip": "172.56.***",
+    "country": "US",
+    "city": "Los Angeles",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795925108545,
+    "lastSeen": 1795925108545,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1795925108545
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_ymlz0yc_mx1bfyp6",
+    "ip": "38.248.***",
+    "country": "VE",
+    "city": "Guanare",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0ba1f3229450a3ae240bd7",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [DESATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251948652700223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251948652720223",
+      "content": "2|120251948652710223::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTKfdR5FzZaW0_oJ1r0DUlLFhHFds2FkaWQBqziCmzl9j3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9jEGhk6wmUu1PN24bt_lYmyCe3wqunEpdIrCqTU8_7dCI0Hve_V_BfalYK2_aem_eFVCWTCQvZMlEy8ijbqcTg::"
+    },
+    "firstSeen": 1795925114038,
+    "lastSeen": 1795925139481,
+    "currentStep": "resultado_scroll_25",
+    "steps": {
+      "resultado_view": 1795925114038,
+      "scroll_25": 1795925139481
+    },
+    "maxScroll": 25,
+    "vslSecondsWatched": 0
   }
 ]
