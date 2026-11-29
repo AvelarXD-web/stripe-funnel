@@ -69,12 +69,14 @@
       "content": "2|120251948648090223"
     },
     "firstSeen": 1795946575982,
-    "lastSeen": 1795946575982,
-    "currentStep": "etapa_1_formulario",
+    "lastSeen": 1795946767038,
+    "currentStep": "vsl_30s",
     "steps": {
-      "form_view": 1795946575982
+      "form_view": 1795946576048,
+      "form_submit": 1795946737029,
+      "vsl_30s": 1795946767038
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 0
+    "vslSecondsWatched": 30
   }
 ]
