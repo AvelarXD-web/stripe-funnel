@@ -1,5 +1,154 @@
 [
   {
+    "sessionId": "s_2mubiiv_mx276hdp",
+    "ip": "186.159***",
+    "country": "CR",
+    "city": "Paraíso",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795978420047,
+    "lastSeen": 1795978487399,
+    "currentStep": "vsl_30s",
+    "steps": {
+      "form_view": 1795978420047,
+      "form_submit": 1795978432306,
+      "vsl_start": 1795978432331,
+      "vsl_30s": 1795978487399
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 54
+  },
+  {
+    "sessionId": "s_n7ocdno_mx278155",
+    "ip": "187.184***",
+    "country": "MX",
+    "city": "Campeche",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795978491680,
+    "lastSeen": 1795978995758,
+    "currentStep": "resultado_scroll_100",
+    "steps": {
+      "form_view": 1795978491680,
+      "vsl_start": 1795978500354,
+      "vsl_cta_revealed": 1795978965378,
+      "vsl_7m45s": 1795978965879,
+      "vsl_30s": 1795978965879,
+      "vsl_1m": 1795978965879,
+      "vsl_2m": 1795978965879,
+      "vsl_3m": 1795978965879,
+      "vsl_5m": 1795978965879,
+      "vsl_cta_clicked": 1795978967502,
+      "resultado_view": 1795978968683,
+      "scroll_25": 1795978987199,
+      "btn_in_view": 1795978993690,
+      "scroll_75": 1795978995386,
+      "scroll_50": 1795978995386,
+      "scroll_100": 1795978995758
+    },
+    "maxScroll": 90,
+    "vslSecondsWatched": 465
+  },
+  {
+    "sessionId": "s_9qnduw5_mwz3l1bp",
+    "ip": "177.124***",
+    "country": "BR",
+    "city": "Camboriú",
+    "device": "Mac",
+    "utm": {
+      "source": null,
+      "campaign": null,
+      "medium": null,
+      "content": null
+    },
+    "firstSeen": 1795978776191,
+    "lastSeen": 1795978956160,
+    "currentStep": "vsl_3m",
+    "steps": {
+      "form_submit": 1795978776191,
+      "vsl_30s": 1795978806174,
+      "vsl_1m": 1795978836164,
+      "vsl_2m": 1795978896175,
+      "vsl_3m": 1795978956160
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 180
+  },
+  {
+    "sessionId": "s_qk7y8v2_mx27hvs1",
+    "ip": "186.77.***",
+    "country": "NI",
+    "city": "Managua",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795978952432,
+    "lastSeen": 1795979478229,
+    "currentStep": "resultado_botao_clicado",
+    "steps": {
+      "form_view": 1795978952432,
+      "form_submit": 1795978958507,
+      "vsl_start": 1795978990677,
+      "vsl_30s": 1795979020687,
+      "vsl_1m": 1795979050674,
+      "vsl_2m": 1795979110702,
+      "vsl_3m": 1795979170732,
+      "vsl_5m": 1795979290697,
+      "vsl_cta_revealed": 1795979455700,
+      "vsl_7m45s": 1795979455720,
+      "vsl_cta_clicked": 1795979460038,
+      "scroll_25": 1795979469559,
+      "scroll_50": 1795979471854,
+      "btn_in_view": 1795979472966,
+      "scroll_75": 1795979474166,
+      "scroll_100": 1795979474974,
+      "btn_clicked": 1795979478229
+    },
+    "maxScroll": 91,
+    "vslSecondsWatched": 465
+  },
+  {
+    "sessionId": "s_3l16ha1_mx26odxc",
+    "ip": "141.224***",
+    "country": "NL",
+    "city": "Vlissingen",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "2|120251948648090223"
+    },
+    "firstSeen": 1795978966431,
+    "lastSeen": 1795978966452,
+    "currentStep": "vsl_cta_liberado",
+    "steps": {
+      "vsl_7m45s": 1795978966431,
+      "vsl_30s": 1795978966431,
+      "vsl_1m": 1795978966431,
+      "vsl_2m": 1795978966431,
+      "vsl_3m": 1795978966431,
+      "vsl_5m": 1795978966431,
+      "vsl_cta_revealed": 1795978966452
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 1315
+  },
+  {
     "sessionId": "s_qeymngy_mx27suqf",
     "ip": "69.105.***",
     "country": "US",
@@ -11,15 +160,19 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "2|120251948648090223"
     },
-    "firstSeen": 1795979511796,
-    "lastSeen": 1795979541732,
-    "currentStep": "vsl_30s",
+    "firstSeen": 1795979463133,
+    "lastSeen": 1795979691989,
+    "currentStep": "vsl_3m",
     "steps": {
-      "form_submit": 1795979511796,
-      "vsl_30s": 1795979541732
+      "form_view": 1795979463133,
+      "vsl_start": 1795979511725,
+      "vsl_30s": 1795979541724,
+      "vsl_1m": 1795979571745,
+      "vsl_2m": 1795979631859,
+      "vsl_3m": 1795979691989
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 30
+    "vslSecondsWatched": 180
   },
   {
     "sessionId": "s_t5cqnm9_mx27tji2",
@@ -33,14 +186,19 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "2|120251948648090223"
     },
-    "firstSeen": 1795979532896,
-    "lastSeen": 1795979562951,
-    "currentStep": "vsl_1m",
+    "firstSeen": 1795979502976,
+    "lastSeen": 1795979803349,
+    "currentStep": "vsl_5m",
     "steps": {
-      "vsl_30s": 1795979532896,
-      "vsl_1m": 1795979562951
+      "form_submit": 1795979502976,
+      "vsl_start": 1795979503479,
+      "vsl_30s": 1795979532889,
+      "vsl_1m": 1795979562926,
+      "vsl_2m": 1795979623036,
+      "vsl_3m": 1795979683131,
+      "vsl_5m": 1795979803349
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 60
+    "vslSecondsWatched": 300
   }
 ]
