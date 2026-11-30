@@ -143,8 +143,8 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011054279,
-    "lastSeen": 1796011259597,
-    "currentStep": "vsl_3m",
+    "lastSeen": 1796011379832,
+    "currentStep": "vsl_5m",
     "steps": {
       "form_view": 1796011054279,
       "form_submit": 1796011079271,
@@ -152,10 +152,11 @@
       "vsl_30s": 1796011109298,
       "vsl_1m": 1796011139351,
       "vsl_2m": 1796011199456,
-      "vsl_3m": 1796011259597
+      "vsl_3m": 1796011259597,
+      "vsl_5m": 1796011379832
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 180
+    "vslSecondsWatched": 300
   },
   {
     "sessionId": "s_c4uyyh0_mx2qofbs",
@@ -170,17 +171,18 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011169446,
-    "lastSeen": 1796011322548,
-    "currentStep": "vsl_1m",
+    "lastSeen": 1796011382545,
+    "currentStep": "vsl_2m",
     "steps": {
       "form_view": 1796011169446,
       "form_submit": 1796011262512,
       "vsl_start": 1796011262557,
       "vsl_30s": 1796011292566,
-      "vsl_1m": 1796011322548
+      "vsl_1m": 1796011322548,
+      "vsl_2m": 1796011382545
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 60
+    "vslSecondsWatched": 120
   },
   {
     "sessionId": "s_x3f8d4k_mx2qr4u9",
@@ -195,15 +197,16 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011295528,
-    "lastSeen": 1796011363548,
-    "currentStep": "etapa_2_vsl_iniciada",
+    "lastSeen": 1796011393535,
+    "currentStep": "vsl_30s",
     "steps": {
       "form_view": 1796011295545,
       "form_submit": 1796011363523,
-      "vsl_start": 1796011363548
+      "vsl_start": 1796011363548,
+      "vsl_30s": 1796011393535
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 0
+    "vslSecondsWatched": 30
   },
   {
     "sessionId": "s_fmnsi4o_mx2qrzlr",
@@ -218,12 +221,14 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011357095,
-    "lastSeen": 1796011357095,
-    "currentStep": "etapa_1_numero_enviado",
+    "lastSeen": 1796011417131,
+    "currentStep": "vsl_1m",
     "steps": {
-      "form_submit": 1796011357095
+      "form_submit": 1796011357095,
+      "vsl_1m": 1796011417131,
+      "vsl_30s": 1796011417131
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 0
+    "vslSecondsWatched": 60
   }
 ]
