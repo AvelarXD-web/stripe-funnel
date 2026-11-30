@@ -1,6 +1,6 @@
 [
   {
-    "sessionId": "s_g7dcy8t_mx3skejh",
+    "sessionId": "s_2tk3e27_mx3skeir",
     "ip": "57.141.***",
     "country": "US",
     "city": "Dallas",
@@ -11,11 +11,11 @@
       "medium": "Novo+conjunto+de+an%C3%BAncios%2",
       "content": null
     },
-    "firstSeen": 1796074807973,
-    "lastSeen": 1796074807973,
+    "firstSeen": 1796074807764,
+    "lastSeen": 1796074807764,
     "currentStep": "etapa_1_formulario",
     "steps": {
-      "form_view": 1796074807973
+      "form_view": 1796074807764
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
