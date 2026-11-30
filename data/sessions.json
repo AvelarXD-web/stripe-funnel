@@ -1,5 +1,59 @@
 [
   {
+    "sessionId": "s_imlk1nc_mx37b7cy",
+    "ip": "190.166***",
+    "country": "DO",
+    "city": "Santo Domingo",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796039105875,
+    "lastSeen": 1796039593274,
+    "currentStep": "vsl_7m45s",
+    "steps": {
+      "form_view": 1796039105875,
+      "form_submit": 1796039127868,
+      "vsl_start": 1796039127885,
+      "vsl_1m": 1796039187945,
+      "vsl_30s": 1796039187945,
+      "vsl_2m": 1796039247986,
+      "vsl_3m": 1796039308036,
+      "vsl_5m": 1796039428132,
+      "vsl_cta_revealed": 1796039592941,
+      "vsl_7m45s": 1796039593274
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 465
+  },
+  {
+    "sessionId": "s_2cqkhkj_mx37bawv",
+    "ip": "166.114***",
+    "country": "BO",
+    "city": "El Torno",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796039190840,
+    "lastSeen": 1796039310850,
+    "currentStep": "vsl_3m",
+    "steps": {
+      "vsl_1m": 1796039190881,
+      "vsl_30s": 1796039190840,
+      "vsl_2m": 1796039250839,
+      "vsl_3m": 1796039310850
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 180
+  },
+  {
     "sessionId": "s_8zl73b4_mx36s1ms",
     "ip": "104.138***",
     "country": "US",
@@ -77,57 +131,25 @@
     "vslSecondsWatched": 0
   },
   {
-    "sessionId": "s_imlk1nc_mx37b7cy",
+    "sessionId": "s_se53agg_mx37ltjo",
     "ip": "190.166***",
     "country": "DO",
     "city": "Santo Domingo",
     "device": "iPhone (iOS)",
     "utm": {
-      "source": "FB",
+      "source": "FBjLj6b0d61c8cf334b44a2eed1bf",
       "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
-      "content": "Novo anúncio de Vendas|120251956402260223"
+      "content": "Novo anúncio de Vendas|120251956402260223::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTMaYV7NZe4-9oqsgnJopXC_ZND25GFkaWQBqziEabBMb3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR887UxdO8rkWSZ7kqxf5tD38615HCbScsxrzIRjrIte9g5tiYXc-uT71Ar4nQ_aem_qiLVjqv4oiRbBu7jnUK8JA::"
     },
-    "firstSeen": 1796039105875,
-    "lastSeen": 1796039593274,
-    "currentStep": "vsl_7m45s",
+    "firstSeen": 1796039601231,
+    "lastSeen": 1796039614816,
+    "currentStep": "resultado_scroll_25",
     "steps": {
-      "form_view": 1796039105875,
-      "form_submit": 1796039127868,
-      "vsl_start": 1796039127885,
-      "vsl_1m": 1796039187945,
-      "vsl_30s": 1796039187945,
-      "vsl_2m": 1796039247986,
-      "vsl_3m": 1796039308036,
-      "vsl_5m": 1796039428132,
-      "vsl_cta_revealed": 1796039592941,
-      "vsl_7m45s": 1796039593274
+      "resultado_view": 1796039601231,
+      "scroll_25": 1796039614816
     },
-    "maxScroll": 0,
-    "vslSecondsWatched": 465
-  },
-  {
-    "sessionId": "s_2cqkhkj_mx37bawv",
-    "ip": "166.114***",
-    "country": "BO",
-    "city": "El Torno",
-    "device": "iPhone (iOS)",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
-      "content": "Novo anúncio de Vendas|120251956402260223"
-    },
-    "firstSeen": 1796039190840,
-    "lastSeen": 1796039310850,
-    "currentStep": "vsl_3m",
-    "steps": {
-      "vsl_1m": 1796039190881,
-      "vsl_30s": 1796039190840,
-      "vsl_2m": 1796039250839,
-      "vsl_3m": 1796039310850
-    },
-    "maxScroll": 0,
-    "vslSecondsWatched": 180
+    "maxScroll": 25,
+    "vslSecondsWatched": 0
   }
 ]
