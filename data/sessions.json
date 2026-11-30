@@ -11,26 +11,30 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
-    "firstSeen": 1796026558978,
-    "lastSeen": 1796027229366,
-    "currentStep": "resultado_scroll_75",
+    "firstSeen": 1796026558954,
+    "lastSeen": 1796027267469,
+    "currentStep": "resultado_botao_visivel_na_tela",
     "steps": {
-      "form_view": 1796026558978,
-      "form_submit": 1796026581339,
-      "vsl_30s": 1796026611534,
-      "vsl_1m": 1796026641432,
-      "vsl_2m": 1796026701448,
-      "vsl_3m": 1796026761415,
-      "vsl_5m": 1796026881447,
-      "vsl_7m45s": 1796027046417,
-      "vsl_cta_revealed": 1796027046444,
-      "vsl_cta_clicked": 1796027050069,
-      "resultado_view": 1796027053197,
-      "scroll_25": 1796027118637,
-      "scroll_50": 1796027141673,
-      "scroll_75": 1796027229366
+      "form_view": 1796026558954,
+      "form_submit": 1796026581363,
+      "vsl_start": 1796026581600,
+      "vsl_30s": 1796026611508,
+      "vsl_1m": 1796026641448,
+      "vsl_2m": 1796026701429,
+      "vsl_3m": 1796026761450,
+      "vsl_5m": 1796026881451,
+      "vsl_7m45s": 1796027046405,
+      "vsl_cta_revealed": 1796027046418,
+      "vsl_cta_clicked": 1796027050072,
+      "resultado_view": 1796027267410,
+      "scroll_25": 1796027118652,
+      "scroll_50": 1796027141666,
+      "scroll_75": 1796027229356,
+      "scroll_100": 1796027247825,
+      "btn_clicked": 1796027253180,
+      "btn_in_view": 1796027267469
     },
-    "maxScroll": 76,
+    "maxScroll": 92,
     "vslSecondsWatched": 465
   },
   {
@@ -45,11 +49,11 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
-    "firstSeen": 1796026722516,
-    "lastSeen": 1796026722516,
+    "firstSeen": 1796026722480,
+    "lastSeen": 1796026722480,
     "currentStep": "etapa_1_formulario",
     "steps": {
-      "form_view": 1796026722516
+      "form_view": 1796026722480
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
@@ -66,13 +70,13 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
-    "firstSeen": 1796027184009,
-    "lastSeen": 1796027246256,
+    "firstSeen": 1796027184007,
+    "lastSeen": 1796027246258,
     "currentStep": "vsl_30s",
     "steps": {
-      "form_view": 1796027184009,
-      "form_submit": 1796027216239,
-      "vsl_30s": 1796027246256
+      "form_view": 1796027184007,
+      "vsl_start": 1796027216251,
+      "vsl_30s": 1796027246258
     },
     "maxScroll": 0,
     "vslSecondsWatched": 30
