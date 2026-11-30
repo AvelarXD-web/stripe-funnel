@@ -1,5 +1,29 @@
 [
   {
+    "sessionId": "s_t4zx2gr_mx2pccg1",
+    "ip": "154.218***",
+    "country": "VE",
+    "city": "Maracaibo",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796008926790,
+    "lastSeen": 1796008967719,
+    "currentStep": "vsl_30s",
+    "steps": {
+      "form_view": 1796008926790,
+      "vsl_start": 1796008937667,
+      "form_submit": 1796008937829,
+      "vsl_30s": 1796008967719
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 30
+  },
+  {
     "sessionId": "s_glew4pa_mx28id6o",
     "ip": "172.58.***",
     "country": "US",
