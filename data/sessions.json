@@ -11,14 +11,65 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
-    "firstSeen": 1796011908082,
-    "lastSeen": 1796011938024,
-    "currentStep": "vsl_30s",
+    "firstSeen": 1796011908086,
+    "lastSeen": 1796012028072,
+    "currentStep": "vsl_2m",
     "steps": {
-      "form_submit": 1796011908082,
-      "vsl_30s": 1796011938024
+      "vsl_start": 1796011908086,
+      "vsl_30s": 1796011938019,
+      "vsl_1m": 1796011967876,
+      "vsl_2m": 1796012028072
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 30
+    "vslSecondsWatched": 120
+  },
+  {
+    "sessionId": "s_c4uyyh0_mx2qofbs",
+    "ip": "45.228.***",
+    "country": "EC",
+    "city": "Guayaquil",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FBjLj6b0cf4a23feb28eb742e33f0",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223::IwZXh0bgNhZW0BMABwZG9mBWFkaWQBqziEabBMb3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5HsbVP0DXu-gHK4xb9cEhQbP48eX4l8k00KRZPObXxOsKTbLi8dX3pplmnt_aem_5Qlu8-WtnsJUVMwSkw1ZnQ::"
+    },
+    "firstSeen": 1796011912256,
+    "lastSeen": 1796011928582,
+    "currentStep": "resultado_botao_clicado",
+    "steps": {
+      "scroll_100": 1796011912256,
+      "scroll_25": 1796011912256,
+      "scroll_50": 1796011912256,
+      "scroll_75": 1796011912256,
+      "btn_clicked": 1796011928582
+    },
+    "maxScroll": 90,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_x3f8d4k_mx2qr4u9",
+    "ip": "190.149***",
+    "country": "GT",
+    "city": "Río Hondo",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FBjLj6b0cf521f73f2d26e7515556",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223::IwZXh0bgNhZW0BMABwZG9mBWFkaWQBqziEabBMb3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-lV8YHfodoekGJ2mrc392ng5HT-N56N2Q3Akuasra_b097hErCqiMSO_y54_aem_BxstcA7upTyN0OcGBONiTQ::"
+    },
+    "firstSeen": 1796011945725,
+    "lastSeen": 1796012078447,
+    "currentStep": "resultado_scroll_75",
+    "steps": {
+      "scroll_25": 1796011945725,
+      "scroll_50": 1796011955749,
+      "btn_in_view": 1796012072736,
+      "scroll_75": 1796012078447
+    },
+    "maxScroll": 75,
+    "vslSecondsWatched": 0
   }
 ]
