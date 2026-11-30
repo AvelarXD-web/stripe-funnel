@@ -117,12 +117,35 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011054288,
-    "lastSeen": 1796011079287,
-    "currentStep": "etapa_2_vsl_iniciada",
+    "lastSeen": 1796011139358,
+    "currentStep": "vsl_1m",
     "steps": {
       "form_view": 1796011054288,
       "form_submit": 1796011079271,
-      "vsl_start": 1796011079287
+      "vsl_start": 1796011079287,
+      "vsl_30s": 1796011109283,
+      "vsl_1m": 1796011139358
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 60
+  },
+  {
+    "sessionId": "s_c4uyyh0_mx2qofbs",
+    "ip": "45.228.***",
+    "country": "EC",
+    "city": "Guayaquil",
+    "device": "Android Móvel",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796011169432,
+    "lastSeen": 1796011169432,
+    "currentStep": "etapa_1_formulario",
+    "steps": {
+      "form_view": 1796011169432
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
