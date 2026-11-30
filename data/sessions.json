@@ -69,8 +69,8 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796027184009,
-    "lastSeen": 1796027884324,
-    "currentStep": "resultado_botao_visivel_na_tela",
+    "lastSeen": 1796028005495,
+    "currentStep": "resultado_botao_clicado",
     "steps": {
       "form_view": 1796027184009,
       "form_submit": 1796027216239,
@@ -83,9 +83,13 @@
       "vsl_cta_clicked": 1796027703546,
       "resultado_view": 1796027704841,
       "scroll_25": 1796027826362,
-      "btn_in_view": 1796027884324
+      "btn_in_view": 1796027884324,
+      "scroll_75": 1796027901199,
+      "scroll_50": 1796027901199,
+      "scroll_100": 1796027949608,
+      "btn_clicked": 1796028005495
     },
-    "maxScroll": 25,
+    "maxScroll": 92,
     "vslSecondsWatched": 465
   },
   {
@@ -101,8 +105,8 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796027674075,
-    "lastSeen": 1796027878492,
-    "currentStep": "vsl_3m",
+    "lastSeen": 1796027998555,
+    "currentStep": "vsl_5m",
     "steps": {
       "form_view": 1796027674075,
       "form_submit": 1796027698323,
@@ -110,9 +114,34 @@
       "vsl_30s": 1796027728312,
       "vsl_1m": 1796027758346,
       "vsl_2m": 1796027818457,
-      "vsl_3m": 1796027878492
+      "vsl_3m": 1796027878492,
+      "vsl_5m": 1796027998555
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 180
+    "vslSecondsWatched": 300
+  },
+  {
+    "sessionId": "s_3nuxtje_mx30qcet",
+    "ip": "172.59.***",
+    "country": "PR",
+    "city": "San Juan",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796028054936,
+    "lastSeen": 1796028093343,
+    "currentStep": "vsl_30s",
+    "steps": {
+      "form_view": 1796028054936,
+      "form_submit": 1796028063319,
+      "vsl_start": 1796028063343,
+      "vsl_30s": 1796028093343
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 30
   }
 ]
