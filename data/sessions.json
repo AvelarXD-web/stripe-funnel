@@ -11,19 +11,41 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223::IwZXh0bgNhZW0BMABwZG9mAWFkaWQBqziEabBMb3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3ZK-YyDyFcS5Cw50scFamt-_BRy1esbCOZVAai-pf_TGF-quF4lPRjVTZTD_aem_g9PsjVJynMIbEVXoRYfQPA::"
     },
-    "firstSeen": 1796015925702,
-    "lastSeen": 1796015942432,
-    "currentStep": "resultado_botao_visivel_na_tela",
+    "firstSeen": 1796015942647,
+    "lastSeen": 1796016128981,
+    "currentStep": "resultado_scroll_100",
     "steps": {
-      "scroll_50": 1796015925702,
-      "scroll_25": 1796015925702,
-      "scroll_75": 1796015925702,
-      "scroll_100": 1796015925702,
-      "btn_clicked": 1796015938264,
-      "resultado_view": 1796015942394,
-      "btn_in_view": 1796015942432
+      "scroll_75": 1796015942647,
+      "scroll_25": 1796015942647,
+      "scroll_50": 1796015942647,
+      "scroll_100": 1796016128981
     },
-    "maxScroll": 100,
+    "maxScroll": 93,
     "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_i03k630_mx2tmtv3",
+    "ip": "99.140.***",
+    "country": "US",
+    "city": "Dallas",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796016133620,
+    "lastSeen": 1796016318500,
+    "currentStep": "vsl_2m",
+    "steps": {
+      "form_view": 1796016133693,
+      "form_submit": 1796016198406,
+      "vsl_30s": 1796016228427,
+      "vsl_1m": 1796016258414,
+      "vsl_2m": 1796016318500
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 120
   }
 ]
