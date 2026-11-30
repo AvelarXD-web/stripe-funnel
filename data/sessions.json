@@ -123,8 +123,8 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011054288,
-    "lastSeen": 1796011379823,
-    "currentStep": "vsl_5m",
+    "lastSeen": 1796011544332,
+    "currentStep": "vsl_cta_liberado",
     "steps": {
       "form_view": 1796011054288,
       "form_submit": 1796011079271,
@@ -133,7 +133,8 @@
       "vsl_1m": 1796011139358,
       "vsl_2m": 1796011199463,
       "vsl_3m": 1796011259587,
-      "vsl_5m": 1796011379823
+      "vsl_5m": 1796011379823,
+      "vsl_cta_revealed": 1796011544332
     },
     "maxScroll": 0,
     "vslSecondsWatched": 300
@@ -204,16 +205,38 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011363512,
-    "lastSeen": 1796011483567,
-    "currentStep": "vsl_2m",
+    "lastSeen": 1796011543550,
+    "currentStep": "vsl_3m",
     "steps": {
       "form_submit": 1796011363512,
       "vsl_start": 1796011363550,
       "vsl_30s": 1796011393527,
       "vsl_1m": 1796011423519,
-      "vsl_2m": 1796011483567
+      "vsl_2m": 1796011483567,
+      "vsl_3m": 1796011543550
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 120
+    "vslSecondsWatched": 180
+  },
+  {
+    "sessionId": "s_22qpd3p_mx2qvfpe",
+    "ip": "173.40.***",
+    "country": "US",
+    "city": "Worcester",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0cf2283feb28eb742db230",
+      "campaign": "[What]",
+      "medium": null,
+      "content": null
+    },
+    "firstSeen": 1796011496361,
+    "lastSeen": 1796011496361,
+    "currentStep": "etapa_3_resultado_aberto",
+    "steps": {
+      "resultado_view": 1796011496361
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
   }
 ]
