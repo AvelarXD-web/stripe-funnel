@@ -1,9 +1,9 @@
 [
   {
-    "sessionId": "s_f6zqblm_mx2x9dk4",
-    "ip": "186.94.***",
-    "country": "VE",
-    "city": "Maracay",
+    "sessionId": "s_qy4exhc_mx2zu9at",
+    "ip": "181.237***",
+    "country": "CO",
+    "city": "Neiva",
     "device": "Android Móvel",
     "utm": {
       "source": "FB",
@@ -11,49 +11,15 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
-    "firstSeen": 1796022225979,
-    "lastSeen": 1796022225979,
-    "currentStep": "etapa_1_formulario",
+    "firstSeen": 1796026558954,
+    "lastSeen": 1796026581600,
+    "currentStep": "etapa_2_vsl_iniciada",
     "steps": {
-      "form_view": 1796022225979
+      "form_view": 1796026558954,
+      "form_submit": 1796026581363,
+      "vsl_start": 1796026581600
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_eficefr_mx2xfxo0",
-    "ip": "201.187***",
-    "country": "CL",
-    "city": "Ancud",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
-      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
-      "content": "Novo anúncio de Vendas|120251956402260223"
-    },
-    "firstSeen": 1796022545728,
-    "lastSeen": 1796023118854,
-    "currentStep": "resultado_scroll_100",
-    "steps": {
-      "form_submit": 1796022545728,
-      "vsl_start": 1796022545760,
-      "vsl_30s": 1796022575851,
-      "vsl_1m": 1796022605814,
-      "vsl_2m": 1796022665879,
-      "vsl_3m": 1796022725848,
-      "vsl_5m": 1796022845857,
-      "vsl_cta_revealed": 1796023010829,
-      "vsl_7m45s": 1796023010912,
-      "vsl_cta_clicked": 1796023015653,
-      "resultado_view": 1796023018216,
-      "scroll_25": 1796023094368,
-      "scroll_50": 1796023105154,
-      "btn_in_view": 1796023107258,
-      "scroll_75": 1796023116962,
-      "scroll_100": 1796023118854
-    },
-    "maxScroll": 90,
-    "vslSecondsWatched": 465
   }
 ]
