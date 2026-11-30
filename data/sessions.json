@@ -11,15 +11,41 @@
       "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
-    "firstSeen": 1796038073075,
-    "lastSeen": 1796038168836,
-    "currentStep": "resultado_scroll_50",
+    "firstSeen": 1796037638014,
+    "lastSeen": 1796038269782,
+    "currentStep": "resultado_botao_clicado",
     "steps": {
-      "vsl_cta_revealed": 1796038073075,
-      "scroll_25": 1796038158198,
-      "scroll_50": 1796038168836
+      "vsl_30s": 1796037638014,
+      "vsl_1m": 1796037668005,
+      "vsl_2m": 1796037727979,
+      "vsl_3m": 1796037812693,
+      "vsl_5m": 1796037908016,
+      "vsl_cta_revealed": 1796038073031,
+      "vsl_7m45s": 1796038073059,
+      "btn_clicked": 1796038269782
     },
-    "maxScroll": 50,
+    "maxScroll": 0,
+    "vslSecondsWatched": 465
+  },
+  {
+    "sessionId": "s_8zl73b4_mx36s1ms",
+    "ip": "104.138***",
+    "country": "US",
+    "city": "Myrtle Beach",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223"
+    },
+    "firstSeen": 1796038262481,
+    "lastSeen": 1796038262481,
+    "currentStep": "etapa_2_vsl_iniciada",
+    "steps": {
+      "vsl_start": 1796038262481
+    },
+    "maxScroll": 0,
     "vslSecondsWatched": 0
   }
 ]
