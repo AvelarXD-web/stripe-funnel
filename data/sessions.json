@@ -292,12 +292,16 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796014675963,
-    "lastSeen": 1796014675963,
-    "currentStep": "etapa_1_formulario",
+    "lastSeen": 1796014756755,
+    "currentStep": "vsl_1m",
     "steps": {
-      "form_view": 1796014675963
+      "form_view": 1796014675963,
+      "form_submit": 1796014678463,
+      "vsl_start": 1796014696727,
+      "vsl_30s": 1796014726745,
+      "vsl_1m": 1796014756755
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 0
+    "vslSecondsWatched": 60
   }
 ]
