@@ -12,15 +12,16 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796033670939,
-    "lastSeen": 1796034009372,
-    "currentStep": "vsl_cta_liberado",
+    "lastSeen": 1796034010926,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
       "vsl_2m": 1796033670939,
       "vsl_30s": 1796033670939,
       "vsl_1m": 1796033670939,
       "vsl_3m": 1796033772981,
       "vsl_5m": 1796033845827,
-      "vsl_cta_revealed": 1796034009372
+      "vsl_cta_revealed": 1796034009372,
+      "vsl_cta_clicked": 1796034010926
     },
     "maxScroll": 0,
     "vslSecondsWatched": 300
@@ -38,8 +39,8 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796033714983,
-    "lastSeen": 1796034006302,
-    "currentStep": "vsl_cta_clicado",
+    "lastSeen": 1796034062138,
+    "currentStep": "resultado_botao_visivel_na_tela",
     "steps": {
       "vsl_3m": 1796033714983,
       "vsl_30s": 1796033714983,
@@ -47,9 +48,12 @@
       "vsl_2m": 1796033714983,
       "vsl_5m": 1796033834937,
       "vsl_7m45s": 1796033999931,
-      "vsl_cta_clicked": 1796034006302
+      "vsl_cta_clicked": 1796034006302,
+      "scroll_25": 1796034027297,
+      "scroll_50": 1796034057030,
+      "btn_in_view": 1796034062138
     },
-    "maxScroll": 0,
+    "maxScroll": 52,
     "vslSecondsWatched": 465
   },
   {
@@ -65,16 +69,40 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796033828712,
-    "lastSeen": 1796033965416,
-    "currentStep": "vsl_2m",
+    "lastSeen": 1796034039805,
+    "currentStep": "vsl_3m",
     "steps": {
       "form_view": 1796033828712,
       "vsl_30s": 1796033913755,
       "vsl_start": 1796033913775,
       "vsl_2m": 1796033965416,
-      "vsl_1m": 1796033965416
+      "vsl_1m": 1796033965416,
+      "vsl_3m": 1796034039805
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 120
+    "vslSecondsWatched": 180
+  },
+  {
+    "sessionId": "s_hhh8aqi_mx34a0sc",
+    "ip": "154.218***",
+    "country": "VE",
+    "city": "Maracaibo",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0d4bfcdf27d062f377a1f1",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTMpbzk1rIcM4xi8rJ3JWTfqrsqGImFkaWQBqziEabBMb3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp0m4MxsKYM2EtjWjvQcc9NtVSxJqf1cZjguc9dgQRFOiGexbzSz0YjX2w-E2_aem_0GjmDxV02E7r-j_Fbur-mA::"
+    },
+    "firstSeen": 1796034011855,
+    "lastSeen": 1796034057205,
+    "currentStep": "resultado_scroll_50",
+    "steps": {
+      "resultado_view": 1796034011877,
+      "scroll_25": 1796034044628,
+      "scroll_50": 1796034057205
+    },
+    "maxScroll": 51,
+    "vslSecondsWatched": 0
   }
 ]
