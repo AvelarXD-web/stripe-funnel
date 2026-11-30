@@ -269,8 +269,8 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796011887845,
-    "lastSeen": 1796012373058,
-    "currentStep": "vsl_cta_liberado",
+    "lastSeen": 1796012376797,
+    "currentStep": "vsl_cta_clicado",
     "steps": {
       "form_view": 1796011887986,
       "form_submit": 1796011908018,
@@ -279,10 +279,12 @@
       "vsl_1m": 1796012208218,
       "vsl_2m": 1796012208218,
       "vsl_3m": 1796012208218,
-      "vsl_cta_revealed": 1796012373058
+      "vsl_cta_revealed": 1796012373058,
+      "vsl_7m45s": 1796012373349,
+      "vsl_cta_clicked": 1796012376797
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 300
+    "vslSecondsWatched": 465
   },
   {
     "sessionId": "s_9fs5c24_mx2omd36",
@@ -325,16 +327,38 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796012214816,
-    "lastSeen": 1796012362823,
-    "currentStep": "vsl_2m",
+    "lastSeen": 1796012422806,
+    "currentStep": "vsl_3m",
     "steps": {
       "form_view": 1796012217651,
       "form_submit": 1796012242779,
       "vsl_30s": 1796012272799,
       "vsl_1m": 1796012302811,
-      "vsl_2m": 1796012362823
+      "vsl_2m": 1796012362823,
+      "vsl_3m": 1796012422806
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 120
+    "vslSecondsWatched": 180
+  },
+  {
+    "sessionId": "s_dhebzxb_mx2rebq5",
+    "ip": "190.153***",
+    "country": "VE",
+    "city": "Caracas",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FBjLj6b0cf7781245912448a0da85",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251925756800223",
+      "medium": "Novo conjunto de anúncios de Vendas|120251925756810223",
+      "content": "Novo anúncio de Vendas|120251956402260223::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTN_gPppSEKc16xgnuaCa52XrvXo6WFkaWQBqziEabBMb3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpy3hZEUQfm_fIAhQcu225_5OVxeOpIA5_saYnJZWAq0jchn67pUZw6lImQFL_aem_XZTAnz8iC19MU5pG6aYmkA::"
+    },
+    "firstSeen": 1796012377647,
+    "lastSeen": 1796012377647,
+    "currentStep": "etapa_3_resultado_aberto",
+    "steps": {
+      "resultado_view": 1796012377647
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
   }
 ]
