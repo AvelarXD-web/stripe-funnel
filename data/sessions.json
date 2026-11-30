@@ -38,14 +38,37 @@
       "content": "Novo anúncio de Vendas|120251956402260223"
     },
     "firstSeen": 1796038211998,
-    "lastSeen": 1796038292473,
-    "currentStep": "vsl_30s",
+    "lastSeen": 1796038382571,
+    "currentStep": "vsl_2m",
     "steps": {
       "form_view": 1796038211998,
       "form_submit": 1796038262455,
-      "vsl_30s": 1796038292473
+      "vsl_30s": 1796038292473,
+      "vsl_1m": 1796038322497,
+      "vsl_2m": 1796038382571
     },
     "maxScroll": 0,
-    "vslSecondsWatched": 30
+    "vslSecondsWatched": 120
+  },
+  {
+    "sessionId": "s_xcxeq27_mwxpg4i2",
+    "ip": "177.124***",
+    "country": "BR",
+    "city": "Camboriú",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": null,
+      "campaign": null,
+      "medium": null,
+      "content": null
+    },
+    "firstSeen": 1796038422641,
+    "lastSeen": 1796038422641,
+    "currentStep": "etapa_3_resultado_aberto",
+    "steps": {
+      "resultado_view": 1796038422641
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
   }
 ]
