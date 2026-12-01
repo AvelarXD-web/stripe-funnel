@@ -14184,8 +14184,8 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796136379344,
-      "lastSeen": 1796137492815,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796137494523,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796136384157,
         "form_submit": 1796136400844,
@@ -14197,7 +14197,8 @@
         "vsl_5m": 1796136700973,
         "vsl_7m45s": 1796136866802,
         "vsl_cta_revealed": 1796136866006,
-        "vsl_cta_clicked": 1796137492790
+        "vsl_cta_clicked": 1796137492790,
+        "resultado_view": 1796137494523
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
