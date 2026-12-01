@@ -14184,7 +14184,7 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796136379344,
-      "lastSeen": 1796136866802,
+      "lastSeen": 1796136866855,
       "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796136384157,
@@ -14200,6 +14200,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
+    },
+    {
+      "sessionId": "s_3326nqy_mx4tkdgz",
+      "ip": "200.229.6***",
+      "ipHash": "c2f71bf709dc5599",
+      "country": "CR",
+      "city": "San José",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP ] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251361252060291",
+        "medium": "Novo conjunto de anúncios de Vendas|120251361252070291",
+        "content": "02|120251361252080291"
+      },
+      "firstSeen": 1796136951765,
+      "lastSeen": 1796136951765,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796136951765
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
