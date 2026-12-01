@@ -1,17 +1,17 @@
 /**
- * ⚡ FUNNEL RADAR & SCROLL ANALYTICS TRACKER (v2.0 - Triple Redundancy)
- * Rastreamento à prova de falhas: Image Beacon + SendBeacon + Fetch CORS
+ * ⚡ FUNNEL RADAR & SCROLL ANALYTICS TRACKER (v3.0 - Zero-Duplicate & Reliable Delivery)
+ * Rastreamento preciso etapa a etapa sem duplicar requisições por evento.
  */
 (function () {
   'use strict';
 
   var ENDPOINT = 'https://funnel-checkout-27-whats-psi.vercel.app/api/funnel-analytics';
 
-  // 1. Session ID estável
+  // 1. Session ID estável (mesmo navegador mantém mesmo ID)
   var sidKey = 'funnel_analytics_sid';
   var sessionId = '';
   try {
-    sessionId = sessionStorage.getItem(sidKey) || localStorage.getItem(sidKey);
+    sessionId = sessionStorage.getItem(sidKey) || localStorage.getItem(sidKey) || '';
     if (!sessionId) {
       sessionId = 's_' + Math.random().toString(36).substring(2, 9) + '_' + Date.now().toString(36);
       sessionStorage.setItem(sidKey, sessionId);
@@ -21,7 +21,7 @@
     sessionId = 's_' + Math.random().toString(36).substring(2, 10);
   }
 
-  // 2. Extração de UTMs
+  // 2. Extração e persistência de UTMs
   var urlParams = new URLSearchParams(window.location.search);
   var utm = {
     utm_source: urlParams.get('utm_source') || '',
@@ -30,7 +30,7 @@
     utm_content: urlParams.get('utm_content') || '',
   };
   try {
-    if (utm.utm_source) {
+    if (utm.utm_source || utm.utm_campaign) {
       sessionStorage.setItem('utm_source', utm.utm_source);
       sessionStorage.setItem('utm_campaign', utm.utm_campaign);
       sessionStorage.setItem('utm_medium', utm.utm_medium);
@@ -44,32 +44,40 @@
   } catch (e) {}
 
   var firedEvents = {};
+  try {
+    var savedEvents = sessionStorage.getItem('funnel_fired_events');
+    if (savedEvents) firedEvents = JSON.parse(savedEvents) || {};
+  } catch (e) {}
 
-  function sendEvent(event, step, extra) {
-    if (!extra) extra = {};
-    if (firedEvents[event] && !extra.allowRepeat) return;
+  function markFired(event) {
     firedEvents[event] = true;
+    try {
+      sessionStorage.setItem('funnel_fired_events', JSON.stringify(firedEvents));
+    } catch (e) {}
+  }
 
-    var scrollVal = extra.scrollPercent || 0;
-    var vslVal = extra.vslSeconds || 0;
-
-    // MÉTODO 1: Pixel Ping GET (100% imune a CORS, nunca é bloqueado por navegadores móveis)
+  function sendPixelGet(event, step, scrollVal, vslVal) {
     try {
       var img = new Image();
-      var qs = 'sid=' + encodeURIComponent(sessionId) +
-               '&event=' + encodeURIComponent(event) +
-               '&step=' + encodeURIComponent(step || event) +
-               '&scroll=' + encodeURIComponent(scrollVal) +
-               '&vsl=' + encodeURIComponent(vslVal) +
-               '&t=' + Date.now();
+      var qs =
+        'sid=' + encodeURIComponent(sessionId) +
+        '&event=' + encodeURIComponent(event) +
+        '&step=' + encodeURIComponent(step || event) +
+        '&scroll=' + encodeURIComponent(scrollVal) +
+        '&vsl=' + encodeURIComponent(vslVal) +
+        '&t=' + Date.now();
       if (utm.utm_source) qs += '&utm_source=' + encodeURIComponent(utm.utm_source);
       if (utm.utm_campaign) qs += '&utm_campaign=' + encodeURIComponent(utm.utm_campaign);
       if (utm.utm_medium) qs += '&utm_medium=' + encodeURIComponent(utm.utm_medium);
       if (utm.utm_content) qs += '&utm_content=' + encodeURIComponent(utm.utm_content);
       img.src = ENDPOINT + '?' + qs;
-    } catch (e) {}
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
 
-    // MÉTODO 2: Payload POST com sendBeacon (texto puro para não disparar OPTIONS preflight)
+  function sendBeaconPost(event, step, scrollVal, vslVal, extra) {
     var payload = {
       sessionId: sessionId,
       event: event,
@@ -84,8 +92,11 @@
     try {
       if (navigator.sendBeacon) {
         var blob = new Blob([jsonStr], { type: 'text/plain' });
-        navigator.sendBeacon(ENDPOINT, blob);
-      } else if (window.fetch) {
+        if (navigator.sendBeacon(ENDPOINT, blob)) {
+          return true;
+        }
+      }
+      if (window.fetch) {
         fetch(ENDPOINT, {
           method: 'POST',
           mode: 'cors',
@@ -93,8 +104,41 @@
           body: jsonStr,
           keepalive: true,
         }).catch(function () {});
+        return true;
       }
     } catch (e) {}
+    return false;
+  }
+
+  function sendEvent(event, step, extra) {
+    if (!extra) extra = {};
+    if (firedEvents[event] && !extra.allowRepeat) return;
+    markFired(event);
+
+    var scrollVal = extra.scrollPercent || 0;
+    var vslVal = extra.vslSeconds || 0;
+
+    // 1 requisição limpa por evento:
+    // - Eventos de clique/navegação usam sendBeacon (sobrevive ao sair da página) com fallback para Pixel GET
+    // - Eventos passivos usam Pixel GET (100% imune a CORS/WebView)
+    if (extra.beaconFirst) {
+      if (!sendBeaconPost(event, step, scrollVal, vslVal, extra)) {
+        sendPixelGet(event, step, scrollVal, vslVal);
+      }
+    } else {
+      sendPixelGet(event, step, scrollVal, vslVal);
+    }
+  }
+
+  function isElementVisible(el) {
+    if (!el) return false;
+    if (el.hasAttribute('hidden')) return false;
+    if (el.style && el.style.display === 'none') return false;
+    if (window.getComputedStyle) {
+      var st = window.getComputedStyle(el);
+      if (st.display === 'none' || st.visibility === 'hidden') return false;
+    }
+    return true;
   }
 
   // ═════════════════════════════════════════════════════════════════════
@@ -105,20 +149,32 @@
     var href = (window.location.href || '').toLowerCase();
     var path = (window.location.pathname || '').toLowerCase();
 
-    var isResultado = path.indexOf('resultado') !== -1 ||
-                      href.indexOf('resultado') !== -1 ||
-                      !!document.getElementById('countdown') ||
-                      !!document.getElementById('display-phone');
+    var isResultado =
+      path.indexOf('resultado') !== -1 ||
+      href.indexOf('resultado') !== -1 ||
+      !!document.getElementById('countdown') ||
+      !!document.getElementById('display-phone');
 
-    var isEtapa1 = !isResultado && (
-      !!document.getElementById('phone-form') ||
-      !!document.getElementById('vista-numero') ||
-      !!document.getElementById('submit-btn') ||
-      path.indexOf('/2') !== -1 ||
-      path.indexOf('/lat') !== -1
-    );
+    var isThankYouOrUpsell =
+      path.indexOf('thank-you') !== -1 ||
+      path.indexOf('/up1') !== -1 ||
+      path.indexOf('/up2') !== -1 ||
+      path.indexOf('/sistema') !== -1;
 
-    var isCheckout = path.indexOf('checkout') !== -1 || (path === '/' && !isEtapa1 && !isResultado);
+    var isCheckout =
+      !isResultado &&
+      !isThankYouOrUpsell &&
+      (path.indexOf('checkout') !== -1 || !!document.getElementById('payment-element'));
+
+    var isEtapa1 =
+      !isResultado &&
+      !isThankYouOrUpsell &&
+      !isCheckout &&
+      (!!document.getElementById('phone-form') ||
+        !!document.getElementById('vista-numero') ||
+        !!document.getElementById('submit-btn') ||
+        path.indexOf('/2') !== -1 ||
+        path.indexOf('/lat') !== -1);
 
     // ──────────────────────────── ETAPA 1 (FORM + VSL) ────────────────────────────
     if (isEtapa1) {
@@ -126,15 +182,6 @@
 
       var submitBtn = document.getElementById('submit-btn');
       var phoneForm = document.getElementById('phone-form');
-
-      function onPhoneSubmit() {
-        sendEvent('form_submit', 'etapa_1_numero_enviado');
-      }
-
-      if (submitBtn) submitBtn.addEventListener('click', onPhoneSubmit);
-      if (phoneForm) phoneForm.addEventListener('submit', onPhoneSubmit);
-
-      // Iniciar contagem de VSL quando #vista-analise aparecer
       var vistaAnalise = document.getElementById('vista-analise');
       var vslStartTime = 0;
       var vslInterval = null;
@@ -155,33 +202,69 @@
         }, 5000);
       }
 
+      function onPhoneSubmit() {
+        sendEvent('form_submit', 'etapa_1_numero_enviado', { beaconFirst: true });
+        // Checa em seguida se a VSL abriu mesmo que o observer atrase
+        setTimeout(function () {
+          if (vistaAnalise && isElementVisible(vistaAnalise)) {
+            startVslTracking();
+          }
+        }, 600);
+      }
+
+      if (submitBtn) submitBtn.addEventListener('click', onPhoneSubmit);
+      if (phoneForm) phoneForm.addEventListener('submit', onPhoneSubmit);
+
       if (vistaAnalise) {
-        if (!vistaAnalise.hasAttribute('hidden') && vistaAnalise.style.display !== 'none') {
+        if (isElementVisible(vistaAnalise)) {
           startVslTracking();
-        } else if (window.MutationObserver) {
-          var observer = new MutationObserver(function () {
-            if (!vistaAnalise.hasAttribute('hidden') && vistaAnalise.style.display !== 'none') {
+        } else {
+          if (window.MutationObserver) {
+            var observer = new MutationObserver(function () {
+              if (isElementVisible(vistaAnalise)) {
+                startVslTracking();
+                observer.disconnect();
+              }
+            });
+            observer.observe(vistaAnalise, { attributes: true, attributeFilter: ['hidden', 'style', 'class'] });
+          }
+          // Fallback seguro por polling caso algum script mude classe sem disparar no hidden
+          var vslCheckIv = setInterval(function () {
+            if (isElementVisible(vistaAnalise)) {
               startVslTracking();
+              clearInterval(vslCheckIv);
             }
-          });
-          observer.observe(vistaAnalise, { attributes: true, attributeFilter: ['hidden', 'style', 'class'] });
+          }, 1500);
         }
       }
 
       // Observar botão de CTA da VSL quando liberado
-      var ctaSlot = document.querySelector('[data-cta-slot]') || document.querySelector('.cta-slot') || document.getElementById('cta-btn-vsl');
+      var ctaSlot =
+        document.querySelector('[data-cta-slot]') ||
+        document.querySelector('.cta-slot') ||
+        document.getElementById('cta-btn-vsl');
+      var ctaLink = document.querySelector('[data-cta-result]');
+
+      function onVslCtaClick() {
+        sendEvent('vsl_cta_clicked', 'vsl_cta_clicado', { beaconFirst: true });
+      }
+
       if (ctaSlot) {
-        if (window.MutationObserver) {
+        if (isElementVisible(ctaSlot)) {
+          sendEvent('vsl_cta_revealed', 'vsl_cta_liberado');
+        } else if (window.MutationObserver) {
           var ctaObserver = new MutationObserver(function () {
-            if (!ctaSlot.hasAttribute('hidden') && ctaSlot.style.display !== 'none') {
+            if (isElementVisible(ctaSlot)) {
               sendEvent('vsl_cta_revealed', 'vsl_cta_liberado');
+              ctaObserver.disconnect();
             }
           });
           ctaObserver.observe(ctaSlot, { attributes: true, attributeFilter: ['hidden', 'style', 'class'] });
         }
-        ctaSlot.addEventListener('click', function () {
-          sendEvent('vsl_cta_clicked', 'vsl_cta_clicado');
-        });
+        ctaSlot.addEventListener('click', onVslCtaClick);
+      }
+      if (ctaLink && ctaLink !== ctaSlot) {
+        ctaLink.addEventListener('click', onVslCtaClick);
       }
     }
 
@@ -189,46 +272,8 @@
     if (isResultado) {
       sendEvent('resultado_view', 'etapa_3_resultado_aberto');
 
-      // 1. Rastreamento de Profundidade de Scroll
       var maxScroll = 0;
       var scrollTimer = null;
-
-      function checkScroll() {
-        var h = document.documentElement;
-        var b = document.body;
-        var st = 'scrollTop';
-        var sh = 'scrollHeight';
-
-        var scrollHeight = Math.max(h[sh] || 0, b[sh] || 0);
-        var clientHeight = h.clientHeight || window.innerHeight || 1;
-        var currentScroll = (h[st] || b[st] || window.pageYOffset || 0);
-
-        var totalDist = scrollHeight - clientHeight;
-        var percent = totalDist > 0 ? Math.round((currentScroll / totalDist) * 100) : 0;
-        if (isNaN(percent) || percent < 0) percent = 0;
-
-        if (percent > maxScroll) {
-          maxScroll = percent;
-          if (maxScroll >= 25) sendEvent('scroll_25', 'resultado_scroll_25', { scrollPercent: maxScroll });
-          if (maxScroll >= 50) sendEvent('scroll_50', 'resultado_scroll_50', { scrollPercent: maxScroll });
-          if (maxScroll >= 75) sendEvent('scroll_75', 'resultado_scroll_75', { scrollPercent: maxScroll });
-          if (maxScroll >= 90) sendEvent('scroll_100', 'resultado_scroll_100', { scrollPercent: maxScroll });
-        }
-
-        // Fallback: Verificar se o botão entrou na tela durante o scroll
-        checkButtonVisibility();
-      }
-
-      window.addEventListener('scroll', function () {
-        if (!scrollTimer) {
-          scrollTimer = setTimeout(function () {
-            checkScroll();
-            scrollTimer = null;
-          }, 200);
-        }
-      }, { passive: true });
-
-      // 2. Visibilidade do Botão de Compra
       var btns = document.querySelectorAll('#checkout-btn, .checkout-btn, a.checkout-link');
 
       function checkButtonVisibility() {
@@ -242,38 +287,79 @@
         }
       }
 
-      if ('IntersectionObserver' in window && btns.length > 0) {
-        var btnObserver = new IntersectionObserver(function (entries) {
-          for (var i = 0; i < entries.length; i++) {
-            if (entries[i].isIntersecting) {
-              sendEvent('btn_in_view', 'resultado_botao_visivel_na_tela');
-              btnObserver.disconnect();
-              break;
-            }
+      function checkScroll() {
+        var h = document.documentElement;
+        var b = document.body;
+        var scrollHeight = Math.max(h.scrollHeight || 0, b.scrollHeight || 0);
+        var clientHeight = h.clientHeight || window.innerHeight || 1;
+        var currentScroll = h.scrollTop || b.scrollTop || window.pageYOffset || 0;
+
+        var totalDist = scrollHeight - clientHeight;
+        var percent = totalDist > 0 ? Math.round((currentScroll / totalDist) * 100) : 0;
+        if (isNaN(percent) || percent < 0) percent = 0;
+        if (percent > 100) percent = 100;
+
+        if (percent > maxScroll) {
+          maxScroll = percent;
+          if (maxScroll >= 25) sendEvent('scroll_25', 'resultado_scroll_25', { scrollPercent: maxScroll });
+          if (maxScroll >= 50) sendEvent('scroll_50', 'resultado_scroll_50', { scrollPercent: maxScroll });
+          if (maxScroll >= 75) sendEvent('scroll_75', 'resultado_scroll_75', { scrollPercent: maxScroll });
+          if (maxScroll >= 90) sendEvent('scroll_100', 'resultado_scroll_100', { scrollPercent: maxScroll });
+        }
+
+        checkButtonVisibility();
+      }
+
+      window.addEventListener(
+        'scroll',
+        function () {
+          if (!scrollTimer) {
+            scrollTimer = setTimeout(function () {
+              checkScroll();
+              scrollTimer = null;
+            }, 250);
           }
-        }, { threshold: 0.1 });
+        },
+        { passive: true }
+      );
+
+      if ('IntersectionObserver' in window && btns.length > 0) {
+        var btnObserver = new IntersectionObserver(
+          function (entries) {
+            for (var i = 0; i < entries.length; i++) {
+              if (entries[i].isIntersecting) {
+                sendEvent('btn_in_view', 'resultado_botao_visivel_na_tela');
+                btnObserver.disconnect();
+                break;
+              }
+            }
+          },
+          { threshold: 0.1 }
+        );
 
         for (var j = 0; j < btns.length; j++) {
           btnObserver.observe(btns[j]);
         }
       }
 
-      // 3. Clique no botão de ir para o checkout
       for (var k = 0; k < btns.length; k++) {
         btns[k].addEventListener('click', function () {
-          sendEvent('btn_clicked', 'resultado_botao_clicado');
+          sendEvent('btn_clicked', 'resultado_botao_clicado', { beaconFirst: true });
         });
       }
 
-      // Check inicial de scroll/visibilidade
       setTimeout(checkScroll, 1000);
     }
 
-    // ──────────────────────────── CHECKOUT ────────────────────────────
+    // ──────────────────────────── CHECKOUT & COMPRA ────────────────────────────
     if (isCheckout) {
       if (document.getElementById('payment-element') || document.querySelector('form')) {
         sendEvent('checkout_view', 'checkout_aberto');
       }
+    }
+
+    if (isThankYouOrUpsell) {
+      sendEvent('checkout_success', 'compra_confirmada', { beaconFirst: true });
     }
   }
 

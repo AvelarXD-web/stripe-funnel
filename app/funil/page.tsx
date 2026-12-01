@@ -1,10 +1,9 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useCallback } from 'react';
 import {
   Users,
   Play,
-  FileText,
   MousePointerClick,
   AlertTriangle,
   RefreshCw,
@@ -15,12 +14,18 @@ import {
   Download,
   Database,
   Search,
-  CheckCircle2,
+  Calendar,
+  ShoppingBag,
+  ShieldCheck,
+  TrendingDown,
+  MessageSquare,
 } from 'lucide-react';
 
 interface FunnelData {
   counts: {
     totalVisitors: number;
+    rawSessionsCount: number;
+    duplicatesRemoved: number;
     form_view: number;
     form_submit: number;
     vsl_start: number;
@@ -42,13 +47,38 @@ interface FunnelData {
     checkout_view: number;
     checkout_success: number;
   };
+  dropoffs: {
+    parou_inicio: number;
+    parou_pos_form: number;
+    parou_vsl: number;
+    parou_pos_vsl: number;
+    parou_resultado: number;
+    parou_oferta: number;
+    parou_checkout: number;
+    comprou: number;
+  };
   bottleneck: string;
   countries: Array<{
     country: string;
     total: string;
     count: number;
+    vslCompleted: number;
     sawBtn: number;
     clicked: number;
+    purchased: number;
+  }>;
+  dailyBreakdown: Array<{
+    date: string;
+    label: string;
+    visitors: number;
+    whatsapp: number;
+    vslStart: number;
+    vsl7m45s: number;
+    resultado: number;
+    offerSeen: number;
+    checkoutClicked: number;
+    purchased: number;
+    checkoutRatePct: number;
   }>;
   recentSessions: Array<{
     sessionId: string;
@@ -58,13 +88,23 @@ interface FunnelData {
     source: string;
     campaign: string;
     currentStep: string;
+    stoppedCode: string;
     maxScroll: string;
     vslWatched: string;
     sawButton: boolean;
     clickedButton: boolean;
+    purchased: boolean;
     secondsAgo: number;
     firstSeenFormatted?: string;
+    dateKey?: string;
   }>;
+  filter: {
+    range: string;
+    from: string | null;
+    to: string | null;
+    todayKey: string;
+    yesterdayKey: string;
+  };
   persistedTotal?: number;
   cloudSyncStatus?: string;
   lastUpdated: string;
@@ -87,6 +127,11 @@ const COUNTRY_NAMES: Record<string, { name: string; flag: string }> = {
   PA: { name: 'Panamá', flag: '🇵🇦' },
   UY: { name: 'Uruguai', flag: '🇺🇾' },
   PY: { name: 'Paraguai', flag: '🇵🇾' },
+  VE: { name: 'Venezuela', flag: '🇻🇪' },
+  PR: { name: 'Porto Rico', flag: '🇵🇷' },
+  NI: { name: 'Nicarágua', flag: '🇳🇮' },
+  HN: { name: 'Honduras', flag: '🇭🇳' },
+  SV: { name: 'El Salvador', flag: '🇸🇻' },
 };
 
 function getCountry(code: string) {
@@ -94,38 +139,63 @@ function getCountry(code: string) {
   return COUNTRY_NAMES[c] || { name: c || 'Outro', flag: '🌐' };
 }
 
+type DateRangeKey = 'today' | 'yesterday' | '7d' | '30d' | 'all' | 'custom';
+
 export default function FunnelDashboard() {
   const [data, setData] = useState<FunnelData | null>(null);
   const [loading, setLoading] = useState(true);
   const [autoRefresh, setAutoRefresh] = useState(true);
   const [searchTerm, setSearchTerm] = useState('');
+  const [range, setRange] = useState<DateRangeKey>('today');
+  const [customDate, setCustomDate] = useState<string>('');
 
-  const fetchAnalytics = async () => {
-    try {
-      const res = await fetch('/api/funnel-analytics');
-      const json = await res.json();
-      if (json && json.counts) {
-        setData(json);
+  const buildQueryString = useCallback(
+    (extraParams?: Record<string, string>) => {
+      const params = new URLSearchParams();
+      params.set('range', range);
+      if (range === 'custom' && customDate) {
+        params.set('date', customDate);
       }
-    } catch (e) {
-      console.warn('Erro ao carregar analytics:', e);
-    } finally {
-      setLoading(false);
-    }
-  };
+      if (extraParams) {
+        Object.entries(extraParams).forEach(([k, v]) => params.set(k, v));
+      }
+      return params.toString();
+    },
+    [range, customDate]
+  );
+
+  const fetchAnalytics = useCallback(
+    async (forceFresh = false) => {
+      try {
+        const qs = buildQueryString(forceFresh ? { refresh: '1' } : undefined);
+        const res = await fetch(`/api/funnel-analytics?${qs}`);
+        const json = await res.json();
+        if (json && json.counts) {
+          setData(json);
+        }
+      } catch (e) {
+        console.warn('Erro ao carregar analytics:', e);
+      } finally {
+        setLoading(false);
+      }
+    },
+    [buildQueryString]
+  );
 
   useEffect(() => {
-    fetchAnalytics();
+    setLoading(true);
+    fetchAnalytics(false);
     if (!autoRefresh) return;
-    const interval = setInterval(fetchAnalytics, 4000);
+    const interval = setInterval(() => fetchAnalytics(false), 5000);
     return () => clearInterval(interval);
-  }, [autoRefresh]);
+  }, [fetchAnalytics, autoRefresh]);
 
   const c = data?.counts;
-  const baseVisitors = Math.max(c?.totalVisitors || 0, c?.form_view || 0, 1);
+  const totalVisitors = c?.totalVisitors || 0;
+  const baseVisitors = Math.max(totalVisitors, 1);
 
   const calcPct = (val: number | undefined) => {
-    if (!val || baseVisitors === 0) return '0%';
+    if (!val || totalVisitors === 0) return '0%';
     return `${Math.round((val / baseVisitors) * 100)}%`;
   };
 
@@ -137,45 +207,122 @@ export default function FunnelDashboard() {
       s.sessionId.toLowerCase().includes(term) ||
       s.country.toLowerCase().includes(term) ||
       cObj.name.toLowerCase().includes(term) ||
-      s.city.toLowerCase().includes(term) ||
+      (s.city || '').toLowerCase().includes(term) ||
       s.device.toLowerCase().includes(term) ||
-      s.currentStep.toLowerCase().includes(term)
+      s.currentStep.toLowerCase().includes(term) ||
+      (s.campaign || '').toLowerCase().includes(term)
     );
   });
+
+  const handleSelectRange = (nextRange: DateRangeKey, dateVal = '') => {
+    setRange(nextRange);
+    setCustomDate(dateVal);
+  };
+
+  const d = data?.dropoffs;
+  const dropoffItems = [
+    {
+      key: 'parou_inicio',
+      label: 'Abriu o site e saiu (não digitou nº)',
+      count: d?.parou_inicio || 0,
+      color: 'border-slate-700 bg-slate-950 text-slate-200',
+      badge: 'text-slate-400',
+    },
+    {
+      key: 'parou_vsl',
+      label: 'Saiu durante a VSL (antes dos 7m45s)',
+      count: (d?.parou_vsl || 0) + (d?.parou_pos_form || 0),
+      color: 'border-amber-700/40 bg-amber-950/20 text-amber-100',
+      badge: 'text-amber-400',
+    },
+    {
+      key: 'parou_pos_vsl',
+      label: 'Viu VSL até 7m45s e não abriu /resultado',
+      count: d?.parou_pos_vsl || 0,
+      color: 'border-orange-700/40 bg-orange-950/20 text-orange-100',
+      badge: 'text-orange-400',
+    },
+    {
+      key: 'parou_resultado',
+      label: 'Abriu /resultado e não rolou até o botão',
+      count: d?.parou_resultado || 0,
+      color: 'border-purple-700/40 bg-purple-950/20 text-purple-100',
+      badge: 'text-purple-400',
+    },
+    {
+      key: 'parou_oferta',
+      label: 'Viu o botão de $27 USD e não clicou',
+      count: d?.parou_oferta || 0,
+      color: 'border-indigo-700/40 bg-indigo-950/20 text-indigo-100',
+      badge: 'text-indigo-400',
+    },
+    {
+      key: 'parou_checkout',
+      label: 'Clicou para ir ao Checkout (não comprou)',
+      count: d?.parou_checkout || 0,
+      color: 'border-rose-700/40 bg-rose-950/20 text-rose-100',
+      badge: 'text-rose-400',
+    },
+    {
+      key: 'comprou',
+      label: 'Compra Confirmada ✅',
+      count: d?.comprou || 0,
+      color: 'border-emerald-600/50 bg-emerald-950/30 text-emerald-100',
+      badge: 'text-emerald-400',
+    },
+  ];
+
+  const activeRangeLabel =
+    range === 'today'
+      ? `Hoje (${data?.filter?.todayKey?.split('-').reverse().join('/') || '...'})`
+      : range === 'yesterday'
+      ? `Ontem (${data?.filter?.yesterdayKey?.split('-').reverse().join('/') || '...'})`
+      : range === '7d'
+      ? 'Últimos 7 dias'
+      : range === '30d'
+      ? 'Últimos 30 dias'
+      : range === 'custom' && customDate
+      ? `Dia ${customDate.split('-').reverse().join('/')}`
+      : 'Todo o Histórico';
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 p-4 sm:p-6 lg:p-8 font-sans">
       <div className="max-w-6xl mx-auto space-y-6">
 
         {/* ── HEADER ── */}
-        <header className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+        <header className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-5 border-b border-slate-800">
           <div>
             <div className="flex items-center gap-3">
               <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
               <h1 className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center gap-2">
                 <Layers className="w-6 h-6 text-emerald-400" />
-                Auditor & Inteligência de Funil
+                Painel de Funil & Conversão (IP Único)
               </h1>
             </div>
-            <p className="text-xs sm:text-sm text-slate-400 mt-1 flex items-center gap-2 flex-wrap">
-              <span>Gravação individual de cada lead por país, retenção de VSL e profundidade de rolagem.</span>
+            <p className="text-xs sm:text-sm text-slate-400 mt-1.5 flex items-center gap-2 flex-wrap">
+              <span>Cada IP conta apenas 1 vez por período. Histórico completo e filtro por dia.</span>
               <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-950/80 border border-emerald-600/40 text-emerald-300 text-xs font-semibold">
                 <Database className="w-3 h-3" />
-                Histórico Seguro & Permanente
+                {data?.persistedTotal || 0} sessões salvas na nuvem
               </span>
+              {data?.lastUpdated && (
+                <span className="text-[11px] text-slate-500 font-mono">
+                  Atualizado: {data.lastUpdated}
+                </span>
+              )}
             </p>
           </div>
 
-          <div className="flex items-center gap-2.5 flex-wrap">
+          <div className="flex items-center gap-2 flex-wrap">
             <button
               onClick={() => {
-                window.open('/api/funnel-analytics?action=export_csv', '_blank');
+                window.open(`/api/funnel-analytics?${buildQueryString({ action: 'export_csv' })}`, '_blank');
               }}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-md transition"
-              title="Baixar todos os leads em formato Excel / Planilha"
+              title="Baixar leads do período filtrado em Excel / CSV"
             >
               <Download className="w-3.5 h-3.5" />
-              Baixar CSV (Excel)
+              Exportar CSV
             </button>
 
             <button
@@ -186,11 +333,11 @@ export default function FunnelDashboard() {
                   : 'bg-slate-900 border-slate-700 text-slate-400'
               }`}
             >
-              {autoRefresh ? '● Ao vivo (4s)' : 'Pausado'}
+              {autoRefresh ? '● Ao vivo (5s)' : 'Pausado'}
             </button>
 
             <button
-              onClick={fetchAnalytics}
+              onClick={() => fetchAnalytics(true)}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium text-slate-200 transition"
             >
               <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} />
@@ -199,288 +346,417 @@ export default function FunnelDashboard() {
 
             <button
               onClick={async () => {
-                if (confirm('Deseja zerar as estatísticas para iniciar um novo teste do zero?')) {
+                if (confirm('Tem certeza que deseja zerar TODO o histórico do funil?')) {
                   await fetch('/api/funnel-analytics?action=reset');
-                  fetchAnalytics();
+                  fetchAnalytics(true);
                 }
               }}
               className="px-2.5 py-1.5 rounded-lg bg-rose-950/40 hover:bg-rose-900/60 border border-rose-800/60 text-xs font-medium text-rose-300 transition"
-              title="Limpar sessões acumuladas"
+              title="Zerar todo o histórico"
             >
               Zerar
             </button>
           </div>
         </header>
 
-        {/* ── ALERTA DE DIAGNÓSTICO (O GARGALO REAL) ── */}
+        {/* ── BARRA DE FILTRO POR DIA ── */}
+        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 sm:p-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
+          <div className="flex items-center gap-2 flex-wrap">
+            <span className="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1.5 mr-1">
+              <Calendar className="w-4 h-4 text-emerald-400" />
+              Período:
+            </span>
+            {(
+              [
+                { id: 'today', label: 'Hoje' },
+                { id: 'yesterday', label: 'Ontem' },
+                { id: '7d', label: '7 Dias' },
+                { id: '30d', label: '30 Dias' },
+                { id: 'all', label: 'Todo Histórico' },
+              ] as Array<{ id: DateRangeKey; label: string }>
+            ).map(btn => (
+              <button
+                key={btn.id}
+                onClick={() => handleSelectRange(btn.id)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-bold transition border ${
+                  range === btn.id
+                    ? 'bg-emerald-600 border-emerald-500 text-white shadow'
+                    : 'bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700'
+                }`}
+              >
+                {btn.label}
+              </button>
+            ))}
+
+            <div className="flex items-center gap-1.5 ml-1">
+              <input
+                type="date"
+                value={customDate}
+                onChange={e => {
+                  if (e.target.value) {
+                    handleSelectRange('custom', e.target.value);
+                  } else {
+                    handleSelectRange('all');
+                  }
+                }}
+                className={`bg-slate-950 border rounded-lg px-2.5 py-1 text-xs font-semibold focus:outline-none ${
+                  range === 'custom'
+                    ? 'border-emerald-500 text-emerald-300'
+                    : 'border-slate-800 text-slate-300'
+                }`}
+                title="Escolher um dia específico"
+              />
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2 text-xs text-slate-400">
+            <ShieldCheck className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+            <span>
+              Mostrando: <strong className="text-white">{activeRangeLabel}</strong>
+              {c && c.duplicatesRemoved > 0 && (
+                <span className="ml-1.5 text-emerald-400/90">
+                  ({c.duplicatesRemoved} IPs repetidos filtrados)
+                </span>
+              )}
+            </span>
+          </div>
+        </div>
+
+        {/* ── ALERTA DE DIAGNÓSTICO ── */}
         {data?.bottleneck && (
-          <div className={`p-4 rounded-xl border flex items-start gap-3.5 shadow-lg ${
-            data.bottleneck.startsWith('🚨')
-              ? 'bg-rose-950/40 border-rose-600/40 text-rose-200'
-              : 'bg-emerald-950/30 border-emerald-500/30 text-emerald-200'
-          }`}>
-            <AlertTriangle className="w-5 h-5 flex-shrink-0 mt-0.5 text-rose-400" />
+          <div
+            className={`p-4 rounded-xl border flex items-start gap-3.5 shadow-lg ${
+              data.bottleneck.startsWith('🚨')
+                ? 'bg-rose-950/40 border-rose-600/40 text-rose-200'
+                : 'bg-emerald-950/30 border-emerald-500/30 text-emerald-200'
+            }`}
+          >
+            <AlertTriangle
+              className={`w-5 h-5 flex-shrink-0 mt-0.5 ${
+                data.bottleneck.startsWith('🚨') ? 'text-rose-400' : 'text-emerald-400'
+              }`}
+            />
             <div>
-              <h3 className="font-bold text-sm tracking-wide uppercase text-white">
-                Diagnóstico de Gargalo em Tempo Real:
+              <h3 className="font-bold text-xs tracking-wider uppercase text-white">
+                Diagnóstico Automático ({activeRangeLabel}):
               </h3>
-              <p className="text-sm font-medium mt-0.5 leading-relaxed">
-                {data.bottleneck}
-              </p>
+              <p className="text-sm font-medium mt-0.5 leading-relaxed">{data.bottleneck}</p>
             </div>
           </div>
         )}
 
-        {/* ── KPI HIGHLIGHTS ── */}
+        {/* ── 4 KPI HIGHLIGHTS ── */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-4">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
-              <Users className="w-3.5 h-3.5 text-blue-400" /> Visitantes Gravados
+              <Users className="w-3.5 h-3.5 text-blue-400" /> Visitas Únicas
             </span>
             <div className="text-2xl sm:text-3xl font-black text-white mt-1">
-              {c?.totalVisitors || 0}
+              {totalVisitors}
             </div>
-            <span className="text-xs text-slate-500">Gravados e persistidos</span>
+            <span className="text-xs text-blue-400/90 font-medium">100% (1 IP = 1 pessoa)</span>
           </div>
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-4">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
-              <Play className="w-3.5 h-3.5 text-amber-400" /> Iniciaram VSL
+              <MessageSquare className="w-3.5 h-3.5 text-cyan-400" /> Digitaram Número
             </span>
             <div className="text-2xl sm:text-3xl font-black text-white mt-1">
-              {c?.vsl_start || 0}
+              {c?.form_submit || 0}
             </div>
-            <span className="text-xs text-amber-400/90 font-medium">
-              {calcPct(c?.vsl_start)} do tráfego
-            </span>
-          </div>
-
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4">
-            <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
-              <FileText className="w-3.5 h-3.5 text-purple-400" /> Página Resultados
-            </span>
-            <div className="text-2xl sm:text-3xl font-black text-white mt-1">
-              {c?.resultado_view || 0}
-            </div>
-            <span className="text-xs text-purple-400/90 font-medium">
-              {calcPct(c?.resultado_view)} do tráfego
+            <span className="text-xs text-cyan-400/90 font-medium">
+              {calcPct(c?.form_submit)} das visitas
             </span>
           </div>
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-4">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
-              <MousePointerClick className="w-3.5 h-3.5 text-emerald-400" /> Clicaram Checkout
+              <MousePointerClick className="w-3.5 h-3.5 text-emerald-400" /> Foram p/ Checkout
             </span>
             <div className="text-2xl sm:text-3xl font-black text-emerald-400 mt-1">
               {c?.btn_clicked || 0}
             </div>
             <span className="text-xs text-emerald-400/90 font-medium">
-              {calcPct(c?.btn_clicked)} conversão final
+              {calcPct(c?.btn_clicked)} das visitas
+            </span>
+          </div>
+
+          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4">
+            <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
+              <ShoppingBag className="w-3.5 h-3.5 text-amber-400" /> Compraram
+            </span>
+            <div className="text-2xl sm:text-3xl font-black text-amber-300 mt-1">
+              {c?.checkout_success || 0}
+            </div>
+            <span className="text-xs text-slate-400 font-medium">
+              {c?.btn_clicked
+                ? `${Math.round(((c?.checkout_success || 0) / c.btn_clicked) * 100)}% dos que foram p/ checkout`
+                : '0% das visitas'}
             </span>
           </div>
         </div>
 
-        {/* ── DISTRIBUIÇÃO POR PAÍS (GEOLOCALIZAÇÃO) ── */}
-        {data?.countries && data.countries.length > 0 && (
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
-            <h2 className="text-base font-bold text-white flex items-center gap-2 mb-3">
-              <Globe className="w-4 h-4 text-emerald-400" />
-              Origem dos Leads por País (Comportamento Geográfico)
-            </h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
-              {data.countries.map((item, idx) => {
-                const cObj = getCountry(item.country);
-                return (
-                  <div key={idx} className="bg-slate-950 p-3 rounded-xl border border-slate-800">
-                    <div className="flex items-center gap-1.5">
-                      <span className="text-xl">{cObj.flag}</span>
-                      <span className="font-semibold text-xs text-slate-200 truncate">{cObj.name}</span>
-                    </div>
-                    <div className="mt-2 flex items-baseline justify-between">
-                      <span className="text-lg font-black text-white">{item.count} leads</span>
-                      <span className="text-[11px] text-emerald-400 font-semibold">{item.clicked} compras</span>
-                    </div>
-                    <div className="text-[10px] text-slate-500 mt-0.5">
-                      {item.sawBtn} viram a oferta
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        )}
-
-        {/* ── FUNIL VISUAL (WATERFALL) ── */}
+        {/* ── FUNIL DECRESCENTE PRINCIPAL ── */}
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xl">
-          <div className="flex items-center justify-between mb-6">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
             <div>
               <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
                 <Layers className="w-5 h-5 text-emerald-400" />
-                Funil de Passagem Completo (Passo a Passo)
+                Funil Completo (Da Visita até a Compra)
               </h2>
               <p className="text-xs text-slate-400 mt-0.5">
-                Veja onde a audiência está se perdendo antes de comprar
+                Acompanhe quantas pessoas avançaram para cada etapa (sempre em ordem decrescente de 100% até 0%)
               </p>
             </div>
+            <span className="text-xs font-mono text-slate-400 bg-slate-950 px-3 py-1 rounded-lg border border-slate-800">
+              Base: {totalVisitors} IPs únicos
+            </span>
           </div>
 
           <div className="space-y-4">
             <FunnelBarItem
               stepNumber={1}
-              label="Visualizaram a Página Inicial (Formulário)"
-              count={c?.form_view || c?.totalVisitors || 0}
+              label="Visitaram o Site (Página Inicial)"
+              count={c?.form_view || 0}
+              prevCount={c?.form_view || 0}
               total={baseVisitors}
               colorClass="bg-blue-500"
-              subtext="Entrada de tráfego frio"
+              isFirst
             />
 
             <FunnelBarItem
               stepNumber={2}
-              label="Digitaram o WhatsApp e Clicaram em 'ESPIAR AHORA'"
+              label="Digitaram o WhatsApp (Enviaram o Número)"
               count={c?.form_submit || 0}
+              prevCount={c?.form_view || 0}
               total={baseVisitors}
               colorClass="bg-cyan-500"
-              subtext="Engajaram com o aplicativo"
             />
 
             <FunnelBarItem
               stepNumber={3}
-              label="Iniciaram o Vídeo da VSL (Transição de Tela)"
+              label="Iniciaram a VSL (Vídeo de Análise)"
               count={c?.vsl_start || 0}
+              prevCount={c?.form_submit || 0}
               total={baseVisitors}
               colorClass="bg-amber-500"
-              subtext="Começaram a assistir à explicação"
             />
 
             <FunnelBarItem
               stepNumber={4}
-              label="Assistiram 1 Minuto da VSL"
-              count={c?.vsl_1m || 0}
+              label="Assistiram a VSL até Liberar o Botão (7m45s)"
+              count={c?.vsl_7m45s || 0}
+              prevCount={c?.vsl_start || 0}
               total={baseVisitors}
-              colorClass="bg-amber-600"
-              subtext="Passaram da introdução"
+              colorClass="bg-orange-500"
             />
 
             <FunnelBarItem
               stepNumber={5}
-              label="Assistiram 3 Minutos da VSL"
-              count={c?.vsl_3m || 0}
+              label="Entraram na Página de Resultados (/resultado)"
+              count={c?.resultado_view || 0}
+              prevCount={c?.vsl_7m45s || 0}
               total={baseVisitors}
-              colorClass="bg-orange-500"
-              subtext="Meio da narrativa"
+              colorClass="bg-purple-500"
             />
 
             <FunnelBarItem
               stepNumber={6}
-              label="Assistiram 7m45s e o Botão de Prosseguir Apareceu"
-              count={c?.vsl_cta_revealed || c?.vsl_7m45s || 0}
+              label="Rolaram a Página e Viram o Botão de $27"
+              count={c?.btn_in_view || 0}
+              prevCount={c?.resultado_view || 0}
               total={baseVisitors}
-              colorClass="bg-emerald-500"
-              subtext="Chegaram no pitch e na liberação do botão"
+              colorClass="bg-indigo-500"
             />
 
             <FunnelBarItem
               stepNumber={7}
-              label="Clicaram no Botão da VSL e Foram para a Página de Resultados"
-              count={c?.resultado_view || 0}
+              label="Clicaram no Botão e Foram para o Checkout"
+              count={c?.btn_clicked || 0}
+              prevCount={c?.btn_in_view || 0}
               total={baseVisitors}
-              colorClass="bg-purple-500"
-              subtext="Acessaram o relatório de espionagem"
+              colorClass="bg-emerald-500"
             />
 
             <FunnelBarItem
               stepNumber={8}
-              label="Rolaram a Página de Resultados até o Botão de Pagamento"
-              count={c?.btn_in_view || 0}
+              label="Compraram (Pedido Confirmado)"
+              count={c?.checkout_success || 0}
+              prevCount={c?.btn_clicked || 0}
               total={baseVisitors}
-              colorClass="bg-indigo-500"
-              subtext="Tiveram o botão de compra visível na tela"
-            />
-
-            <FunnelBarItem
-              stepNumber={9}
-              label="Clicaram no Botão para ir para o Checkout da Stripe"
-              count={c?.btn_clicked || 0}
-              total={baseVisitors}
-              colorClass="bg-emerald-400"
-              subtext="Intenção de compra manifestada"
+              colorClass="bg-emerald-300"
             />
           </div>
         </div>
 
+        {/* ── ONDE AS PESSOAS PARARAM (SOMA = 100%) ── */}
+        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xl">
+          <div className="mb-4">
+            <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+              <TrendingDown className="w-5 h-5 text-rose-400" />
+              Onde Cada Pessoa Parou no Funil (Soma = {totalVisitors} visitantes)
+            </h2>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Mostra exatamente em qual etapa cada lead parou pela última vez
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            {dropoffItems.map(item => (
+              <div key={item.key} className={`p-3.5 rounded-xl border ${item.color}`}>
+                <div className="flex items-baseline justify-between gap-2">
+                  <span className="text-2xl font-black text-white">{item.count}</span>
+                  <span className={`text-xs font-bold ${item.badge}`}>{calcPct(item.count)}</span>
+                </div>
+                <div className="text-xs font-medium mt-1 leading-snug opacity-90">
+                  {item.label}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* ── HISTÓRICO DIÁRIO (CLIQUE PARA FILTRAR O DIA) ── */}
+        {data?.dailyBreakdown && data.dailyBreakdown.length > 0 && (
+          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xl overflow-hidden">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+              <div>
+                <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+                  <Calendar className="w-5 h-5 text-emerald-400" />
+                  Histórico Dia a Dia (Clique em um dia para filtrar)
+                </h2>
+                <p className="text-xs text-slate-400 mt-0.5">
+                  Todos os dias recuperados e salvos com IPs únicos por dia
+                </p>
+              </div>
+            </div>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-xs">
+                <thead className="bg-slate-950 text-slate-400 uppercase tracking-wider font-semibold border-b border-slate-800">
+                  <tr>
+                    <th className="py-2.5 px-3">Dia</th>
+                    <th className="py-2.5 px-3 text-center">Visitas</th>
+                    <th className="py-2.5 px-3 text-center">Digitou Nº</th>
+                    <th className="py-2.5 px-3 text-center">Viu VSL 7m45s</th>
+                    <th className="py-2.5 px-3 text-center">/resultado</th>
+                    <th className="py-2.5 px-3 text-center">Viu Botão</th>
+                    <th className="py-2.5 px-3 text-center">Clicou Checkout</th>
+                    <th className="py-2.5 px-3 text-center">Taxa Visita→Checkout</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-800/60 font-medium">
+                  {data.dailyBreakdown.map(day => {
+                    const isSelected =
+                      (range === 'today' && day.date === data.filter.todayKey) ||
+                      (range === 'yesterday' && day.date === data.filter.yesterdayKey) ||
+                      (range === 'custom' && customDate === day.date);
+
+                    return (
+                      <tr
+                        key={day.date}
+                        onClick={() => handleSelectRange('custom', day.date)}
+                        className={`cursor-pointer transition ${
+                          isSelected
+                            ? 'bg-emerald-950/40 text-white'
+                            : 'hover:bg-slate-800/40 text-slate-300'
+                        }`}
+                      >
+                        <td className="py-2.5 px-3 font-bold">
+                          <span className="inline-flex items-center gap-1.5">
+                            {day.label}
+                            <span className="text-[10px] font-mono text-slate-500">({day.date})</span>
+                          </span>
+                        </td>
+                        <td className="py-2.5 px-3 text-center font-black text-white">{day.visitors}</td>
+                        <td className="py-2.5 px-3 text-center">{day.whatsapp}</td>
+                        <td className="py-2.5 px-3 text-center text-amber-300">{day.vsl7m45s}</td>
+                        <td className="py-2.5 px-3 text-center text-purple-300">{day.resultado}</td>
+                        <td className="py-2.5 px-3 text-center text-indigo-300">{day.offerSeen}</td>
+                        <td className="py-2.5 px-3 text-center font-black text-emerald-400">
+                          {day.checkoutClicked}
+                        </td>
+                        <td className="py-2.5 px-3 text-center">
+                          <span className="px-2 py-0.5 rounded bg-emerald-950/60 border border-emerald-700/40 text-emerald-300 font-bold">
+                            {day.checkoutRatePct}%
+                          </span>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+
         {/* ── RETENÇÃO DA VSL & SCROLL DEPTH ── */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-          {/* Card 1: Retenção da VSL */}
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xl">
             <div className="mb-4">
               <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
                 <Play className="w-5 h-5 text-amber-400" />
-                Retenção Segundo a Segundo na VSL
+                Retenção na VSL (De quem iniciou o vídeo)
               </h2>
               <p className="text-xs text-slate-400 mt-0.5">
-                Em qual minuto as pessoas estão desistindo do vídeo?
+                Quantos seguram o vídeo até o botão aparecer em 7m45s
               </p>
             </div>
 
             <div className="space-y-3">
-              <VslRetentionRow label="Primeiros 30 segundos" count={c?.vsl_30s || 0} total={c?.vsl_start || 1} />
-              <VslRetentionRow label="1 minuto de vídeo" count={c?.vsl_1m || 0} total={c?.vsl_start || 1} />
-              <VslRetentionRow label="2 minutos de vídeo" count={c?.vsl_2m || 0} total={c?.vsl_start || 1} />
-              <VslRetentionRow label="3 minutos de vídeo" count={c?.vsl_3m || 0} total={c?.vsl_start || 1} />
-              <VslRetentionRow label="5 minutos de vídeo" count={c?.vsl_5m || 0} total={c?.vsl_start || 1} />
-              <VslRetentionRow label="7m45s (Botão Liberado)" count={c?.vsl_7m45s || 0} total={c?.vsl_start || 1} highlight />
+              <VslRetentionRow label="Iniciaram a VSL" count={c?.vsl_start || 0} total={c?.vsl_start || 1} />
+              <VslRetentionRow label="Passaram de 30 segundos" count={c?.vsl_30s || 0} total={c?.vsl_start || 1} />
+              <VslRetentionRow label="Chegaram a 1 minuto" count={c?.vsl_1m || 0} total={c?.vsl_start || 1} />
+              <VslRetentionRow label="Chegaram a 3 minutos" count={c?.vsl_3m || 0} total={c?.vsl_start || 1} />
+              <VslRetentionRow label="Chegaram a 5 minutos" count={c?.vsl_5m || 0} total={c?.vsl_start || 1} />
+              <VslRetentionRow
+                label="7m45s (Botão Liberado)"
+                count={c?.vsl_7m45s || 0}
+                total={c?.vsl_start || 1}
+                highlight
+              />
             </div>
           </div>
 
-          {/* Card 2: Auditoria de Scroll */}
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xl">
             <div className="mb-4">
               <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
                 <ArrowDown className="w-5 h-5 text-indigo-400" />
-                Auditoria de Rolagem (Scroll) em /resultado
+                Rolagem (Scroll) na Página /resultado
               </h2>
               <p className="text-xs text-slate-400 mt-0.5">
-                A página é muito longa para o público de celular?
+                Base: {c?.resultado_view || 0} leads que abriram /resultado
               </p>
             </div>
 
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
                 <span className="text-xs text-slate-400 font-semibold">Rolaram 25%:</span>
-                <div className="text-xl sm:text-2xl font-black text-white mt-1">
-                  {c?.scroll_25 || 0}
-                </div>
+                <div className="text-xl sm:text-2xl font-black text-white mt-1">{c?.scroll_25 || 0}</div>
                 <span className="text-xs text-slate-400">
-                  {c?.resultado_view ? Math.round(((c?.scroll_25 || 0) / c.resultado_view) * 100) : 0}% dos visitantes
+                  {c?.resultado_view ? Math.round(((c?.scroll_25 || 0) / c.resultado_view) * 100) : 0}% dos que abriram
                 </span>
               </div>
 
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
                 <span className="text-xs text-slate-400 font-semibold">Rolaram 50%:</span>
-                <div className="text-xl sm:text-2xl font-black text-white mt-1">
-                  {c?.scroll_50 || 0}
-                </div>
+                <div className="text-xl sm:text-2xl font-black text-white mt-1">{c?.scroll_50 || 0}</div>
                 <span className="text-xs text-slate-400">
-                  {c?.resultado_view ? Math.round(((c?.scroll_50 || 0) / c.resultado_view) * 100) : 0}% dos visitantes
+                  {c?.resultado_view ? Math.round(((c?.scroll_50 || 0) / c.resultado_view) * 100) : 0}% dos que abriram
                 </span>
               </div>
 
               <div className="bg-slate-950 p-4 rounded-xl border border-slate-800">
                 <span className="text-xs text-slate-400 font-semibold">Rolaram 75%:</span>
-                <div className="text-xl sm:text-2xl font-black text-white mt-1">
-                  {c?.scroll_75 || 0}
-                </div>
+                <div className="text-xl sm:text-2xl font-black text-white mt-1">{c?.scroll_75 || 0}</div>
                 <span className="text-xs text-slate-400">
-                  {c?.resultado_view ? Math.round(((c?.scroll_75 || 0) / c.resultado_view) * 100) : 0}% dos visitantes
+                  {c?.resultado_view ? Math.round(((c?.scroll_75 || 0) / c.resultado_view) * 100) : 0}% dos que abriram
                 </span>
               </div>
 
-              <div className="bg-slate-950 p-4 rounded-xl border border-emerald-900/50 bg-emerald-950/20">
-                <span className="text-xs text-emerald-400 font-semibold">Enxergaram Botão:</span>
-                <div className="text-xl sm:text-2xl font-black text-emerald-300 mt-1">
-                  {c?.btn_in_view || 0}
-                </div>
+              <div className="p-4 rounded-xl border border-emerald-900/50 bg-emerald-950/20">
+                <span className="text-xs text-emerald-400 font-semibold">Viram Botão ($27):</span>
+                <div className="text-xl sm:text-2xl font-black text-emerald-300 mt-1">{c?.btn_in_view || 0}</div>
                 <span className="text-xs text-emerald-400/80 font-medium">
                   {c?.resultado_view ? Math.round(((c?.btn_in_view || 0) / c.resultado_view) * 100) : 0}% viram a oferta
                 </span>
@@ -489,16 +765,55 @@ export default function FunnelDashboard() {
           </div>
         </div>
 
-        {/* ── REGISTRO DE CADA PESSOA QUE ENTROU ── */}
+        {/* ── PAÍSES ── */}
+        {data?.countries && data.countries.length > 0 && (
+          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+            <h2 className="text-base font-bold text-white flex items-center gap-2 mb-3">
+              <Globe className="w-4 h-4 text-emerald-400" />
+              Origem dos Leads por País ({activeRangeLabel})
+            </h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              {data.countries.map((item, idx) => {
+                const cObj = getCountry(item.country);
+                return (
+                  <div
+                    key={idx}
+                    className={`p-3 rounded-xl border ${
+                      item.country === 'VE'
+                        ? 'bg-rose-950/20 border-rose-800/40'
+                        : 'bg-slate-950 border-slate-800'
+                    }`}
+                  >
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-xl">{cObj.flag}</span>
+                      <span className="font-semibold text-xs text-slate-200 truncate">{cObj.name}</span>
+                    </div>
+                    <div className="mt-2 flex items-baseline justify-between">
+                      <span className="text-lg font-black text-white">{item.count} leads</span>
+                      <span className="text-[11px] text-emerald-400 font-semibold">
+                        {item.clicked} checkout
+                      </span>
+                    </div>
+                    <div className="text-[10px] text-slate-500 mt-0.5">
+                      {item.vslCompleted} viram VSL · {item.sawBtn} oferta
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* ── REGISTRO INDIVIDUAL DE CADA LEAD ── */}
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xl overflow-hidden">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
             <div>
               <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
                 <Users className="w-5 h-5 text-emerald-400" />
-                Registro Individual de Cada Lead ({filteredSessions.length} registros)
+                Visitantes Únicos ({filteredSessions.length} registros em {activeRangeLabel})
               </h2>
               <p className="text-xs text-slate-400 mt-0.5">
-                Gravando país, dispositivo, tempo de VSL e rolagem de cada visitante
+                Cada linha representa 1 IP único, mostrando exatamente onde parou
               </p>
             </div>
 
@@ -506,7 +821,7 @@ export default function FunnelDashboard() {
               <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
               <input
                 type="text"
-                placeholder="Filtrar por país, cidade ou ID..."
+                placeholder="Filtrar país, cidade, etapa..."
                 value={searchTerm}
                 onChange={e => setSearchTerm(e.target.value)}
                 className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-9 pr-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500"
@@ -518,22 +833,21 @@ export default function FunnelDashboard() {
             <table className="w-full text-left text-xs">
               <thead className="bg-slate-950 text-slate-400 uppercase tracking-wider font-semibold border-b border-slate-800">
                 <tr>
-                  <th className="py-2.5 px-3">Hora</th>
-                  <th className="py-2.5 px-3">Lead / ID</th>
+                  <th className="py-2.5 px-3">Data / Hora</th>
                   <th className="py-2.5 px-3">Dispositivo</th>
                   <th className="py-2.5 px-3">País & Cidade</th>
                   <th className="py-2.5 px-3">Onde Parou</th>
-                  <th className="py-2.5 px-3 text-center">Tempo VSL</th>
+                  <th className="py-2.5 px-3 text-center">VSL</th>
                   <th className="py-2.5 px-3 text-center">Scroll</th>
                   <th className="py-2.5 px-3 text-center">Viu Oferta?</th>
-                  <th className="py-2.5 px-3 text-center">Clicou?</th>
+                  <th className="py-2.5 px-3 text-center">Status Final</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-800/60 font-medium">
                 {filteredSessions.length === 0 ? (
                   <tr>
-                    <td colSpan={9} className="py-8 text-center text-slate-500">
-                      Nenhum visitante correspondente aos filtros.
+                    <td colSpan={8} className="py-8 text-center text-slate-500">
+                      Nenhum visitante único encontrado neste período.
                     </td>
                   </tr>
                 ) : (
@@ -541,20 +855,21 @@ export default function FunnelDashboard() {
                     const cObj = getCountry(s.country);
                     return (
                       <tr key={idx} className="hover:bg-slate-800/40 transition">
-                        <td className="py-2.5 px-3 text-slate-400 font-mono text-[11px]">
+                        <td className="py-2.5 px-3 text-slate-400 font-mono text-[11px] whitespace-nowrap">
                           {s.firstSeenFormatted || 'Agora'}
                         </td>
-                        <td className="py-2.5 px-3 font-mono text-slate-300">
-                          {s.sessionId}
-                        </td>
-                        <td className="py-2.5 px-3 text-slate-300 flex items-center gap-1.5">
-                          <Smartphone className="w-3.5 h-3.5 text-slate-400" />
-                          {s.device}
+                        <td className="py-2.5 px-3 text-slate-300">
+                          <span className="inline-flex items-center gap-1.5">
+                            <Smartphone className="w-3.5 h-3.5 text-slate-400" />
+                            {s.device}
+                          </span>
                         </td>
                         <td className="py-2.5 px-3 text-slate-300">
                           <span className="inline-flex items-center gap-1.5">
                             <span className="text-base">{cObj.flag}</span>
-                            <span>{cObj.name} {s.city ? `(${s.city})` : ''}</span>
+                            <span>
+                              {cObj.name} {s.city ? `(${s.city})` : ''}
+                            </span>
                           </span>
                         </td>
                         <td className="py-2.5 px-3 text-slate-200">
@@ -576,9 +891,13 @@ export default function FunnelDashboard() {
                           )}
                         </td>
                         <td className="py-2.5 px-3 text-center">
-                          {s.clickedButton ? (
+                          {s.purchased ? (
+                            <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/50 text-[11px] font-bold">
+                              COMPROU ✅
+                            </span>
+                          ) : s.clickedButton ? (
                             <span className="px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-600/40 text-[11px] font-bold">
-                              COMPROU
+                              CHECKOUT
                             </span>
                           ) : (
                             <span className="text-slate-600">—</span>
@@ -592,7 +911,6 @@ export default function FunnelDashboard() {
             </table>
           </div>
         </div>
-
       </div>
     </div>
   );
@@ -602,33 +920,44 @@ function FunnelBarItem({
   stepNumber,
   label,
   count,
+  prevCount,
   total,
   colorClass,
-  subtext,
+  isFirst = false,
 }: {
   stepNumber: number;
   label: string;
   count: number;
+  prevCount: number;
   total: number;
   colorClass: string;
-  subtext: string;
+  isFirst?: boolean;
 }) {
-  const pct = Math.max(0, Math.min(100, Math.round((count / (total || 1)) * 100)));
+  const totalPct = Math.max(0, Math.min(100, Math.round((count / (total || 1)) * 100)));
+  const stepPct = isFirst
+    ? 100
+    : prevCount > 0
+    ? Math.max(0, Math.min(100, Math.round((count / prevCount) * 100)))
+    : 0;
 
   return (
     <div className="space-y-1.5">
-      <div className="flex items-center justify-between text-xs sm:text-sm">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs sm:text-sm">
         <div className="flex items-center gap-2">
-          <span className="w-5 h-5 rounded-full bg-slate-800 text-slate-300 flex items-center justify-center font-bold text-xs">
+          <span className="w-5 h-5 rounded-full bg-slate-800 text-slate-300 flex items-center justify-center font-bold text-xs flex-shrink-0">
             {stepNumber}
           </span>
           <span className="font-semibold text-white">{label}</span>
-          <span className="hidden sm:inline text-xs text-slate-400">({subtext})</span>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3 pl-7 sm:pl-0">
+          {!isFirst && (
+            <span className="text-[11px] text-slate-400">
+              {stepPct}% da etapa anterior
+            </span>
+          )}
           <span className="font-black text-white text-sm sm:text-base">{count}</span>
-          <span className="text-xs font-semibold text-slate-400 w-12 text-right">
-            {pct}%
+          <span className="text-xs font-bold text-emerald-400 w-11 text-right">
+            {totalPct}%
           </span>
         </div>
       </div>
@@ -636,7 +965,7 @@ function FunnelBarItem({
       <div className="w-full bg-slate-950 rounded-full h-3 overflow-hidden border border-slate-800">
         <div
           className={`h-full rounded-full transition-all duration-500 ${colorClass}`}
-          style={{ width: `${Math.max(pct, count > 0 ? 3 : 0)}%` }}
+          style={{ width: `${Math.max(totalPct, count > 0 ? 2 : 0)}%` }}
         />
       </div>
     </div>
@@ -657,9 +986,11 @@ function VslRetentionRow({
   const pct = Math.max(0, Math.min(100, Math.round((count / (total || 1)) * 100)));
 
   return (
-    <div className={`p-2.5 rounded-lg border flex items-center justify-between text-xs ${
-      highlight ? 'bg-emerald-950/20 border-emerald-800/40' : 'bg-slate-950 border-slate-800'
-    }`}>
+    <div
+      className={`p-2.5 rounded-lg border flex items-center justify-between text-xs ${
+        highlight ? 'bg-emerald-950/20 border-emerald-800/40' : 'bg-slate-950 border-slate-800'
+      }`}
+    >
       <span className={highlight ? 'text-emerald-300 font-bold' : 'text-slate-300'}>{label}</span>
       <div className="flex items-center gap-2 font-mono">
         <span className="text-white font-bold">{count}</span>
