@@ -368,8 +368,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
             if (
               availablePaymentMethods &&
               (availablePaymentMethods.applePay ||
-                availablePaymentMethods.googlePay ||
-                availablePaymentMethods.link)
+                availablePaymentMethods.googlePay)
             ) {
               setExpressAvailable(true);
             }
@@ -383,7 +382,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
             paymentMethods: {
               applePay: 'auto',
               googlePay: 'auto',
-              link: 'auto',
+              link: 'never',
             },
             emailRequired: true,
             billingAddressRequired: true,
