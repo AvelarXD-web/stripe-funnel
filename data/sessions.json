@@ -14215,10 +14215,11 @@
         "content": "02|120251361252080291"
       },
       "firstSeen": 1796136951765,
-      "lastSeen": 1796136951765,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796136973274,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
-        "form_view": 1796136951765
+        "form_view": 1796136951765,
+        "vsl_start": 1796136973274
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
