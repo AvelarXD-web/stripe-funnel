@@ -111,10 +111,11 @@
         "content": null
       },
       "firstSeen": 1796136397071,
-      "lastSeen": 1796136409164,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796136409695,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
         "resultado_view": 1796136397071,
+        "vsl_start": 1796136409695,
         "form_submit": 1796136409164
       },
       "maxScroll": 0,
