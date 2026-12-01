@@ -507,8 +507,8 @@
       "currentStep": "resultado_botao_clicado",
       "steps": {
         "resultado_view": 1795706771492,
-        "vsl_start": 1796136409695,
         "form_submit": 1796136409164,
+        "vsl_start": 1796136409695,
         "scroll_25": 1795706772683,
         "scroll_50": 1795706773127,
         "btn_in_view": 1795706773123,
@@ -14101,8 +14101,8 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796135868881,
-      "lastSeen": 1796136629837,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796136631361,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "vsl_start": 1796135876494,
         "vsl_30s": 1796135906590,
@@ -14114,7 +14114,8 @@
         "form_view": 1796135868900,
         "form_submit": 1796135876506,
         "vsl_cta_revealed": 1796136616638,
-        "vsl_cta_clicked": 1796136629837
+        "vsl_cta_clicked": 1796136629827,
+        "resultado_view": 1796136631361
       },
       "maxScroll": 0,
       "vslSecondsWatched": 466
