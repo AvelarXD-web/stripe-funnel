@@ -503,8 +503,8 @@
         "content": null
       },
       "firstSeen": 1795706771492,
-      "lastSeen": 1796136557031,
-      "currentStep": "resultado_scroll_75",
+      "lastSeen": 1796136595762,
+      "currentStep": "resultado_botao_clicado",
       "steps": {
         "resultado_view": 1795706771492,
         "form_submit": 1796136409164,
