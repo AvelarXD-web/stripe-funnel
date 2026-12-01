@@ -87,8 +87,8 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796136379344,
-      "lastSeen": 1796136401903,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796136402108,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
         "form_view": 1796136384157,
         "form_submit": 1796136400844,
