@@ -76,6 +76,7 @@
     {
       "sessionId": "s_tvsglll_mx4t83w0",
       "ip": "67.224.***",
+      "ipHash": "e434a6c5d1a4147d",
       "country": "PR",
       "city": "San Juan",
       "device": "Android Móvel",
@@ -86,10 +87,11 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796136379344,
-      "lastSeen": 1796136384157,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796136400844,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
-        "form_view": 1796136384157
+        "form_view": 1796136384157,
+        "form_submit": 1796136400844
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
