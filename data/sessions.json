@@ -1,94 +1,120 @@
-[
-  {
-    "sessionId": "s_di2l7md_mx4sx64b",
-    "ip": "186.189***",
-    "country": "CL",
-    "city": "Santiago",
-    "device": "iPhone (iOS)",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
-      "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
-      "content": "02|120251361224890291"
+{
+  "version": 2,
+  "resetAt": 0,
+  "sessions": [
+    {
+      "sessionId": "s_di2l7md_mx4sx64b",
+      "ip": "186.189***",
+      "country": "CL",
+      "city": "Santiago",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
+        "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
+        "content": "02|120251361224890291"
+      },
+      "firstSeen": 1796135876559,
+      "lastSeen": 1796136343336,
+      "currentStep": "vsl_7m45s",
+      "steps": {
+        "vsl_start": 1796136151413,
+        "vsl_30s": 1796136181391,
+        "vsl_1m": 1796136211453,
+        "vsl_2m": 1796136271505,
+        "vsl_5m": 1796136181373,
+        "vsl_3m": 1796136331573,
+        "vsl_7m45s": 1796136343336
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 466
     },
-    "firstSeen": 1796135876559,
-    "lastSeen": 1796136343336,
-    "currentStep": "vsl_7m45s",
-    "steps": {
-      "vsl_start": 1796136151413,
-      "vsl_30s": 1796136181391,
-      "vsl_1m": 1796136211453,
-      "vsl_2m": 1796136271505,
-      "vsl_5m": 1796136181373,
-      "vsl_3m": 1796136331573,
-      "vsl_7m45s": 1796136343336
+    {
+      "sessionId": "s_y1io1wa_mx4szwgk",
+      "ip": "172.59.***",
+      "country": "PR",
+      "city": "San Juan",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP ] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251361252060291",
+        "medium": "Novo conjunto de anúncios de Vendas|120251361252070291",
+        "content": "02|120251361252080291"
+      },
+      "firstSeen": 1796135996301,
+      "lastSeen": 1796136011495,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_view": 1796135996417,
+        "form_submit": 1796136011495
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     },
-    "maxScroll": 0,
-    "vslSecondsWatched": 466
-  },
-  {
-    "sessionId": "s_y1io1wa_mx4szwgk",
-    "ip": "172.59.***",
-    "country": "PR",
-    "city": "San Juan",
-    "device": "iPhone (iOS)",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP ] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251361252060291",
-      "medium": "Novo conjunto de anúncios de Vendas|120251361252070291",
-      "content": "02|120251361252080291"
+    {
+      "sessionId": "s_f6pwwax_mx4t040y",
+      "ip": "131.221***",
+      "country": "DO",
+      "city": "San Ignacio de Sabaneta",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
+        "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
+        "content": "02|120251361224890291"
+      },
+      "firstSeen": 1796136006157,
+      "lastSeen": 1796136010038,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_view": 1796136006157,
+        "form_submit": 1796136010038
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     },
-    "firstSeen": 1796135996301,
-    "lastSeen": 1796136011495,
-    "currentStep": "etapa_1_numero_enviado",
-    "steps": {
-      "form_view": 1796135996417,
-      "form_submit": 1796136011495
+    {
+      "sessionId": "s_tvsglll_mx4t83w0",
+      "ip": "67.224.***",
+      "country": "PR",
+      "city": "San Juan",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
+        "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
+        "content": "02|120251361224890291"
+      },
+      "firstSeen": 1796136379344,
+      "lastSeen": 1796136384157,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796136384157
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     },
-    "maxScroll": 0,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_f6pwwax_mx4t040y",
-    "ip": "131.221***",
-    "country": "DO",
-    "city": "San Ignacio de Sabaneta",
-    "device": "iPhone (iOS)",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
-      "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
-      "content": "02|120251361224890291"
-    },
-    "firstSeen": 1796136006157,
-    "lastSeen": 1796136010038,
-    "currentStep": "etapa_1_numero_enviado",
-    "steps": {
-      "form_view": 1796136006157,
-      "form_submit": 1796136010038
-    },
-    "maxScroll": 0,
-    "vslSecondsWatched": 0
-  },
-  {
-    "sessionId": "s_tvsglll_mx4t83w0",
-    "ip": "67.224.***",
-    "country": "PR",
-    "city": "San Juan",
-    "device": "Android Móvel",
-    "utm": {
-      "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
-      "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
-      "content": "02|120251361224890291"
-    },
-    "firstSeen": 1796136379344,
-    "lastSeen": 1796136384157,
-    "currentStep": "etapa_1_formulario",
-    "steps": {
-      "form_view": 1796136384157
-    },
-    "maxScroll": 0,
-    "vslSecondsWatched": 0
-  }
-]
+    {
+      "sessionId": "s_xcxeq27_mwxpg4i2",
+      "ip": "177.124.6***",
+      "ipHash": "880943d525f00753",
+      "country": "BR",
+      "city": "Camboriú",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796136397071,
+      "lastSeen": 1796136397071,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796136397071
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    }
+  ]
+}
