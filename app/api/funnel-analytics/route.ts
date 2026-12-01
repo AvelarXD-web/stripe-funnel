@@ -304,7 +304,7 @@ async function putToGitHub(payload: CloudPayload, sha?: string): Promise<{ ok: b
   const base64Content = Buffer.from(jsonString).toString('base64');
 
   const body: Record<string, any> = {
-    message: `update funnel analytics [${trimmedSessions.length} visitors]`,
+    message: `update funnel analytics [${trimmedSessions.length} visitors] [skip ci]`,
     content: base64Content,
     branch: GITHUB_BRANCH,
   };
