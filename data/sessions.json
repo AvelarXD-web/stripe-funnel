@@ -507,8 +507,8 @@
       "currentStep": "resultado_scroll_25",
       "steps": {
         "resultado_view": 1795706771492,
-        "form_submit": 1796136409164,
         "vsl_start": 1796136409695,
+        "form_submit": 1796136409164,
         "scroll_25": 1795706772683,
         "scroll_50": 1795706773127,
         "btn_in_view": 1795706773123,
@@ -14176,18 +14176,19 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796136379344,
-      "lastSeen": 1796136520994,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796136580972,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796136384157,
         "form_submit": 1796136400844,
         "vsl_start": 1796136401903,
         "vsl_30s": 1796136430897,
         "vsl_1m": 1796136460957,
-        "vsl_2m": 1796136520954
+        "vsl_2m": 1796136520954,
+        "vsl_3m": 1796136580972
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     }
   ]
 }
