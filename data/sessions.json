@@ -5994,6 +5994,7 @@
     {
       "sessionId": "s_9qnduw5_mwz3l1bp",
       "ip": "177.124***",
+      "ipHash": "880943d525f00753",
       "country": "BR",
       "city": "Camboriú",
       "device": "Mac",
@@ -6004,7 +6005,7 @@
         "content": null
       },
       "firstSeen": 1795790981524,
-      "lastSeen": 1796038623991,
+      "lastSeen": 1796139734752,
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1795790981524,
@@ -14232,6 +14233,7 @@
         "vsl_1m": 1796137033172,
         "vsl_2m": 1796137093192,
         "vsl_3m": 1796137153142,
+        "vsl_cta_revealed": 1796137551430,
         "vsl_7m45s": 1796137552466,
         "vsl_5m": 1796137552466,
         "vsl_cta_clicked": 1796137554788,
