@@ -1,21 +1,44 @@
 [
   {
-    "sessionId": "s_gabslij_mx4nxuw1",
-    "ip": "189.217***",
-    "country": "MX",
-    "city": "Mexico City",
+    "sessionId": "s_hcjiz67_mx4pnnkr",
+    "ip": "186.150***",
+    "country": "DO",
+    "city": "Santiago de los Caballeros",
     "device": "iPhone (iOS)",
     "utm": {
       "source": "FB",
-      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120251361224880291",
-      "medium": "Novo conjunto de anúncios de Vendas|120251361224900291",
-      "content": "02|120251361224890291"
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP ] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251361252060291",
+      "medium": "Novo conjunto de anúncios de Vendas|120251361252070291",
+      "content": "02|120251361252080291"
     },
-    "firstSeen": 1796127503606,
-    "lastSeen": 1796127503606,
+    "firstSeen": 1796130386735,
+    "lastSeen": 1796130386735,
     "currentStep": "etapa_1_formulario",
     "steps": {
-      "form_view": 1796127503606
+      "form_view": 1796130386735
+    },
+    "maxScroll": 0,
+    "vslSecondsWatched": 0
+  },
+  {
+    "sessionId": "s_mbw10dk_mx4poi3q",
+    "ip": "186.150***",
+    "country": "DO",
+    "city": "Santiago de los Caballeros",
+    "device": "iPhone (iOS)",
+    "utm": {
+      "source": "FB",
+      "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP ] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120251361252060291",
+      "medium": "Novo conjunto de anúncios de Vendas|120251361252070291",
+      "content": "02|120251361252080291"
+    },
+    "firstSeen": 1796130425598,
+    "lastSeen": 1796130438798,
+    "currentStep": "etapa_2_vsl_iniciada",
+    "steps": {
+      "form_view": 1796130425598,
+      "form_submit": 1796130438756,
+      "vsl_start": 1796130438798
     },
     "maxScroll": 0,
     "vslSecondsWatched": 0
