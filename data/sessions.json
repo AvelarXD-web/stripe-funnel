@@ -14175,17 +14175,18 @@
         "content": "02|120251361224890291"
       },
       "firstSeen": 1796136379344,
-      "lastSeen": 1796136460962,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796136520994,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796136384157,
         "form_submit": 1796136400844,
         "vsl_start": 1796136401903,
         "vsl_30s": 1796136430897,
-        "vsl_1m": 1796136460962
+        "vsl_1m": 1796136460962,
+        "vsl_2m": 1796136520994
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     }
   ]
 }
