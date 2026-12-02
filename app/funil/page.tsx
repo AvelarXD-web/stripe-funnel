@@ -80,6 +80,18 @@ interface FunnelData {
     purchased: number;
     checkoutRatePct: number;
   }>;
+  onlineCount?: number;
+  onlineNow?: Array<{
+    sessionId: string;
+    device: string;
+    country: string;
+    city: string;
+    currentStep: string;
+    rawStep: string;
+    vslWatched: string;
+    maxScroll: string;
+    secondsAgo: number;
+  }>;
   recentSessions: Array<{
     sessionId: string;
     device: string;
@@ -96,6 +108,7 @@ interface FunnelData {
     purchased: boolean;
     secondsAgo: number;
     firstSeenFormatted?: string;
+    lastSeenFormatted?: string;
     dateKey?: string;
   }>;
   filter: {
@@ -165,10 +178,12 @@ export default function FunnelDashboard() {
   );
 
   const fetchAnalytics = useCallback(
-    async (forceFresh = false) => {
+    async (forceFresh = true) => {
       try {
-        const qs = buildQueryString(forceFresh ? { refresh: '1' } : undefined);
-        const res = await fetch(`/api/funnel-analytics?${qs}`);
+        const extra: Record<string, string> = { _t: String(Date.now()) };
+        if (forceFresh) extra.refresh = '1';
+        const qs = buildQueryString(extra);
+        const res = await fetch(`/api/funnel-analytics?${qs}`, { cache: 'no-store' });
         const json = await res.json();
         if (json && json.counts) {
           setData(json);
@@ -184,9 +199,9 @@ export default function FunnelDashboard() {
 
   useEffect(() => {
     setLoading(true);
-    fetchAnalytics(false);
+    fetchAnalytics(true);
     if (!autoRefresh) return;
-    const interval = setInterval(() => fetchAnalytics(false), 5000);
+    const interval = setInterval(() => fetchAnalytics(true), 4000);
     return () => clearInterval(interval);
   }, [fetchAnalytics, autoRefresh]);
 
@@ -333,7 +348,7 @@ export default function FunnelDashboard() {
                   : 'bg-slate-900 border-slate-700 text-slate-400'
               }`}
             >
-              {autoRefresh ? '● Ao vivo (5s)' : 'Pausado'}
+              {autoRefresh ? '● Ao vivo (4s)' : 'Pausado'}
             </button>
 
             <button
@@ -420,6 +435,57 @@ export default function FunnelDashboard() {
               )}
             </span>
           </div>
+        </div>
+
+        {/* ── VISITANTES ONLINE AGORA (TEMPO REAL) ── */}
+        <div className="bg-slate-900 border border-emerald-500/30 rounded-2xl p-4 shadow-lg">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+            <div className="flex items-center gap-2.5">
+              <span className="relative flex h-3 w-3">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+              </span>
+              <h2 className="text-sm sm:text-base font-bold text-white">
+                Visitantes Online Agora (Últimos 5 min):{' '}
+                <span className="text-emerald-400 font-black">{data?.onlineCount || 0}</span>
+              </h2>
+            </div>
+            <span className="text-[11px] text-slate-400">
+              Atualiza sozinho a cada 4 segundos (inclui IPs recorrentes ao vivo)
+            </span>
+          </div>
+
+          {!data?.onlineNow || data.onlineNow.length === 0 ? (
+            <div className="text-xs text-slate-500 bg-slate-950/70 border border-slate-800 rounded-xl px-3.5 py-2.5">
+              Nenhum visitante ativo nos últimos 5 minutos neste momento.
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+              {data.onlineNow.map((v, idx) => {
+                const cObj = getCountry(v.country);
+                return (
+                  <div
+                    key={idx}
+                    className="bg-slate-950 border border-emerald-900/50 rounded-xl p-3 flex flex-col gap-1.5"
+                  >
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="inline-flex items-center gap-1.5 font-bold text-white">
+                        <span>{cObj.flag}</span>
+                        <span>{cObj.name}{v.city ? ` (${v.city})` : ''}</span>
+                      </span>
+                      <span className="text-[11px] font-mono text-emerald-400">
+                        {v.secondsAgo < 60 ? `há ${v.secondsAgo}s` : `há ${Math.floor(v.secondsAgo / 60)}m`}
+                      </span>
+                    </div>
+                    <div className="flex items-center justify-between text-[11px] text-slate-400">
+                      <span className="truncate max-w-[190px] text-slate-200 font-medium">{v.currentStep}</span>
+                      <span className="font-mono text-amber-300">VSL {v.vslWatched} · {v.maxScroll}</span>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
         </div>
 
         {/* ── ALERTA DE DIAGNÓSTICO ── */}
@@ -856,7 +922,12 @@ export default function FunnelDashboard() {
                     return (
                       <tr key={idx} className="hover:bg-slate-800/40 transition">
                         <td className="py-2.5 px-3 text-slate-400 font-mono text-[11px] whitespace-nowrap">
-                          {s.firstSeenFormatted || 'Agora'}
+                          <div>{s.lastSeenFormatted || s.firstSeenFormatted || 'Agora'}</div>
+                          {s.secondsAgo <= 300 && (
+                            <div className="text-[10px] text-emerald-400 font-semibold">
+                              ● ativo há {s.secondsAgo < 60 ? `${s.secondsAgo}s` : `${Math.floor(s.secondsAgo / 60)}m`}
+                            </div>
+                          )}
                         </td>
                         <td className="py-2.5 px-3 text-slate-300">
                           <span className="inline-flex items-center gap-1.5">

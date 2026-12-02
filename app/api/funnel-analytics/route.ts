@@ -420,20 +420,17 @@ async function loadSessions(forceFresh = false): Promise<Map<string, FunnelSessi
 }
 
 const IMMEDIATE_SYNC_EVENTS = new Set([
-  'form_submit',
-  'vsl_cta_clicked',
-  'resultado_view',
-  'btn_clicked',
-  'checkout_view',
-  'checkout_success',
-]);
-
-const FAST_SYNC_EVENTS = new Set([
   'form_view',
+  'form_submit',
   'vsl_start',
   'vsl_7m45s',
   'vsl_cta_revealed',
+  'vsl_cta_clicked',
+  'resultado_view',
   'btn_in_view',
+  'btn_clicked',
+  'checkout_view',
+  'checkout_success',
 ]);
 
 async function persistSessions(store: Map<string, FunnelSession>, event: string) {
@@ -449,11 +446,7 @@ async function persistSessions(store: Map<string, FunnelSession>, event: string)
   const now = Date.now();
   const sinceSync = now - (globalThis.__last_cloud_sync || 0);
 
-  if (IMMEDIATE_SYNC_EVENTS.has(event)) {
-    await syncToGitHubSafe(store);
-  } else if (FAST_SYNC_EVENTS.has(event) && sinceSync > 2500) {
-    await syncToGitHubSafe(store);
-  } else if (sinceSync > 10000) {
+  if (IMMEDIATE_SYNC_EVENTS.has(event) || sinceSync > 4000) {
     await syncToGitHubSafe(store);
   }
 }
@@ -701,8 +694,9 @@ function filterByDateRange(
 
   const filtered = sessions.filter(s => {
     if (!fromKey || !toKey) return true;
-    const dKey = getBrtDateKey(s.firstSeen);
-    return dKey >= fromKey && dKey <= toKey;
+    const dFirst = getBrtDateKey(s.firstSeen);
+    const dLast = getBrtDateKey(s.lastSeen || s.firstSeen);
+    return (dFirst >= fromKey && dFirst <= toKey) || (dLast >= fromKey && dLast <= toKey);
   });
 
   return { filtered, fromKey, toKey, todayKey, yesterdayKey };
@@ -1025,10 +1019,17 @@ export async function GET(req: Request) {
     // 2. Histórico diário completo (sempre deduplicado por IP dentro de cada dia)
     const byDayMap = new Map<string, FunnelSession[]>();
     for (const s of allRawSessions) {
-      const dKey = getBrtDateKey(s.firstSeen);
-      const arr = byDayMap.get(dKey) || [];
-      arr.push(s);
-      byDayMap.set(dKey, arr);
+      const dFirst = getBrtDateKey(s.firstSeen);
+      const arr1 = byDayMap.get(dFirst) || [];
+      arr1.push(s);
+      byDayMap.set(dFirst, arr1);
+
+      const dLast = getBrtDateKey(s.lastSeen || s.firstSeen);
+      if (dLast !== dFirst) {
+        const arr2 = byDayMap.get(dLast) || [];
+        arr2.push(s);
+        byDayMap.set(dLast, arr2);
+      }
     }
 
     const dailyBreakdown = Array.from(byDayMap.entries())
@@ -1091,6 +1092,26 @@ export async function GET(req: Request) {
       }
     }
 
+    // 4. Visitantes Online Agora (últimos 5 minutos, deduplicados por IP)
+    const ONLINE_WINDOW_MS = 5 * 60 * 1000;
+    const onlineRaw = allRawSessions.filter(s => now - (s.lastSeen || s.firstSeen) <= ONLINE_WINDOW_MS);
+    const onlineDeduped = deduplicateForAnalysis(onlineRaw)
+      .sort((a, b) => (b.lastSeen || b.firstSeen) - (a.lastSeen || a.firstSeen))
+      .map(s => {
+        const f = classifyLead(s);
+        return {
+          sessionId: s.sessionId.slice(0, 10),
+          device: s.device,
+          country: s.country,
+          city: s.city,
+          currentStep: f.stoppedLabel,
+          rawStep: s.currentStep,
+          vslWatched: Math.round(s.vslSecondsWatched || 0) + 's',
+          maxScroll: (s.maxScroll || 0) + '%',
+          secondsAgo: Math.max(0, Math.round((now - (s.lastSeen || s.firstSeen)) / 1000)),
+        };
+      });
+
     const recentSessions = classifiedLeads
       .sort((a, b) => b.session.lastSeen - a.session.lastSeen)
       .slice(0, 150)
@@ -1110,7 +1131,8 @@ export async function GET(req: Request) {
         purchased: f.purchased,
         secondsAgo: Math.max(0, Math.round((now - s.lastSeen) / 1000)),
         firstSeenFormatted: formatBrtDateTime(s.firstSeen),
-        dateKey: getBrtDateKey(s.firstSeen),
+        lastSeenFormatted: formatBrtDateTime(s.lastSeen || s.firstSeen),
+        dateKey: getBrtDateKey(s.lastSeen || s.firstSeen),
       }));
 
     return NextResponse.json(
@@ -1120,6 +1142,8 @@ export async function GET(req: Request) {
         bottleneck,
         countries,
         dailyBreakdown,
+        onlineCount: onlineDeduped.length,
+        onlineNow: onlineDeduped.slice(0, 30),
         recentSessions,
         filter: {
           range,
@@ -1132,7 +1156,13 @@ export async function GET(req: Request) {
         cloudSyncStatus: 'Ativo e Atômico (Merge Seguro + IP Único)',
         lastUpdated: new Date().toLocaleTimeString('pt-BR', { timeZone: BRT_TZ }),
       },
-      { status: 200, headers: CORS_HEADERS }
+      {
+        status: 200,
+        headers: {
+          ...CORS_HEADERS,
+          'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',
+        },
+      }
     );
   } catch (err: any) {
     return NextResponse.json(
