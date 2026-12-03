@@ -13066,8 +13066,8 @@
         "content": "Novo anúncio de Vendas|120251956402260223"
       },
       "firstSeen": 1796028054931,
-      "lastSeen": 1796309200609,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796309206447,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796028054931,
         "form_submit": 1796028063301,
