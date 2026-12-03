@@ -14453,10 +14453,11 @@
         "content": null
       },
       "firstSeen": 1796295029251,
-      "lastSeen": 1796295029251,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796295043379,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
-        "form_view": 1796295029251
+        "form_view": 1796295029251,
+        "vsl_cta_clicked": 1796295043379
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
@@ -14501,6 +14502,50 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796295035909
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_4xww32t_mx7foo5x",
+      "ip": "57.141.1***",
+      "ipHash": "f11e95f37f70334b",
+      "country": "US",
+      "city": "Dallas",
+      "device": "Móvil / Web",
+      "utm": {
+        "source": "FB",
+        "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP+%28TODAS%29%5D+-+%5BATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D|120252789033730548",
+        "medium": "Novo+conjunto+de+an%C3%BAncios%2",
+        "content": null
+      },
+      "firstSeen": 1796295036011,
+      "lastSeen": 1796295036011,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796295036011
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_lxto3hu_mx7foo9l",
+      "ip": "57.141.1***",
+      "ipHash": "3a24e741b1266b9e",
+      "country": "US",
+      "city": "Dallas",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP+%28TODAS%29%5D+-+%5BATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D|120252789033730548",
+        "medium": "Novo+conjunto+de+an%C3%BAncios%2",
+        "content": null
+      },
+      "firstSeen": 1796295036104,
+      "lastSeen": 1796295036104,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796295036104
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
