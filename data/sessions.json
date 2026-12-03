@@ -16442,6 +16442,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_wrbcrtv_mx7nhmmu",
+      "ip": "181.95.1***",
+      "ipHash": "c4f7d859b15af2a0",
+      "country": "AR",
+      "city": "Catamarca",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796308144715,
+      "lastSeen": 1796308144715,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796308144715
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
