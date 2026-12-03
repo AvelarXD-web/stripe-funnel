@@ -24610,16 +24610,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339229802,
-      "lastSeen": 1796339442885,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796339473113,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796339229802,
         "form_submit": 1796339412983,
         "vsl_start": 1796339413036,
-        "vsl_30s": 1796339442885
+        "vsl_30s": 1796339442885,
+        "vsl_1m": 1796339473113
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_cfaicqn_mx860no3",
