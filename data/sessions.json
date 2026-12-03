@@ -16150,6 +16150,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_3j40c6m_mx7mpcho",
+      "ip": "205.164.1***",
+      "ipHash": "2af45fe1c41d4a18",
+      "country": "MX",
+      "city": "Ayotlán",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FBjLj6b11753c290664aa01dad534",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548::IwZXh0bgNhZW0BMABwZG9mAWZkaWQWUTZiD7fVOEuvl6LotvTCuvcKMet7-mFkaWQBqzlQK3ulRHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8wv9YXhANHD0Gha8TjogUPVbyhoh9sjJKeJyeWHGgYraWkze2Uq9e5n7YUdg_aem_mSWf_i6Ajs2pwY62P6s8aQ::"
+      },
+      "firstSeen": 1796306966187,
+      "lastSeen": 1796306966187,
+      "currentStep": "resultado_botao_clicado",
+      "steps": {
+        "btn_clicked": 1796306966187
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
