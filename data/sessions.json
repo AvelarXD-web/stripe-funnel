@@ -15525,6 +15525,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_w2f7d1u_mx7luceg",
+      "ip": "181.115.6***",
+      "ipHash": "821ef2e8500e8e5a",
+      "country": "HN",
+      "city": "Intibucá",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796305378538,
+      "lastSeen": 1796305378538,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796305378538
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
