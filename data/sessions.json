@@ -19274,6 +19274,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_49hdjkh_mx7vqb5a",
+      "ip": "107.122.1***",
+      "ipHash": "b7c4e0050795e71a",
+      "country": "US",
+      "city": "Fort Myers",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796321988582,
+      "lastSeen": 1796321988582,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796321988582
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
