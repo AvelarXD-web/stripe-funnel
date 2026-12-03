@@ -22785,8 +22785,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796333924055,
-      "lastSeen": 1796334501200,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796334502102,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796333924055,
         "vsl_start": 1796334014983,
@@ -22797,7 +22797,8 @@
         "vsl_5m": 1796334310155,
         "vsl_cta_revealed": 1796334475219,
         "vsl_7m45s": 1796334475153,
-        "vsl_cta_clicked": 1796334501200
+        "vsl_cta_clicked": 1796334501200,
+        "resultado_view": 1796334502102
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -22908,6 +22909,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_kfg2v0f_mx8377bm",
+      "ip": "177.245.1***",
+      "ipHash": "171b640d7a6f9919",
+      "country": "MX",
+      "city": "Villa Nicolás Romero",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796334531859,
+      "lastSeen": 1796334531859,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796334531859
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
