@@ -18678,6 +18678,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_42cwy3t_mx7tlivd",
+      "ip": "181.78.2***",
+      "ipHash": "584bb7ee07887808",
+      "country": "CO",
+      "city": "Barranquilla",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796318399438,
+      "lastSeen": 1796318399438,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796318399438
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
