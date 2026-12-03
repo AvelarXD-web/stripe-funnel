@@ -14359,10 +14359,11 @@
         "content": null
       },
       "firstSeen": 1796272565912,
-      "lastSeen": 1796294769901,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796294886970,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
-        "form_view": 1796272565912
+        "form_view": 1796272565912,
+        "resultado_view": 1796294886970
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
