@@ -14321,10 +14321,11 @@
         "content": null
       },
       "firstSeen": 1796262046772,
-      "lastSeen": 1796262073878,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796262074795,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
         "form_view": 1796262046772,
+        "vsl_start": 1796262074795,
         "form_submit": 1796262073878
       },
       "maxScroll": 0,
