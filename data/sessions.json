@@ -21065,8 +21065,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796329209552,
-      "lastSeen": 1796329995771,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796330030412,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796329209552,
         "form_submit": 1796329321231,
@@ -21080,9 +21080,10 @@
         "vsl_cta_revealed": 1796329919824,
         "vsl_cta_clicked": 1796329931290,
         "resultado_view": 1796329934770,
-        "scroll_25": 1796329995771
+        "scroll_25": 1796329995771,
+        "scroll_50": 1796330030412
       },
-      "maxScroll": 25,
+      "maxScroll": 50,
       "vslSecondsWatched": 465
     },
     {
@@ -21244,8 +21245,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329516050,
-      "lastSeen": 1796330004514,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796330034952,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796329516050,
         "vsl_start": 1796329534183,
@@ -21258,9 +21259,11 @@
         "vsl_cta_revealed": 1796329998905,
         "vsl_7m45s": 1796329999238,
         "vsl_cta_clicked": 1796330003778,
-        "resultado_view": 1796330004514
+        "resultado_view": 1796330004514,
+        "scroll_25": 1796330033349,
+        "scroll_50": 1796330034952
       },
-      "maxScroll": 0,
+      "maxScroll": 53,
       "vslSecondsWatched": 465
     },
     {
@@ -21432,15 +21435,16 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796329978170,
-      "lastSeen": 1796330002416,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796330032297,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796329978170,
         "form_submit": 1796330002332,
-        "vsl_start": 1796330002416
+        "vsl_start": 1796330002416,
+        "vsl_30s": 1796330032297
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     }
   ]
 }
