@@ -5677,6 +5677,7 @@
     {
       "sessionId": "s_63q5kvl_mwz1a1cw",
       "ip": "74.255.***",
+      "ipHash": "45c477098862ba37",
       "country": "US",
       "city": "Memphis",
       "device": "iPhone (iOS)",
@@ -5687,7 +5688,7 @@
         "content": "2|120251948652710223"
       },
       "firstSeen": 1795787109708,
-      "lastSeen": 1795958020517,
+      "lastSeen": 1796324632728,
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_submit": 1795787111766,
