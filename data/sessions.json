@@ -18080,18 +18080,19 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796316089833,
-      "lastSeen": 1796316285706,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796316345677,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796316089833,
         "vsl_start": 1796316165757,
         "form_submit": 1796316165655,
         "vsl_30s": 1796316195656,
         "vsl_1m": 1796316225475,
-        "vsl_2m": 1796316285706
+        "vsl_2m": 1796316285706,
+        "vsl_3m": 1796316345677
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_adxa130_mx7sahv2",
