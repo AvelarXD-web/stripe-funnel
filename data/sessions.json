@@ -23790,6 +23790,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_bc3qwk7_mx84uaao",
+      "ip": "77.131.3***",
+      "ipHash": "8a9c04cc185c8db3",
+      "country": "FR",
+      "city": "Bignicourt-sur-Saulx",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796337289117,
+      "lastSeen": 1796337289117,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796337289117
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
