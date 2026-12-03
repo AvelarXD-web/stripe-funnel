@@ -21204,15 +21204,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329462342,
-      "lastSeen": 1796333799397,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796333829342,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796329462342,
         "form_submit": 1796333799327,
-        "vsl_start": 1796333799397
+        "vsl_start": 1796333799397,
+        "vsl_30s": 1796333829342
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_z8zccv0_mx8070tb",
