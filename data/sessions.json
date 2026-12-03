@@ -18832,6 +18832,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_it3cfsp_mx7twx3s",
+      "ip": "131.196.1***",
+      "ipHash": "9e3ae080a8e0c353",
+      "country": "BR",
+      "city": "Ilha Comprida",
+      "device": "Mac",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796318936700,
+      "lastSeen": 1796318936700,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796318936700
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
