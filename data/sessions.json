@@ -24428,15 +24428,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339038294,
-      "lastSeen": 1796339133736,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796339163707,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796339038294,
         "form_submit": 1796339109797,
-        "vsl_start": 1796339133736
+        "vsl_start": 1796339133736,
+        "vsl_30s": 1796339163707
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_gv45n16_mx85x2o6",
