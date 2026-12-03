@@ -14659,11 +14659,11 @@
         "vsl_start": 1796300526892,
         "vsl_30s": 1796300556884,
         "vsl_1m": 1796300587007,
+        "vsl_cta_revealed": 1796301437353,
+        "vsl_7m45s": 1796301436562,
         "vsl_2m": 1796301436562,
         "vsl_3m": 1796301436562,
-        "vsl_5m": 1796301436562,
-        "vsl_7m45s": 1796301436562,
-        "vsl_cta_revealed": 1796301437353
+        "vsl_5m": 1796301436562
       },
       "maxScroll": 0,
       "vslSecondsWatched": 909
@@ -14732,8 +14732,8 @@
       "currentStep": "resultado_botao_clicado",
       "steps": {
         "form_view": 1796301012514,
-        "form_submit": 1796301052023,
         "vsl_start": 1796301052815,
+        "form_submit": 1796301052023,
         "vsl_30s": 1796301082103,
         "vsl_1m": 1796301112007,
         "vsl_2m": 1796301172027,
@@ -14768,9 +14768,9 @@
       "lastSeen": 1796301673179,
       "currentStep": "resultado_botao_clicado",
       "steps": {
-        "form_submit": 1796301073661,
         "form_view": 1796301054179,
         "vsl_start": 1796301073638,
+        "form_submit": 1796301073661,
         "vsl_30s": 1796301103694,
         "vsl_1m": 1796301133564,
         "vsl_2m": 1796301193666,
@@ -14807,15 +14807,15 @@
       "currentStep": "resultado_botao_clicado",
       "steps": {
         "form_view": 1796301310979,
-        "vsl_start": 1796301333581,
         "form_submit": 1796301333668,
+        "vsl_start": 1796301333581,
         "vsl_30s": 1796301363435,
         "vsl_1m": 1796301393491,
         "vsl_2m": 1796301453551,
         "vsl_3m": 1796301513616,
         "vsl_5m": 1796301633829,
-        "vsl_7m45s": 1796301798893,
         "vsl_cta_revealed": 1796301798493,
+        "vsl_7m45s": 1796301798893,
         "vsl_cta_clicked": 1796301807949,
         "resultado_view": 1796301809289,
         "scroll_25": 1796301830300,
@@ -14877,8 +14877,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796301541134,
-      "lastSeen": 1796302041099,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796302041198,
+      "currentStep": "vsl_cta_liberado",
       "steps": {
         "form_view": 1796301541134,
         "form_submit": 1796301562433,
@@ -14888,6 +14888,7 @@
         "vsl_2m": 1796301696159,
         "vsl_3m": 1796301756126,
         "vsl_5m": 1796301876151,
+        "vsl_cta_revealed": 1796302041198,
         "vsl_7m45s": 1796302041099
       },
       "maxScroll": 0,
