@@ -20300,18 +20300,19 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796327346974,
-      "lastSeen": 1796327519163,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796327579058,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796327346974,
         "form_submit": 1796327398810,
         "vsl_start": 1796327398833,
         "vsl_30s": 1796327429045,
         "vsl_1m": 1796327459078,
-        "vsl_2m": 1796327519163
+        "vsl_2m": 1796327519163,
+        "vsl_3m": 1796327579058
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_tomms2t_mx7yz4b7",
@@ -20331,6 +20332,50 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796327437158
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_ci8l4tf_mx7z1pzn",
+      "ip": "172.59.2***",
+      "ipHash": "b1f8cf2db1f3b325",
+      "country": "US",
+      "city": "New York City",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FBjLj6b11c371d9b1a268d444bf1d",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548::PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUTZwF4-vpxAjIJrmoUa87O_iqqqbK2FkaWQBqzlQK5BlxHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp-_6WrrYhSDB5oYGTcWrofSwOkKwIFED7ObXOwzmgk0aJYKLYZ9K4e7yDgf__aem_-zAo_Vq2yHfBz6Xy4MTBXQ::"
+      },
+      "firstSeen": 1796327557389,
+      "lastSeen": 1796327557389,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796327557389
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_qv73xcc_mx7z25x1",
+      "ip": "79.117.7***",
+      "ipHash": "8ff959d90334d2fb",
+      "country": "ES",
+      "city": "Madrid",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796327579282,
+      "lastSeen": 1796327579282,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796327579282
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
