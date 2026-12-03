@@ -16971,8 +16971,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796310879347,
-      "lastSeen": 1796311353389,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796311358063,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796310879347,
         "form_submit": 1796310882983,
@@ -16983,7 +16983,8 @@
         "vsl_3m": 1796311068047,
         "vsl_5m": 1796311188054,
         "vsl_7m45s": 1796311353389,
-        "vsl_cta_revealed": 1796311353121
+        "vsl_cta_revealed": 1796311353121,
+        "vsl_cta_clicked": 1796311358063
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -17002,17 +17003,40 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796311209618,
-      "lastSeen": 1796311295631,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796311355394,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796311209618,
         "vsl_start": 1796311235731,
         "form_submit": 1796311235646,
         "vsl_30s": 1796311265717,
-        "vsl_1m": 1796311295631
+        "vsl_1m": 1796311295631,
+        "vsl_2m": 1796311355394
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_ghemro6_mx7peh2v",
+      "ip": "172.58.2***",
+      "ipHash": "c8fc29fa51a25d5c",
+      "country": "US",
+      "city": "Baltimore",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796311356560,
+      "lastSeen": 1796311356560,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796311356560
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
