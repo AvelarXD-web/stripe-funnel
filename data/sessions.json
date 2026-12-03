@@ -18078,6 +18078,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_adxa130_mx7sahv2",
+      "ip": "166.199.1***",
+      "ipHash": "6b77ea0416f5ad38",
+      "country": "US",
+      "city": "Gainesville",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796316209652,
+      "lastSeen": 1796316209652,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796316209652
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
