@@ -24565,12 +24565,12 @@
         "vsl_2m": 1796339301637,
         "vsl_3m": 1796339361539,
         "vsl_5m": 1796339482114,
+        "vsl_cta_clicked": 1796339654374,
         "vsl_cta_revealed": 1796339647580,
         "vsl_7m45s": 1796339647591,
-        "resultado_view": 1796339650217,
-        "vsl_cta_clicked": 1796339654374,
-        "scroll_25": 1796339687126,
         "scroll_50": 1796339687180,
+        "scroll_25": 1796339687126,
+        "resultado_view": 1796339650217,
         "btn_in_view": 1796339693945,
         "scroll_75": 1796339696544,
         "btn_clicked": 1796339727190
@@ -24656,8 +24656,8 @@
         "vsl_2m": 1796339532963,
         "vsl_3m": 1796339592710,
         "vsl_5m": 1796339713104,
-        "vsl_7m45s": 1796339877994,
-        "vsl_cta_revealed": 1796339877981
+        "vsl_cta_revealed": 1796339877981,
+        "vsl_7m45s": 1796339877994
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -24687,8 +24687,8 @@
         "vsl_2m": 1796339449859,
         "vsl_3m": 1796339509594,
         "vsl_5m": 1796339629821,
-        "vsl_cta_revealed": 1796339794937,
         "vsl_7m45s": 1796339794581,
+        "vsl_cta_revealed": 1796339794937,
         "vsl_cta_clicked": 1796339809083,
         "resultado_view": 1796339810270,
         "scroll_25": 1796339898122,
@@ -24728,13 +24728,13 @@
         "vsl_5m": 1796339627757,
         "vsl_cta_revealed": 1796339792802,
         "vsl_7m45s": 1796339792890,
+        "vsl_cta_clicked": 1796339795849,
         "resultado_view": 1796339797031,
         "scroll_25": 1796339805734,
         "scroll_50": 1796339815111,
         "btn_in_view": 1796339821741,
         "scroll_75": 1796339828526,
-        "scroll_100": 1796339829122,
-        "vsl_cta_clicked": 1796339795849
+        "scroll_100": 1796339829122
       },
       "maxScroll": 91,
       "vslSecondsWatched": 465
@@ -24803,8 +24803,8 @@
       "currentStep": "resultado_scroll_100",
       "steps": {
         "form_view": 1796339906801,
-        "vsl_start": 1796339919603,
         "form_submit": 1796339919484,
+        "vsl_start": 1796339919603,
         "vsl_30s": 1796339949729,
         "vsl_1m": 1796339979632,
         "vsl_2m": 1796340039758,
@@ -24913,20 +24913,21 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796340083789,
-      "lastSeen": 1796340430541,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796340607066,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796340083789,
-        "vsl_start": 1796340130275,
         "form_submit": 1796340129925,
+        "vsl_start": 1796340130275,
         "vsl_30s": 1796340160255,
         "vsl_1m": 1796340190286,
         "vsl_2m": 1796340250181,
         "vsl_3m": 1796340309992,
-        "vsl_5m": 1796340430541
+        "vsl_5m": 1796340430541,
+        "vsl_7m45s": 1796340607066
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_ke4zrm8_mx86j1y8",
@@ -24953,8 +24954,8 @@
         "vsl_2m": 1796340257964,
         "vsl_3m": 1796340318038,
         "vsl_5m": 1796340437941,
-        "vsl_cta_revealed": 1796340603057,
-        "vsl_7m45s": 1796340603094
+        "vsl_7m45s": 1796340603094,
+        "vsl_cta_revealed": 1796340603057
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -25120,8 +25121,8 @@
         "form_view": 1796340381549,
         "form_submit": 1796340400574,
         "vsl_start": 1796340400720,
-        "vsl_30s": 1796340430383,
         "vsl_1m": 1796340460387,
+        "vsl_30s": 1796340430383,
         "vsl_2m": 1796340520739,
         "vsl_3m": 1796340580732
       },
@@ -25146,8 +25147,8 @@
       "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796340459772,
-        "vsl_start": 1796340526959,
         "form_submit": 1796340526916,
+        "vsl_start": 1796340526959,
         "vsl_30s": 1796340556824,
         "vsl_1m": 1796340586858
       },
