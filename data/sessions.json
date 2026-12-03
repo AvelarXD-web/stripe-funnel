@@ -16782,6 +16782,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 300
+    },
+    {
+      "sessionId": "s_fa1gtc0_mx7onqoe",
+      "ip": "184.19.1***",
+      "ipHash": "556dda43e1ee0277",
+      "country": "US",
+      "city": "Fort Wayne",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796310109237,
+      "lastSeen": 1796310109237,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796310109237
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
