@@ -17397,8 +17397,8 @@
         "content": null
       },
       "firstSeen": 1796313742694,
-      "lastSeen": 1796315545894,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796315723895,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796313742694,
         "form_submit": 1796313778874,
