@@ -22452,6 +22452,7 @@
       "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
         "form_view": 1796332644324,
+        "form_submit": 1796332652658,
         "vsl_start": 1796332652833
       },
       "maxScroll": 0,
