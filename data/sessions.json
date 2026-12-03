@@ -18258,16 +18258,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796316477356,
-      "lastSeen": 1796317703788,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796317733633,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796316477356,
         "vsl_start": 1796317676050,
         "form_submit": 1796317673976,
-        "vsl_30s": 1796317703788
+        "vsl_30s": 1796317703788,
+        "vsl_1m": 1796317733633
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_ps1deta_mx7sgit9",
@@ -18535,18 +18536,19 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796317541292,
-      "lastSeen": 1796317682449,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796317742586,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796317541292,
         "form_submit": 1796317551325,
         "vsl_start": 1796317562494,
         "vsl_30s": 1796317592317,
         "vsl_1m": 1796317622362,
-        "vsl_2m": 1796317682449
+        "vsl_2m": 1796317682449,
+        "vsl_3m": 1796317742586
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_zudyw7n_mx7t6mbb",
@@ -18566,6 +18568,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796317708509
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_c2u4ewv_mx7t7241",
+      "ip": "157.100.1***",
+      "ipHash": "efa529303d48b83c",
+      "country": "EC",
+      "city": "Guayaquil",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796317728805,
+      "lastSeen": 1796317728805,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796317728805
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
