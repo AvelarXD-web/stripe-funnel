@@ -25716,6 +25716,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_hihdlgb_mx87il9o",
+      "ip": "79.117.2***",
+      "ipHash": "9cb61ba42bb4fd82",
+      "country": "ES",
+      "city": "Santa Lucía",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796341781674,
+      "lastSeen": 1796341781674,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796341781674
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
