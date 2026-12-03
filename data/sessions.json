@@ -2778,6 +2778,7 @@
     {
       "sessionId": "s_q5nl98c_mwy9v2dw",
       "ip": "186.77.***",
+      "ipHash": "875a1ee05da8dfad",
       "country": "NI",
       "city": "Managua",
       "device": "Android Móvel",
@@ -2788,8 +2789,8 @@
         "content": "Novo anúncio de Vendas|120251901988620223"
       },
       "firstSeen": 1795741060949,
-      "lastSeen": 1795741916222,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796317728210,
+      "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1795741061795,
         "form_submit": 1795741375927,
