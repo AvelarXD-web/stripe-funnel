@@ -23172,15 +23172,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796335867664,
-      "lastSeen": 1796335925077,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796335955101,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796335867664,
         "vsl_start": 1796335925077,
-        "form_submit": 1796335924751
+        "form_submit": 1796335924751,
+        "vsl_30s": 1796335955101
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_kn7rffh_mx840ikx",
