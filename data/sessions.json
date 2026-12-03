@@ -24448,8 +24448,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339038294,
-      "lastSeen": 1796339598586,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796339601350,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796339038294,
         "form_submit": 1796339109797,
@@ -24459,10 +24459,11 @@
         "vsl_2m": 1796339253686,
         "vsl_3m": 1796339313801,
         "vsl_5m": 1796339434205,
-        "vsl_cta_revealed": 1796339598586
+        "vsl_cta_revealed": 1796339598586,
+        "vsl_7m45s": 1796339601350
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 467
     },
     {
       "sessionId": "s_gv45n16_mx85x2o6",
