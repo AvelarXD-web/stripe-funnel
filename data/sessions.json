@@ -24307,6 +24307,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_iwtr3jc_mx85peqa",
+      "ip": "89.131.1***",
+      "ipHash": "07719c53781b727d",
+      "country": "ES",
+      "city": "Bigues i Riells",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796338741910,
+      "lastSeen": 1796338741910,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796338741910
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
