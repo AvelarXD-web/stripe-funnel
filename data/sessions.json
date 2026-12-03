@@ -14438,6 +14438,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_vdwuxx6_mx7foiad",
+      "ip": "57.141.1***",
+      "ipHash": "5dcb169682763f6c",
+      "country": "US",
+      "city": "Dallas",
+      "device": "Mac",
+      "utm": {
+        "source": "FB",
+        "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP%5D+-+%5BATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D+%E2%80%94+C%C3%B3pia|120252789116420548",
+        "medium": "Novo+conjunto+de+an",
+        "content": null
+      },
+      "firstSeen": 1796295029251,
+      "lastSeen": 1796295029251,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796295029251
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
