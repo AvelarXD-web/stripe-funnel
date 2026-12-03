@@ -14732,6 +14732,29 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_fetsa5x_mx7j9nsg",
+      "ip": "35.33.1***",
+      "ipHash": "c8134016caba60fd",
+      "country": "US",
+      "city": "Ashburn",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796301054179,
+      "lastSeen": 1796301073638,
+      "currentStep": "etapa_2_vsl_iniciada",
+      "steps": {
+        "form_view": 1796301054179,
+        "vsl_start": 1796301073638
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
