@@ -25358,10 +25358,33 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341065014,
-      "lastSeen": 1796341092712,
+      "lastSeen": 1796341094229,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_view": 1796341065014,
+        "form_submit": 1796341094229
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_mvagldc_mx8740tt",
+      "ip": "200.68.1***",
+      "ipHash": "133e80ae5e798d74",
+      "country": "MX",
+      "city": "Zapopan",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796341100309,
+      "lastSeen": 1796341100309,
       "currentStep": "etapa_1_formulario",
       "steps": {
-        "form_view": 1796341065014
+        "form_view": 1796341100309
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
