@@ -17381,17 +17381,40 @@
         "content": null
       },
       "firstSeen": 1796313742694,
-      "lastSeen": 1796313839129,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796313899204,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796313742694,
         "form_submit": 1796313778874,
         "vsl_start": 1796313778896,
         "vsl_30s": 1796313808904,
-        "vsl_1m": 1796313839129
+        "vsl_1m": 1796313839129,
+        "vsl_2m": 1796313899204
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_5w1ixg8_mx7qwxxm",
+      "ip": "190.62.8***",
+      "ipHash": "72fee07a56b1f843",
+      "country": "SV",
+      "city": "San Salvador",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796313899281,
+      "lastSeen": 1796313899281,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796313899281
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
