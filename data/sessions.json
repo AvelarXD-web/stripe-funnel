@@ -24674,8 +24674,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339266038,
-      "lastSeen": 1796339629821,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796339794581,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796339266038,
         "form_submit": 1796339329852,
@@ -24684,10 +24684,11 @@
         "vsl_1m": 1796339389540,
         "vsl_2m": 1796339449859,
         "vsl_3m": 1796339509594,
-        "vsl_5m": 1796339629821
+        "vsl_5m": 1796339629821,
+        "vsl_7m45s": 1796339794581
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_umiphol_mx861r7g",
