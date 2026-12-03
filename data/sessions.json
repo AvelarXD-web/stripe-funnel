@@ -16517,10 +16517,11 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796308283652,
-      "lastSeen": 1796308283652,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796308344172,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
-        "form_view": 1796308283652
+        "form_view": 1796308283652,
+        "form_submit": 1796308344172
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
