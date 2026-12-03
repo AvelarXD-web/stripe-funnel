@@ -22746,15 +22746,16 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796333924055,
-      "lastSeen": 1796334040446,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796334070324,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796333924055,
         "vsl_start": 1796334014983,
-        "vsl_30s": 1796334040446
+        "vsl_30s": 1796334040446,
+        "vsl_1m": 1796334070324
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_972iimh_mx82wafu",
