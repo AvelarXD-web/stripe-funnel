@@ -60,6 +60,9 @@ export async function POST(req: Request) {
         } else if (orderType === 'upsell-2') {
           productId = productId || FUNNEL_CONFIG.upsell2.id;
           productName = productName || FUNNEL_CONFIG.upsell2.name;
+        } else if (orderType === 'back-redirect') {
+          productId = productId || FUNNEL_CONFIG.backRedirect.id;
+          productName = productName || FUNNEL_CONFIG.backRedirect.name;
         } else {
           productId = productId || FUNNEL_CONFIG.frontend.id;
           productName = productName || FUNNEL_CONFIG.frontend.name;

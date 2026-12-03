@@ -12,9 +12,16 @@ import { FUNNEL_CONFIG, CurrencyConfig } from '@/lib/funnel-config';
 
 interface CheckoutFormProps {
   currencyConfig: CurrencyConfig;
+  offerType?: 'frontend' | 'back-redirect';
 }
 
-export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
+export default function CheckoutForm({
+  currencyConfig,
+  offerType = 'frontend',
+}: CheckoutFormProps) {
+  const isBackRedirect = offerType === 'back-redirect';
+  const activeOfferConfig = isBackRedirect ? FUNNEL_CONFIG.backRedirect : FUNNEL_CONFIG.frontend;
+  const activeOfferPricing = isBackRedirect ? currencyConfig.backRedirect : currencyConfig.frontend;
   const stripe = useStripe();
   const elements = useElements();
 
@@ -161,6 +168,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
             email: customerEmail,
             name: customerName,
             currency: currencyConfig.code,
+            offerType,
             tracking: getTrackingParams(),
           }),
         });
@@ -197,7 +205,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
         localStorage.setItem('funnel_currency', currencyConfig.code);
         localStorage.setItem(
           'funnel_orders',
-          JSON.stringify([`${FUNNEL_CONFIG.frontend.name} (${currencyConfig.frontend.displayPrice})`])
+          JSON.stringify([`${activeOfferConfig.name} (${activeOfferPricing.displayPrice})`])
         );
       }
 
@@ -288,6 +296,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
             email: trimmedEmail,
             name: trimmedName,
             currency: currencyConfig.code,
+            offerType,
             tracking: getTrackingParams(),
           }),
         });
@@ -321,7 +330,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
         localStorage.setItem('funnel_currency', currencyConfig.code);
         localStorage.setItem(
           'funnel_orders',
-          JSON.stringify([`${FUNNEL_CONFIG.frontend.name} (${currencyConfig.frontend.displayPrice})`])
+          JSON.stringify([`${activeOfferConfig.name} (${activeOfferPricing.displayPrice})`])
         );
       }
 
@@ -351,7 +360,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
           msgLower.includes('fondos insuficientes') ||
           msgLower.includes('saldo insuficiente');
 
-        if (isInsufficientFunds) {
+        if (!isBackRedirect && isInsufficientFunds) {
           try {
             const paymentIntentId = clientSecret.split('_secret_')[0];
             const redirectUrl = getUpsellRedirectUrl(customerId);
@@ -464,7 +473,7 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
             lineItems: [
               {
                 name: 'La Verdad Acesso',
-                amount: currencyConfig.frontend.price,
+                amount: activeOfferPricing.price,
               },
             ],
           }}

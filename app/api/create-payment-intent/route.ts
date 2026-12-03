@@ -30,7 +30,8 @@ async function autoRegisterApplePayDomain(host?: string | null) {
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const { email, name, tracking = {}, currency: requestedCurrency } = body;
+    const { email, name, tracking = {}, currency: requestedCurrency, offerType } = body;
+    const isBackRedirect = offerType === 'back-redirect';
 
     const trimmedEmail = (typeof email === 'string' ? email : '').trim().toLowerCase();
     const trimmedName = (typeof name === 'string' ? name : '').trim();
@@ -48,10 +49,12 @@ export async function POST(req: Request) {
 
     // Ensure Whitehat Catalog exists in Stripe (100% compliant SaaS / Analytics product)
     const whitehatCatalog = await ensureWhitehatCatalog();
-    const whitehatFrontend = whitehatCatalog?.frontend;
+    const whitehatItem = isBackRedirect ? whitehatCatalog?.['back-redirect'] : whitehatCatalog?.frontend;
+    const funnelOffer = isBackRedirect ? FUNNEL_CONFIG.backRedirect : FUNNEL_CONFIG.frontend;
 
-    // Fixed USD currency ($27.00 USD) - No currency conversions
+    // Fixed USD currency ($27.00 frontend / $19.00 back-redirect)
     const currencyConfig = getCurrencyConfig();
+    const offerPricing = isBackRedirect ? currencyConfig.backRedirect : currencyConfig.frontend;
     const ipCountry = req.headers.get('x-vercel-ip-country') || req.headers.get('cf-ipcountry') || 'UNKNOWN';
 
     // Filter tracking metadata for UTMify (Stripe metadata requires string key/values <= 500 chars)
@@ -80,27 +83,27 @@ export async function POST(req: Request) {
 
     // 2. Create the PaymentIntent linked to the official Whitehat Catalog Product!
     const paymentIntent = await stripe.paymentIntents.create({
-      amount: currencyConfig.frontend.price,
+      amount: offerPricing.price,
       currency: currencyConfig.code,
       customer: customer.id,
       setup_future_usage: 'off_session',
-      description: whitehatFrontend?.name || 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
+      description: whitehatItem?.name || 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
       statement_descriptor_suffix: 'DATA REPORT',
       automatic_payment_methods: {
         enabled: true,
         allow_redirects: 'always',
       },
       metadata: {
-        order_type: 'frontend',
-        product_id: FUNNEL_CONFIG.frontend.id,
-        product_name: FUNNEL_CONFIG.frontend.name,
+        order_type: isBackRedirect ? 'back-redirect' : 'frontend',
+        product_id: funnelOffer.id,
+        product_name: funnelOffer.name,
         country: ipCountry || 'UNKNOWN',
-        stripe_product_id: whitehatFrontend?.productId || 'prod_frontend',
-        stripe_price_id: whitehatFrontend?.priceId || 'price_frontend',
-        stripe_product_name: whitehatFrontend?.name || 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
-        front_display_name: FUNNEL_CONFIG.frontend.name,
+        stripe_product_id: whitehatItem?.productId || (isBackRedirect ? 'prod_back' : 'prod_frontend'),
+        stripe_price_id: whitehatItem?.priceId || (isBackRedirect ? 'price_back' : 'price_frontend'),
+        stripe_product_name: whitehatItem?.name || 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
+        front_display_name: funnelOffer.name,
         currency: currencyConfig.code.toUpperCase(),
-        display_price: currencyConfig.frontend.displayPrice,
+        display_price: offerPricing.displayPrice,
         customer_email: trimmedEmail,
         customer_name: trimmedName || '',
         ...trackingMetadata,
@@ -111,9 +114,9 @@ export async function POST(req: Request) {
       clientSecret: paymentIntent.client_secret,
       customerId: customer.id,
       currency: currencyConfig.code,
-      amount: currencyConfig.frontend.price,
-      displayPrice: currencyConfig.frontend.displayPrice,
-      productName: whitehatFrontend?.name || FUNNEL_CONFIG.frontend.name,
+      amount: offerPricing.price,
+      displayPrice: offerPricing.displayPrice,
+      productName: whitehatItem?.name || funnelOffer.name,
     });
   } catch (error: any) {
     console.error('Error creating payment intent:', error);

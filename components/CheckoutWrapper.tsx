@@ -14,25 +14,32 @@ import {
 const publishableKey = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY || '';
 const stripePromise = publishableKey ? loadStripe(publishableKey) : null;
 
-export default function CheckoutWrapper() {
+export default function CheckoutWrapper({
+  offerType = 'frontend',
+}: {
+  offerType?: 'frontend' | 'back-redirect';
+}) {
+  const isBackRedirect = offerType === 'back-redirect';
   // Synchronous detection: 0ms delay, instantaneous paint!
   const [currencyConfig] = useState<CurrencyConfig>(() => {
     return detectCurrencySynchronous();
   });
+  const activeOffer = isBackRedirect ? currencyConfig.backRedirect : currencyConfig.frontend;
 
   // Fire InitiateCheckout to UTMify Tracker & Meta Pixel
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
-    const alreadyFired = sessionStorage.getItem('utmify_ic_dispatched');
+    const icKey = isBackRedirect ? 'utmify_ic_back_dispatched' : 'utmify_ic_dispatched';
+    const alreadyFired = sessionStorage.getItem(icKey);
     if (!alreadyFired) {
-      sessionStorage.setItem('utmify_ic_dispatched', 'true');
+      sessionStorage.setItem(icKey, 'true');
 
       // 1. Meta Pixel InitiateCheckout
       try {
         if ((window as any).fbq) {
           (window as any).fbq('track', 'InitiateCheckout', {
-            value: currencyConfig.frontend.price / (currencyConfig.isZeroDecimal ? 1 : 100),
+            value: activeOffer.price / (currencyConfig.isZeroDecimal ? 1 : 100),
             currency: currencyConfig.code.toUpperCase(),
           });
         }
@@ -66,12 +73,12 @@ export default function CheckoutWrapper() {
         setTimeout(() => clearInterval(interval), 5000);
       }
     }
-  }, [currencyConfig]);
+  }, [currencyConfig, activeOffer.price, isBackRedirect]);
 
   // Pixel-perfect Stripe Appearance
   const options = useMemo(() => ({
     mode: 'payment' as const,
-    amount: currencyConfig.frontend.price,
+    amount: activeOffer.price,
     currency: currencyConfig.code,
     setupFutureUsage: 'off_session' as const,
     locale: 'es' as const,
@@ -115,15 +122,15 @@ export default function CheckoutWrapper() {
         },
       },
     },
-  }), [currencyConfig.code, currencyConfig.frontend.price]);
+  }), [currencyConfig.code, activeOffer.price]);
 
   // Formatted price string for Stripe clean look
   const displayPriceText = useMemo(() => {
     if (currencyConfig.code.toLowerCase() === 'usd') {
-      return 'US$ 27,00';
+      return activeOffer.displayPrice;
     }
-    return currencyConfig.frontend.displayPrice;
-  }, [currencyConfig]);
+    return activeOffer.displayPrice;
+  }, [currencyConfig.code, activeOffer.displayPrice]);
 
   return (
     <div className="min-h-screen bg-[#f8fafc] sm:bg-[#f6f9fc] flex flex-col justify-start sm:justify-center items-center px-4 py-5 sm:py-12 antialiased">
@@ -146,7 +153,7 @@ export default function CheckoutWrapper() {
         {/* Stripe Elements Form */}
         {stripePromise && (
           <Elements stripe={stripePromise} options={options}>
-            <CheckoutForm currencyConfig={currencyConfig} />
+            <CheckoutForm currencyConfig={currencyConfig} offerType={offerType} />
           </Elements>
         )}
       </div>

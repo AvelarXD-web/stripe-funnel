@@ -1,7 +1,7 @@
 import { stripe } from '@/lib/stripe';
 
 export interface WhitehatProductConfig {
-  key: 'frontend' | 'upsell-1' | 'upsell-2';
+  key: 'frontend' | 'back-redirect' | 'upsell-1' | 'upsell-2';
   name: string;
   description: string;
   unitAmount: number; // in cents
@@ -14,6 +14,13 @@ export const WHITEHAT_PRODUCTS: WhitehatProductConfig[] = [
     name: 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
     description: 'Acesso instantâneo à plataforma digital de análise, métricas e relatório consolidado.',
     unitAmount: 2700, // $27.00 USD
+    currency: 'usd',
+  },
+  {
+    key: 'back-redirect',
+    name: 'DataAnalytics Pro - Relatório Digital de Análise e Métricas (Essencial)',
+    description: 'Acesso instantâneo à plataforma digital de análise e relatório consolidado com condição especial.',
+    unitAmount: 1900, // $19.00 USD
     currency: 'usd',
   },
   {

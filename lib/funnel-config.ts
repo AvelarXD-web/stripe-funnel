@@ -15,6 +15,7 @@ export interface CurrencyConfig {
   name: string;
   isZeroDecimal?: boolean;
   frontend: { price: number; displayPrice: string };
+  backRedirect: { price: number; displayPrice: string };
   upsell1: { price: number; displayPrice: string };
   upsell2: { price: number; displayPrice: string };
 }
@@ -26,6 +27,7 @@ export const SUPPORTED_CURRENCIES: Record<string, CurrencyConfig> = {
     flag: '🇺🇸',
     name: 'USD ($)',
     frontend: { price: 2700, displayPrice: 'US$ 27,00' },
+    backRedirect: { price: 1900, displayPrice: 'US$ 19,00' },
     upsell1: { price: 4700, displayPrice: '$47.00 USD' },
     upsell2: { price: 3700, displayPrice: '$37.00 USD' },
   },
@@ -66,6 +68,22 @@ export const FUNNEL_CONFIG = {
     displayPrice: 'US$ 27,00',
     tagline: 'Acceso instantáneo a La Verdad - Tu Reporte Completo',
     description: 'Acceso inmediato a tu informe detallado y confidencial.',
+    features: [
+      'Acceso inmediato y confidencial',
+      'Reporte detallado desbloqueado',
+      'Monitoreo anónimo y seguro',
+      'Garantía de satisfacción',
+    ],
+  },
+
+  // Back Redirect offer: Default USD ($19.00)
+  backRedirect: {
+    id: 'back-redirect',
+    name: 'La Verdad - Acceso a tu Reporte (Descuento)',
+    price: 1900, // $19.00
+    displayPrice: 'US$ 19,00',
+    tagline: 'Acceso instantáneo con descuento exclusivo',
+    description: 'Acceso inmediato a tu informe detallado y confidencial con descuento.',
     features: [
       'Acceso inmediato y confidencial',
       'Reporte detallado desbloqueado',
