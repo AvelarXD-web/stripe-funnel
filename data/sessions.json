@@ -14315,14 +14315,14 @@
       "city": "Catacamas",
       "device": "iPhone (iOS)",
       "utm": {
-        "source": null,
+        "source": "jLj6b10c8a0caf23c6505cb89bf",
         "campaign": null,
         "medium": null,
         "content": null
       },
       "firstSeen": 1796262046772,
-      "lastSeen": 1796262548960,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796262552470,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796262046772,
         "vsl_start": 1796262074795,
@@ -14334,7 +14334,8 @@
         "vsl_5m": 1796262373476,
         "vsl_cta_revealed": 1796262540362,
         "vsl_7m45s": 1796262540382,
-        "vsl_cta_clicked": 1796262548960
+        "vsl_cta_clicked": 1796262548960,
+        "resultado_view": 1796262552470
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
