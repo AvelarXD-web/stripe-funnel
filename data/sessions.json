@@ -17397,8 +17397,8 @@
         "content": null
       },
       "firstSeen": 1796313742694,
-      "lastSeen": 1796315080847,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796315110800,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796313742694,
         "form_submit": 1796313778874,
