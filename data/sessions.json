@@ -15216,6 +15216,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 180
+    },
+    {
+      "sessionId": "s_oa2ck5v_mx7kzdgo",
+      "ip": "200.8.1***",
+      "ipHash": "60f666b8f9c34459",
+      "country": "VE",
+      "city": "Alto Barinas",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796303932703,
+      "lastSeen": 1796303932703,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796303932703
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
