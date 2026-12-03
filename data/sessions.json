@@ -17771,8 +17771,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796315391530,
-      "lastSeen": 1796315986369,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796316116299,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796315391530,
         "form_submit": 1796315396489,
@@ -17785,9 +17785,10 @@
         "vsl_7m45s": 1796315976568,
         "vsl_cta_revealed": 1796315978176,
         "vsl_cta_clicked": 1796315985613,
-        "resultado_view": 1796315986369
+        "resultado_view": 1796315986369,
+        "scroll_25": 1796316116299
       },
-      "maxScroll": 0,
+      "maxScroll": 26,
       "vslSecondsWatched": 532
     },
     {
@@ -17871,8 +17872,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796315613203,
-      "lastSeen": 1796316105408,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796316117778,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796315613203,
         "form_submit": 1796315640410,
@@ -17883,7 +17884,8 @@
         "vsl_3m": 1796315820364,
         "vsl_5m": 1796315940412,
         "vsl_7m45s": 1796316105310,
-        "vsl_cta_revealed": 1796316105408
+        "vsl_cta_revealed": 1796316105408,
+        "vsl_cta_clicked": 1796316117778
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -18002,15 +18004,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796316052710,
-      "lastSeen": 1796316082562,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796316112553,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_submit": 1796316052710,
         "vsl_start": 1796316052827,
-        "vsl_30s": 1796316082562
+        "vsl_30s": 1796316082562,
+        "vsl_1m": 1796316112553
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_4n6ltx1_mx7s7xc4",
