@@ -16025,8 +16025,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTbnXcw7V2OGiELI3vQMOrhxpDafsWFkaWQBqzlQK5BlxHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8AO9W02ywUmU2JFRURXKI0m9XFe1tc_7FUFypuWzEj2mSSy0Gkka36e5J_Pw_aem_Pq7qZzQsuBK_A_BSnrcJYg::"
       },
       "firstSeen": 1796306414604,
-      "lastSeen": 1796309636966,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796309666798,
+      "currentStep": "vsl_1m",
       "steps": {
         "resultado_view": 1796306414604,
         "scroll_25": 1796306468072,
@@ -16705,8 +16705,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796309588352,
-      "lastSeen": 1796309652444,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796309686413,
+      "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796309588352,
         "vsl_start": 1796309652444,
