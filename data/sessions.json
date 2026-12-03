@@ -15499,6 +15499,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_fkcpivh_mx7lssx5",
+      "ip": "202.5.1***",
+      "ipHash": "6a39ed5d7f8e8dc1",
+      "country": "MX",
+      "city": "Ecatepec de Morelos",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796305306826,
+      "lastSeen": 1796305306826,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796305306826
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
