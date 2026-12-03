@@ -18505,17 +18505,18 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796317522986,
-      "lastSeen": 1796317646624,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796317706394,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796317522986,
         "form_submit": 1796317586536,
         "vsl_start": 1796317586805,
         "vsl_30s": 1796317616634,
-        "vsl_1m": 1796317646624
+        "vsl_1m": 1796317646624,
+        "vsl_2m": 1796317706394
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_kmgkn5a_mx7t31da",
@@ -18543,6 +18544,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_zudyw7n_mx7t6mbb",
+      "ip": "95.123.2***",
+      "ipHash": "1a041109c08431bb",
+      "country": "ES",
+      "city": "Venta de Baños",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796317708509,
+      "lastSeen": 1796317708509,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796317708509
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
