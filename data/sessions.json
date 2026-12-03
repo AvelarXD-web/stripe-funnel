@@ -25488,8 +25488,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341206345,
-      "lastSeen": 1796341899233,
-      "currentStep": "resultado_scroll_75",
+      "lastSeen": 1796341904594,
+      "currentStep": "resultado_botao_clicado",
       "steps": {
         "form_view": 1796341206345,
         "vsl_start": 1796341233733,
@@ -25506,7 +25506,8 @@
         "scroll_25": 1796341859604,
         "scroll_50": 1796341885621,
         "btn_in_view": 1796341893203,
-        "scroll_75": 1796341899233
+        "scroll_75": 1796341899233,
+        "btn_clicked": 1796341904594
       },
       "maxScroll": 76,
       "vslSecondsWatched": 590
@@ -25842,6 +25843,28 @@
         "form_view": 1796341872008,
         "form_submit": 1796341882287,
         "vsl_start": 1796341882366
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_24iccxs_mx87l545",
+      "ip": "24.72.1***",
+      "ipHash": "8ede61b98f0d7623",
+      "country": "US",
+      "city": "La Grange",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796341900378,
+      "lastSeen": 1796341900378,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796341900378
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
