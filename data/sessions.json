@@ -21777,6 +21777,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_13d3vt6_mx812f5w",
+      "ip": "38.41.1***",
+      "ipHash": "c553e13897f156c5",
+      "country": "VE",
+      "city": "Zaraza",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796330949472,
+      "lastSeen": 1796330949472,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796330949472
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
