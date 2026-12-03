@@ -19723,10 +19723,11 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796324223766,
-      "lastSeen": 1796324223766,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796324290484,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
-        "form_view": 1796324223766
+        "form_view": 1796324223766,
+        "vsl_start": 1796324290484
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
