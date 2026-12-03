@@ -23899,8 +23899,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796337350141,
-      "lastSeen": 1796337891020,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796337910525,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796337350141,
         "form_submit": 1796337445476,
@@ -23909,10 +23909,11 @@
         "vsl_1m": 1796337505514,
         "vsl_2m": 1796337565279,
         "vsl_3m": 1796337625275,
-        "vsl_5m": 1796337891020
+        "vsl_5m": 1796337891020,
+        "vsl_7m45s": 1796337910525
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 445
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_rlrm3ur_mx850hlu",
