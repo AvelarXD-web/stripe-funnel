@@ -18499,6 +18499,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_kmgkn5a_mx7t31da",
+      "ip": "72.50.6***",
+      "ipHash": "7935ced05947280f",
+      "country": "PR",
+      "city": "San Juan",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796317541292,
+      "lastSeen": 1796317541292,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796317541292
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
