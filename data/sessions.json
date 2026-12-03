@@ -17226,15 +17226,15 @@
       "currentStep": "resultado_scroll_100",
       "steps": {
         "form_view": 1796312786764,
-        "form_submit": 1796312833710,
         "vsl_start": 1796312834953,
+        "form_submit": 1796312833710,
         "vsl_30s": 1796312863659,
         "vsl_1m": 1796312893680,
         "vsl_2m": 1796312953744,
         "vsl_3m": 1796313013972,
         "vsl_5m": 1796313133760,
-        "vsl_cta_revealed": 1796313298824,
         "vsl_7m45s": 1796313298655,
+        "vsl_cta_revealed": 1796313298824,
         "vsl_cta_clicked": 1796313308061,
         "resultado_view": 1796313310096,
         "scroll_25": 1796313407209,
@@ -17342,6 +17342,7 @@
       "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
         "form_view": 1796313598254,
+        "form_submit": 1796313627172,
         "vsl_start": 1796313627253
       },
       "maxScroll": 0,
