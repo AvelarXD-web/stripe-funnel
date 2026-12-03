@@ -22291,15 +22291,16 @@
         "content": null
       },
       "firstSeen": 1796332321205,
-      "lastSeen": 1796332334028,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796332363875,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796332321205,
         "form_submit": 1796332334028,
-        "vsl_start": 1796332333956
+        "vsl_start": 1796332333956,
+        "vsl_30s": 1796332363875
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_paq05ln_mx81w7et",
