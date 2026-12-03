@@ -18311,6 +18311,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_0vl14sx_mx7soqac",
+      "ip": "168.226.2***",
+      "ipHash": "62d4662567170386",
+      "country": "AR",
+      "city": "Quilmes",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796316873105,
+      "lastSeen": 1796316873105,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796316873105
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
