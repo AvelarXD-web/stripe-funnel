@@ -16012,6 +16012,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_ece7o33_mx7mlts4",
+      "ip": "57.141.1***",
+      "ipHash": "2168559bbd685349",
+      "country": "US",
+      "city": "Dallas",
+      "device": "Mac",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796306662129,
+      "lastSeen": 1796306662129,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796306662129
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
