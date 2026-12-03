@@ -24089,6 +24089,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_wg6zzwu_mx85f1de",
+      "ip": "179.1.2***",
+      "ipHash": "d71bcace948ea18d",
+      "country": "CO",
+      "city": "Campamento",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796338258157,
+      "lastSeen": 1796338258157,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796338258157
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
