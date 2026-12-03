@@ -13728,6 +13728,7 @@
     {
       "sessionId": "s_q6v4pfg_mx3j4fvk",
       "ip": "66.9.16***",
+      "ipHash": "14d002d8be79309b",
       "country": "VE",
       "city": "Caracas",
       "device": "Android Móvel",
@@ -13738,8 +13739,8 @@
         "content": "Novo anúncio de Vendas|120251956402260223"
       },
       "firstSeen": 1796055387598,
-      "lastSeen": 1796056055195,
-      "currentStep": "resultado_scroll_50",
+      "lastSeen": 1796328332367,
+      "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796055387598,
         "form_submit": 1796055404908,
