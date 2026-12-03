@@ -15870,18 +15870,19 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796306164172,
-      "lastSeen": 1796306361325,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796306421308,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796306164172,
         "form_submit": 1796306229271,
         "vsl_start": 1796306241296,
         "vsl_30s": 1796306271088,
         "vsl_1m": 1796306301256,
-        "vsl_2m": 1796306361325
+        "vsl_2m": 1796306361325,
+        "vsl_3m": 1796306421308
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_wwg1zdj_mx7mblqj",
@@ -15897,18 +15898,19 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796306185294,
-      "lastSeen": 1796306355238,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796306415816,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796306185294,
         "vsl_start": 1796306234740,
         "form_submit": 1796306234848,
         "vsl_30s": 1796306266520,
         "vsl_1m": 1796306297737,
-        "vsl_2m": 1796306355238
+        "vsl_2m": 1796306355238,
+        "vsl_3m": 1796306415816
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_eywbc1o_mx7mckee",
@@ -15935,6 +15937,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_1ziiwf6_mx7mgk44",
+      "ip": "216.28.1***",
+      "ipHash": "b1bc3b99be3e5726",
+      "country": "MX",
+      "city": "Pijijiapan",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FBjLj6b1173e836244e243ba35b42",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTbnXcw7V2OGiELI3vQMOrhxpDafsWFkaWQBqzlQK5BlxHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8AO9W02ywUmU2JFRURXKI0m9XFe1tc_7FUFypuWzEj2mSSy0Gkka36e5J_Pw_aem_Pq7qZzQsuBK_A_BSnrcJYg::"
+      },
+      "firstSeen": 1796306414604,
+      "lastSeen": 1796306414604,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796306414604
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
