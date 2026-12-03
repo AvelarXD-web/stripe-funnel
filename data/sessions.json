@@ -18000,11 +18000,56 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796316052710,
-      "lastSeen": 1796316052827,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796316082562,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_submit": 1796316052710,
-        "vsl_start": 1796316052827
+        "vsl_start": 1796316052827,
+        "vsl_30s": 1796316082562
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_4n6ltx1_mx7s7xc4",
+      "ip": "107.115.2***",
+      "ipHash": "d179a34146d04f7f",
+      "country": "US",
+      "city": "Miami",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796316089730,
+      "lastSeen": 1796316089730,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796316089730
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_nkravv5_mx7s7xew",
+      "ip": "181.199.2***",
+      "ipHash": "52382cf999a26d2e",
+      "country": "GY",
+      "city": "Georgetown",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796316089833,
+      "lastSeen": 1796316089833,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796316089833
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
