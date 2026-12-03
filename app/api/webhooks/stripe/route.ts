@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { stripe } from '@/lib/stripe';
-import { sendOrderToUtmify } from '@/lib/utmify';
+import { sendOrderToUtmify, computeRealUsdNet } from '@/lib/utmify';
 import { FUNNEL_CONFIG } from '@/lib/funnel-config';
 
 export async function POST(req: Request) {
@@ -69,11 +69,10 @@ export async function POST(req: Request) {
         }
 
         const grossAmount = paymentIntent.amount;
+        const piCurrency = (paymentIntent.currency || 'usd').toLowerCase();
 
-        // Calculate exact net value after Stripe fees
-        let gatewayFeeInCents = 0;
-        let userCommissionInCents = grossAmount;
-
+        // Calculate exact net value in USD after real Stripe fees (handling BRL balance_transaction conversion)
+        let balanceTx: any = null;
         try {
           const chargeId =
             typeof paymentIntent.latest_charge === 'string'
@@ -84,23 +83,16 @@ export async function POST(req: Request) {
             const charge = await stripe.charges.retrieve(chargeId, {
               expand: ['balance_transaction'],
             });
-            const bt = charge.balance_transaction as any;
-            if (bt && typeof bt === 'object' && typeof bt.fee === 'number') {
-              gatewayFeeInCents = bt.fee;
-              userCommissionInCents = bt.net;
-            }
+            balanceTx = charge.balance_transaction;
           }
         } catch (e: any) {
           console.warn('[Stripe Fee Retrieval]:', e.message);
         }
 
-        // Fallback to standard international card fee if not available yet (~4.4% + 30 cents)
-        if (!gatewayFeeInCents) {
-          gatewayFeeInCents = Math.round(grossAmount * 0.044 + 30);
-          userCommissionInCents = grossAmount - gatewayFeeInCents;
-        }
+        const { netCents, feeCents } = computeRealUsdNet(grossAmount, piCurrency, balanceTx);
+        console.log(`📊 [UTMify Net] Gross=${grossAmount} | Fee=${feeCents} | Net=${netCents} ${piCurrency.toUpperCase()}`);
 
-        // Notify UTMify directly with separated product, gross value and 100% attribution
+        // Envia para a UTMify o valor LÍQUIDO real (já descontadas as taxas da Stripe)
         await sendOrderToUtmify({
           orderId: paymentIntent.id,
           platform: 'Stripe',
@@ -119,7 +111,7 @@ export async function POST(req: Request) {
               planId: null,
               planName: null,
               quantity: 1,
-              priceInCents: grossAmount,
+              priceInCents: netCents,
             },
           ],
           trackingParameters: {
@@ -132,10 +124,10 @@ export async function POST(req: Request) {
             utm_term: metadata.utm_term || null,
           },
           commission: {
-            totalPriceInCents: grossAmount,
-            gatewayFeeInCents,
-            userCommissionInCents,
-            currency: (paymentIntent.currency || 'USD').toUpperCase(),
+            totalPriceInCents: netCents,
+            gatewayFeeInCents: 0,
+            userCommissionInCents: netCents,
+            currency: piCurrency.toUpperCase(),
           },
         });
       } catch (err: any) {

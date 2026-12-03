@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { stripe } from '@/lib/stripe';
 import { FUNNEL_CONFIG, getCurrencyConfig } from '@/lib/funnel-config';
-import { sendOrderToUtmify } from '@/lib/utmify';
+import { sendOrderToUtmify, computeRealUsdNet } from '@/lib/utmify';
 import { ensureWhitehatCatalog } from '@/lib/stripe-catalog';
 
 const corsHeaders = {
@@ -133,13 +133,16 @@ export async function POST(req: Request) {
     }
 
     const paymentIntent = await stripe.paymentIntents.create(
-      paymentIntentParams,
+      {
+        ...paymentIntentParams,
+        expand: ['latest_charge.balance_transaction'],
+      },
       {
         idempotencyKey: `charge_${customerId}_${upsellType}_${Math.floor(Date.now() / 60000)}`,
       }
     );
 
-    // 4. Notify UTMify API with separate product, gross amount, fee, and net commission
+    // 4. Notify UTMify API with exact NET USD value (already deducting Stripe fees)
     try {
       const tracking = {
         src: inheritedMetadata.src || null,
@@ -152,8 +155,10 @@ export async function POST(req: Request) {
       };
 
       const grossPrice = priceDetails.price;
-      const feeEstimate = Math.round(grossPrice * 0.044 + 30);
-      const netEstimate = grossPrice - feeEstimate;
+      const piCurrency = (currencyConfig.code || 'usd').toLowerCase();
+      const latestCharge = paymentIntent.latest_charge as any;
+      const balanceTx = latestCharge && typeof latestCharge === 'object' ? latestCharge.balance_transaction : null;
+      const { netCents } = computeRealUsdNet(grossPrice, piCurrency, balanceTx);
 
       const cEmail = (!customer.deleted && customer.email) || inheritedMetadata.customer_email || '';
       const cName = (!customer.deleted && customer.name) || inheritedMetadata.customer_name || (cEmail ? cEmail.split('@')[0] : 'Cliente');
@@ -176,15 +181,15 @@ export async function POST(req: Request) {
             planId: null,
             planName: null,
             quantity: 1,
-            priceInCents: grossPrice,
+            priceInCents: netCents,
           },
         ],
         trackingParameters: tracking,
         commission: {
-          totalPriceInCents: grossPrice,
-          gatewayFeeInCents: feeEstimate,
-          userCommissionInCents: netEstimate,
-          currency: currencyConfig.code.toUpperCase(),
+          totalPriceInCents: netCents,
+          gatewayFeeInCents: 0,
+          userCommissionInCents: netCents,
+          currency: piCurrency.toUpperCase(),
         },
       });
     } catch (e: any) {

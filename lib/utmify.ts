@@ -44,6 +44,40 @@ export interface UtmifyOrderPayload {
 const UTMIFY_TOKEN =
   process.env.UTMIFY_API_TOKEN || 'zOWBwtyzhJnDx4BHVdUQbWnpo6joGyuwry2Q';
 
+export function computeRealUsdNet(
+  grossCents: number,
+  chargeCurrency: string,
+  balanceTransaction: any
+): { netCents: number; feeCents: number } {
+  const cur = (chargeCurrency || 'usd').toLowerCase();
+
+  if (balanceTransaction && typeof balanceTransaction === 'object') {
+    const btCur = (balanceTransaction.currency || '').toLowerCase();
+    const btFee = typeof balanceTransaction.fee === 'number' ? balanceTransaction.fee : null;
+    const btNet = typeof balanceTransaction.net === 'number' ? balanceTransaction.net : null;
+    const rate = typeof balanceTransaction.exchange_rate === 'number' ? balanceTransaction.exchange_rate : null;
+
+    if (btCur === cur && btFee !== null && btNet !== null) {
+      return { feeCents: btFee, netCents: Math.max(1, btNet) };
+    }
+
+    if (btFee !== null && rate && rate > 0) {
+      const convertedFee = Math.round(btFee / rate);
+      return {
+        feeCents: convertedFee,
+        netCents: Math.max(1, grossCents - convertedFee),
+      };
+    }
+  }
+
+  // Fallback aproximado da taxa Stripe BR internacional (~6.25% + 0)
+  const fallbackFee = Math.round(grossCents * 0.0625);
+  return {
+    feeCents: fallbackFee,
+    netCents: Math.max(1, grossCents - fallbackFee),
+  };
+}
+
 function formatUtcDate(date: Date = new Date()): string {
   return date.toISOString().replace('T', ' ').substring(0, 19);
 }

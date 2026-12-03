@@ -360,7 +360,7 @@ export default function CheckoutForm({
           msgLower.includes('fondos insuficientes') ||
           msgLower.includes('saldo insuficiente');
 
-        if (!isBackRedirect && isInsufficientFunds) {
+        if (isInsufficientFunds) {
           try {
             const paymentIntentId = clientSecret.split('_secret_')[0];
             const redirectUrl = getUpsellRedirectUrl(customerId);
@@ -374,12 +374,13 @@ export default function CheckoutForm({
               }),
             });
             const recData = await recRes.json();
+            const recoveredLabel = recData.displayPrice || (isBackRedirect ? 'US$ 7,00' : 'US$ 17,00');
 
             if (recData.recovered && recData.status === 'succeeded') {
               if (typeof window !== 'undefined') {
                 localStorage.setItem(
                   'funnel_orders',
-                  JSON.stringify([`${FUNNEL_CONFIG.frontend.name} (US$ 17,00)`])
+                  JSON.stringify([`${activeOfferConfig.name} (${recoveredLabel})`])
                 );
               }
               window.location.href = redirectUrl;
@@ -394,7 +395,7 @@ export default function CheckoutForm({
                 if (typeof window !== 'undefined') {
                   localStorage.setItem(
                     'funnel_orders',
-                    JSON.stringify([`${FUNNEL_CONFIG.frontend.name} (US$ 17,00)`])
+                    JSON.stringify([`${activeOfferConfig.name} (${recoveredLabel})`])
                   );
                 }
                 window.location.href = redirectUrl;
@@ -408,7 +409,7 @@ export default function CheckoutForm({
               return;
             }
 
-            // Se a tentativa automática de $17 também falhar, limpa a sessão para novo cartão tentar $27
+            // Se a tentativa automática também falhar, limpa a sessão para novo cartão tentar o valor original
             setActiveSession(null);
             setErrorMessage(
               recData.error ||

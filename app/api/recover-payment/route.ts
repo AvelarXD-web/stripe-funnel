@@ -2,7 +2,11 @@ import { NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { stripe } from '@/lib/stripe';
 
-const RECOVERY_AMOUNT_CENTS = 1700; // $17.00 USD
+// Mapping: initial order amount in cents -> automatic recovery target on insufficient_funds
+const RECOVERY_MAP: Record<number, { amount: number; displayPrice: string }> = {
+  2700: { amount: 1700, displayPrice: 'US$ 17,00' }, // Front $27 -> $17
+  1900: { amount: 700, displayPrice: 'US$ 7,00' },   // Back $19 -> $7
+};
 
 export async function POST(req: Request) {
   try {
@@ -31,10 +35,11 @@ export async function POST(req: Request) {
       );
     }
 
-    // Safety guard: only downgrade once from initial $27.00 attempt
-    if (pi.amount !== 2700) {
+    // Safety guard: only downgrade once from eligible initial amount ($27 or $19)
+    const recoveryTarget = RECOVERY_MAP[pi.amount];
+    if (!recoveryTarget) {
       return NextResponse.json(
-        { recovered: false, error: 'PaymentIntent not eligible for $17 recovery' },
+        { recovered: false, error: 'PaymentIntent not eligible for auto-recovery' },
         { status: 400 }
       );
     }
@@ -56,7 +61,7 @@ export async function POST(req: Request) {
     const walletType =
       typeof rawPm === 'object' && rawPm ? rawPm.card?.wallet?.type : null;
 
-    // Wallet tokens (Apple Pay / Google Pay) are cryptographically bound to the $27 biometric prompt
+    // Wallet tokens (Apple Pay / Google Pay) are cryptographically bound to the initial biometric prompt
     if (!pmId || walletType) {
       return NextResponse.json(
         {
@@ -69,18 +74,18 @@ export async function POST(req: Request) {
       );
     }
 
-    // 2. Update same PaymentIntent from $27.00 to $17.00 USD
+    // 2. Update same PaymentIntent from $27 -> $17 (or $19 -> $7)
     await stripe.paymentIntents.update(pi.id, {
-      amount: RECOVERY_AMOUNT_CENTS,
+      amount: recoveryTarget.amount,
       metadata: {
         ...(pi.metadata || {}),
-        recovered_from_amount: '2700',
+        recovered_from_amount: String(pi.amount),
         recovery_reason: 'insufficient_funds',
-        display_price: 'US$ 17,00',
+        display_price: recoveryTarget.displayPrice,
       },
     });
 
-    // 3. Ensure PaymentMethod is attached if not already, then re-confirm at $17.00
+    // 3. Ensure PaymentMethod is attached if not already, then re-confirm at lower amount
     try {
       if (typeof rawPm === 'object' && rawPm && !rawPm.customer) {
         await stripe.paymentMethods.attach(pmId, { customer: customerId });
@@ -98,22 +103,24 @@ export async function POST(req: Request) {
     });
 
     if (confirmed.status === 'succeeded') {
-      console.log(`✅ [Auto-Recovery $17] PaymentIntent ${pi.id} approved at $17.00 USD!`);
+      console.log(`✅ [Auto-Recovery ${recoveryTarget.displayPrice}] PaymentIntent ${pi.id} approved!`);
       return NextResponse.json({
         recovered: true,
         status: 'succeeded',
         paymentIntentId: confirmed.id,
         amount: confirmed.amount,
+        displayPrice: recoveryTarget.displayPrice,
       });
     }
 
     if (confirmed.status === 'requires_action' && confirmed.client_secret) {
-      console.log(`🔐 [Auto-Recovery $17] PaymentIntent ${pi.id} requires 3DS action.`);
+      console.log(`🔐 [Auto-Recovery ${recoveryTarget.displayPrice}] PaymentIntent ${pi.id} requires 3DS action.`);
       return NextResponse.json({
         recovered: true,
         status: 'requires_action',
         clientSecret: confirmed.client_secret,
         paymentIntentId: confirmed.id,
+        displayPrice: recoveryTarget.displayPrice,
       });
     }
 
@@ -124,7 +131,7 @@ export async function POST(req: Request) {
       declineCode: 'insufficient_funds',
     });
   } catch (err: any) {
-    console.warn('❌ [Auto-Recovery $17] Failed:', err.message);
+    console.warn('❌ [Auto-Recovery] Failed:', err.message);
     return NextResponse.json(
       {
         recovered: false,
