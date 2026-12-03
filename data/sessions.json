@@ -20100,6 +20100,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 180
+    },
+    {
+      "sessionId": "s_w4fdgs4_mx7ygik4",
+      "ip": "201.132.1***",
+      "ipHash": "24209cec13c28d8d",
+      "country": "MX",
+      "city": "Mazatlán",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796326571091,
+      "lastSeen": 1796326571091,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796326571091
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
