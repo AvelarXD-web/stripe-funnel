@@ -19302,6 +19302,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_198ees3_mx7vxvpb",
+      "ip": "88.26.1***",
+      "ipHash": "aa412984c9ecdf8c",
+      "country": "ES",
+      "city": "Valdemoro",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796322339582,
+      "lastSeen": 1796322339582,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796322339582
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
