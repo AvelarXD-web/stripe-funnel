@@ -22568,15 +22568,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796333416427,
-      "lastSeen": 1796333468700,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796333498539,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796333416427,
         "vsl_start": 1796333468644,
-        "form_submit": 1796333468700
+        "form_submit": 1796333468700,
+        "vsl_30s": 1796333498539
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_tfh483b_mx82jh2d",
