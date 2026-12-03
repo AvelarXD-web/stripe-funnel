@@ -19696,15 +19696,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796323989985,
-      "lastSeen": 1796324226524,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796324256687,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796323989985,
         "form_submit": 1796324226521,
-        "vsl_start": 1796324226524
+        "vsl_start": 1796324226524,
+        "vsl_30s": 1796324256687
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_mobddy6_mx7x28hp",
