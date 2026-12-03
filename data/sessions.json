@@ -18008,8 +18008,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796316010137,
-      "lastSeen": 1796316615159,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796316615390,
+      "currentStep": "resultado_scroll_75",
       "steps": {
         "form_view": 1796316010137,
         "form_submit": 1796316052710,
@@ -18025,9 +18025,10 @@
         "resultado_view": 1796316524052,
         "scroll_25": 1796316576188,
         "scroll_50": 1796316615063,
-        "btn_in_view": 1796316615159
+        "btn_in_view": 1796316615159,
+        "scroll_75": 1796316615390
       },
-      "maxScroll": 52,
+      "maxScroll": 78,
       "vslSecondsWatched": 465
     },
     {
@@ -18108,8 +18109,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796316089833,
-      "lastSeen": 1796316465744,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796316630849,
+      "currentStep": "vsl_cta_liberado",
       "steps": {
         "form_view": 1796316089833,
         "vsl_start": 1796316165757,
@@ -18118,10 +18119,12 @@
         "vsl_1m": 1796316225475,
         "vsl_2m": 1796316285706,
         "vsl_3m": 1796316345677,
-        "vsl_5m": 1796316465744
+        "vsl_5m": 1796316465744,
+        "vsl_7m45s": 1796316630700,
+        "vsl_cta_revealed": 1796316630849
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_adxa130_mx7sahv2",
@@ -18195,18 +18198,19 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796316426207,
-      "lastSeen": 1796316556093,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796316616112,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796316426207,
         "vsl_start": 1796316436206,
         "form_submit": 1796316436264,
         "vsl_30s": 1796316466341,
         "vsl_1m": 1796316496208,
-        "vsl_2m": 1796316556093
+        "vsl_2m": 1796316556093,
+        "vsl_3m": 1796316616112
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_84ajkzt_mx7sg8jy",
