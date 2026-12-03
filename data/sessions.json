@@ -23715,6 +23715,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_w7an61w_mx84rov4",
+      "ip": "148.227.7***",
+      "ipHash": "0486083ef9039bc7",
+      "country": "PE",
+      "city": "Lima",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796337169407,
+      "lastSeen": 1796337169407,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796337169407
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
