@@ -23318,8 +23318,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796336176435,
-      "lastSeen": 1796336783148,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796336792723,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796336176435,
         "form_submit": 1796336180042,
@@ -23333,9 +23333,10 @@
         "vsl_7m45s": 1796336658079,
         "vsl_cta_clicked": 1796336671980,
         "resultado_view": 1796336673427,
-        "scroll_25": 1796336783148
+        "scroll_25": 1796336783148,
+        "scroll_50": 1796336792723
       },
-      "maxScroll": 25,
+      "maxScroll": 50,
       "vslSecondsWatched": 465
     },
     {
@@ -23516,6 +23517,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796336690469
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_8e05lgf_mx84jodg",
+      "ip": "191.103.8***",
+      "ipHash": "3ad49d00e91889cc",
+      "country": "HN",
+      "city": "San Pedro Sula",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796336793669,
+      "lastSeen": 1796336793669,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796336793669
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
