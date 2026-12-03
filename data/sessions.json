@@ -24831,6 +24831,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_nh07mfk_mx86gofk",
+      "ip": "188.26.2***",
+      "ipHash": "0d716badd0f65605",
+      "country": "ES",
+      "city": "Castelló de la Plana",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796340012930,
+      "lastSeen": 1796340012930,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796340012930
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
