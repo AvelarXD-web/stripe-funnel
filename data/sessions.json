@@ -20044,6 +20044,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_51969zm_mx7y9os2",
+      "ip": "172.59.2***",
+      "ipHash": "530814950de062d3",
+      "country": "US",
+      "city": "New York City",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796326249808,
+      "lastSeen": 1796326249808,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796326249808
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
