@@ -341,6 +341,78 @@ export default function CheckoutForm({ currencyConfig }: CheckoutFormProps) {
       });
 
       if (confirmError) {
+        const declineCode =
+          confirmError.decline_code ||
+          (confirmError as any).payment_intent?.last_payment_error?.decline_code;
+        const msgLower = (confirmError.message || '').toLowerCase();
+        const isInsufficientFunds =
+          declineCode === 'insufficient_funds' ||
+          msgLower.includes('insufficient') ||
+          msgLower.includes('fondos insuficientes') ||
+          msgLower.includes('saldo insuficiente');
+
+        if (isInsufficientFunds) {
+          try {
+            const paymentIntentId = clientSecret.split('_secret_')[0];
+            const redirectUrl = getUpsellRedirectUrl(customerId);
+            const recRes = await fetch('/api/recover-payment', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                paymentIntentId,
+                customerId,
+                returnUrl: redirectUrl,
+              }),
+            });
+            const recData = await recRes.json();
+
+            if (recData.recovered && recData.status === 'succeeded') {
+              if (typeof window !== 'undefined') {
+                localStorage.setItem(
+                  'funnel_orders',
+                  JSON.stringify([`${FUNNEL_CONFIG.frontend.name} (US$ 17,00)`])
+                );
+              }
+              window.location.href = redirectUrl;
+              return;
+            }
+
+            if (recData.recovered && recData.status === 'requires_action' && recData.clientSecret) {
+              const { error: nextErr, paymentIntent: nextPi } = await stripe.handleNextAction({
+                clientSecret: recData.clientSecret,
+              });
+              if (!nextErr && nextPi?.status === 'succeeded') {
+                if (typeof window !== 'undefined') {
+                  localStorage.setItem(
+                    'funnel_orders',
+                    JSON.stringify([`${FUNNEL_CONFIG.frontend.name} (US$ 17,00)`])
+                  );
+                }
+                window.location.href = redirectUrl;
+                return;
+              }
+              setActiveSession(null);
+              setErrorMessage(
+                nextErr?.message || confirmError.message || 'Fondos insuficientes en la tarjeta.'
+              );
+              setIsLoading(false);
+              return;
+            }
+
+            // Se a tentativa automática de $17 também falhar, limpa a sessão para novo cartão tentar $27
+            setActiveSession(null);
+            setErrorMessage(
+              recData.error ||
+                confirmError.message ||
+                'Tu tarjeta fue rechazada por fondos insuficientes.'
+            );
+            setIsLoading(false);
+            return;
+          } catch (recErr) {
+            console.warn('Recovery attempt error:', recErr);
+          }
+        }
+
         setErrorMessage(confirmError.message || 'Error al procesar el pago. Por favor verifica tus datos.');
         setIsLoading(false);
       }
