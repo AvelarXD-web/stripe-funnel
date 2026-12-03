@@ -25708,8 +25708,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341664725,
-      "lastSeen": 1796342188739,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796342190076,
+      "currentStep": "resultado_scroll_75",
       "steps": {
         "form_view": 1796341664725,
         "vsl_start": 1796341682803,
@@ -25725,9 +25725,10 @@
         "resultado_view": 1796342162328,
         "scroll_25": 1796342177818,
         "scroll_50": 1796342186612,
-        "btn_in_view": 1796342188739
+        "btn_in_view": 1796342188739,
+        "scroll_75": 1796342190076
       },
-      "maxScroll": 52,
+      "maxScroll": 75,
       "vslSecondsWatched": 467
     },
     {
@@ -25951,6 +25952,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796342159172
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_n0gb2m7_mx87ropl",
+      "ip": "82.48.2***",
+      "ipHash": "df802a1f2dc57f08",
+      "country": "IT",
+      "city": "Turate",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796342206023,
+      "lastSeen": 1796342206023,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796342206023
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
