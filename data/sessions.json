@@ -5688,8 +5688,8 @@
         "content": "2|120251948652710223"
       },
       "firstSeen": 1795787109708,
-      "lastSeen": 1796324632728,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796324644396,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
         "form_submit": 1795787111766,
         "vsl_30s": 1795787304657,
