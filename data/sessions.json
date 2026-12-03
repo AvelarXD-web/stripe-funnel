@@ -21942,15 +21942,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796331573572,
-      "lastSeen": 1796331635910,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796331665818,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796331573572,
         "vsl_start": 1796331635826,
-        "form_submit": 1796331635910
+        "form_submit": 1796331635910,
+        "vsl_30s": 1796331665818
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_iuiczsy_mx81gcbk",
