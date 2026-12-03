@@ -20708,12 +20708,35 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796328432079,
-      "lastSeen": 1796328479815,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796328509812,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796328432079,
         "form_submit": 1796328479815,
-        "vsl_start": 1796328479613
+        "vsl_start": 1796328479613,
+        "vsl_30s": 1796328509812
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_0zhfcfc_mx7zlw0a",
+      "ip": "189.138.3***",
+      "ipHash": "af16d32e1dc0b6f4",
+      "country": "MX",
+      "city": "Cuautitlán Izcalli",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796328497451,
+      "lastSeen": 1796328497451,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796328497451
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
