@@ -17355,6 +17355,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_26lc6zk_mx7qtly0",
+      "ip": "181.232.1***",
+      "ipHash": "ec9aaaa03845adfb",
+      "country": "VE",
+      "city": "Maracaibo",
+      "device": "Android Móvel",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796313742694,
+      "lastSeen": 1796313742694,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796313742694
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
