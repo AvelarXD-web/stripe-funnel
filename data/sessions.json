@@ -15341,16 +15341,17 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796304495306,
-      "lastSeen": 1796304742842,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796304772822,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796304495306,
         "form_submit": 1796304632373,
         "vsl_start": 1796304712801,
-        "vsl_30s": 1796304742842
+        "vsl_30s": 1796304742842,
+        "vsl_1m": 1796304772822
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_5qd1wg0_mx7lf1l1",
@@ -15366,17 +15367,40 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796304698579,
-      "lastSeen": 1796304771515,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796304831511,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796304698579,
         "vsl_start": 1796304711578,
         "form_submit": 1796304711624,
         "vsl_30s": 1796304741393,
-        "vsl_1m": 1796304771515
+        "vsl_1m": 1796304771515,
+        "vsl_2m": 1796304831511
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_v8dw5gi_mx7limj2",
+      "ip": "200.23.1***",
+      "ipHash": "2369f2213f7d3ec4",
+      "country": "AR",
+      "city": "Balcarce",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796304831594,
+      "lastSeen": 1796304831594,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796304831594
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
