@@ -20927,8 +20927,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329014645,
-      "lastSeen": 1796329553410,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796329567677,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796329014645,
         "form_submit": 1796329058294,
@@ -20942,9 +20942,10 @@
         "vsl_7m45s": 1796329523785,
         "vsl_cta_clicked": 1796329527413,
         "resultado_view": 1796329528646,
-        "scroll_25": 1796329553410
+        "scroll_25": 1796329553410,
+        "scroll_50": 1796329567677
       },
-      "maxScroll": 26,
+      "maxScroll": 52,
       "vslSecondsWatched": 465
     },
     {
@@ -21089,17 +21090,18 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329370281,
-      "lastSeen": 1796329510674,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796329570650,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796329370281,
         "form_submit": 1796329450425,
         "vsl_start": 1796329450803,
         "vsl_30s": 1796329480593,
-        "vsl_1m": 1796329510674
+        "vsl_1m": 1796329510674,
+        "vsl_2m": 1796329570650
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_1ecq6k0_mx805i9q",
@@ -21164,15 +21166,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329484381,
-      "lastSeen": 1796329536727,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796329566417,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796329484381,
         "vsl_start": 1796329536727,
-        "form_submit": 1796329536512
+        "form_submit": 1796329536512,
+        "vsl_30s": 1796329566417
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_lj0m9fl_mx807p4p",
