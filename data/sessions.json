@@ -17144,6 +17144,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 122
+    },
+    {
+      "sessionId": "s_66h0fgf_mx7pqhvu",
+      "ip": "191.156.3***",
+      "ipHash": "6855f599c58865e6",
+      "country": "CO",
+      "city": "Medellín",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796311917350,
+      "lastSeen": 1796311917350,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796311917350
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
