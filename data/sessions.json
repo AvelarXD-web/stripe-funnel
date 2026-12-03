@@ -24026,8 +24026,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796338017490,
-      "lastSeen": 1796338493470,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796338506206,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796338017490,
         "form_submit": 1796338022255,
@@ -24040,9 +24040,10 @@
         "vsl_cta_revealed": 1796338487054,
         "vsl_7m45s": 1796338487381,
         "vsl_cta_clicked": 1796338493039,
-        "resultado_view": 1796338493470
+        "resultado_view": 1796338493470,
+        "scroll_25": 1796338506206
       },
-      "maxScroll": 0,
+      "maxScroll": 28,
       "vslSecondsWatched": 465
     },
     {
@@ -24191,6 +24192,50 @@
         "form_view": 1796338484537,
         "form_submit": 1796338499143,
         "vsl_start": 1796338499172
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_5e2nisi_mx85kavl",
+      "ip": "132.147.1***",
+      "ipHash": "154e1feecae07a5b",
+      "country": "US",
+      "city": "DeCordova",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796338502164,
+      "lastSeen": 1796338502164,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796338502164
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_yuwj8fd_mx85kfg8",
+      "ip": "186.165.1***",
+      "ipHash": "753dc95b7aa3f456",
+      "country": "VE",
+      "city": "Valencia",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796338507913,
+      "lastSeen": 1796338507913,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796338507913
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
