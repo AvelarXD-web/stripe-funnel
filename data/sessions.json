@@ -19860,6 +19860,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_2sn0b8l_mx7xjfo7",
+      "ip": "206.135.8***",
+      "ipHash": "274ab8c62cd2e029",
+      "country": "MX",
+      "city": "Tultepec",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796325025316,
+      "lastSeen": 1796325025316,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796325025316
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
