@@ -21512,15 +21512,16 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796330111760,
-      "lastSeen": 1796330122825,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796330153079,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796330111760,
         "form_submit": 1796330122789,
-        "vsl_start": 1796330122825
+        "vsl_start": 1796330122825,
+        "vsl_30s": 1796330153079
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_ov2djvj_mx80kx8k",
