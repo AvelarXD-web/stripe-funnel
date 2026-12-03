@@ -24249,6 +24249,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_cnnt0km_mx85m0um",
+      "ip": "181.9.1***",
+      "ipHash": "0b8be9b8f847c3a8",
+      "country": "AR",
+      "city": "Neuquén",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796338581843,
+      "lastSeen": 1796338581843,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796338581843
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
