@@ -17626,8 +17626,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796314740536,
-      "lastSeen": 1796315265763,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796315280615,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796314740536,
         "form_submit": 1796314787674,
@@ -17640,9 +17640,10 @@
         "vsl_7m45s": 1796315253141,
         "vsl_cta_revealed": 1796315253225,
         "vsl_cta_clicked": 1796315263195,
-        "resultado_view": 1796315265763
+        "resultado_view": 1796315265763,
+        "scroll_25": 1796315280615
       },
-      "maxScroll": 0,
+      "maxScroll": 27,
       "vslSecondsWatched": 465
     },
     {
@@ -17659,8 +17660,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796314800255,
-      "lastSeen": 1796315277867,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796315281383,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796314800255,
         "form_submit": 1796314812879,
@@ -17670,10 +17671,11 @@
         "vsl_2m": 1796314932992,
         "vsl_3m": 1796314992917,
         "vsl_5m": 1796315112608,
-        "vsl_cta_revealed": 1796315277867
+        "vsl_cta_revealed": 1796315277867,
+        "vsl_7m45s": 1796315281383
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 468
     },
     {
       "sessionId": "s_m60dwlx_mx7rmrci",
