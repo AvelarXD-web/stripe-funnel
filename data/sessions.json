@@ -24645,8 +24645,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339229802,
-      "lastSeen": 1796339713104,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796339877994,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796339229802,
         "vsl_start": 1796339413036,
@@ -24655,10 +24655,11 @@
         "vsl_1m": 1796339473113,
         "vsl_2m": 1796339532963,
         "vsl_3m": 1796339592710,
-        "vsl_5m": 1796339713104
+        "vsl_5m": 1796339713104,
+        "vsl_7m45s": 1796339877994
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_cfaicqn_mx860no3",
@@ -24707,8 +24708,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339316399,
-      "lastSeen": 1796339828526,
-      "currentStep": "resultado_scroll_75",
+      "lastSeen": 1796339829122,
+      "currentStep": "resultado_scroll_100",
       "steps": {
         "form_view": 1796339316399,
         "form_submit": 1796339327528,
@@ -24724,9 +24725,10 @@
         "scroll_25": 1796339805734,
         "scroll_50": 1796339815111,
         "btn_in_view": 1796339821741,
-        "scroll_75": 1796339828526
+        "scroll_75": 1796339828526,
+        "scroll_100": 1796339829122
       },
-      "maxScroll": 75,
+      "maxScroll": 91,
       "vslSecondsWatched": 465
     },
     {
