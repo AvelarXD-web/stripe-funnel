@@ -20927,8 +20927,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329014645,
-      "lastSeen": 1796330287689,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796330302166,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796329014645,
         "form_submit": 1796329058294,
@@ -21336,8 +21336,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796329713570,
-      "lastSeen": 1796330299177,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796330299620,
+      "currentStep": "resultado_scroll_75",
       "steps": {
         "form_view": 1796329713570,
         "vsl_start": 1796329753272,
@@ -21353,9 +21353,10 @@
         "resultado_view": 1796330232373,
         "scroll_25": 1796330272195,
         "scroll_50": 1796330285781,
-        "btn_in_view": 1796330299177
+        "btn_in_view": 1796330299177,
+        "scroll_75": 1796330299620
       },
-      "maxScroll": 52,
+      "maxScroll": 75,
       "vslSecondsWatched": 465
     },
     {
@@ -21476,8 +21477,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796329978170,
-      "lastSeen": 1796330182658,
-      "currentStep": "vsl_3m",
+      "lastSeen": 1796330306434,
+      "currentStep": "vsl_5m",
       "steps": {
         "form_view": 1796329978170,
         "form_submit": 1796330002332,
@@ -21485,10 +21486,11 @@
         "vsl_30s": 1796330032297,
         "vsl_1m": 1796330062336,
         "vsl_2m": 1796330122363,
-        "vsl_3m": 1796330182658
+        "vsl_3m": 1796330182658,
+        "vsl_5m": 1796330306434
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 180
+      "vslSecondsWatched": 303
     },
     {
       "sessionId": "s_83hjbw5_mx80iyix",
@@ -21532,18 +21534,19 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796330111760,
-      "lastSeen": 1796330243370,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796330302848,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796330111760,
         "form_submit": 1796330122789,
         "vsl_start": 1796330122825,
         "vsl_30s": 1796330153079,
         "vsl_1m": 1796330183126,
-        "vsl_2m": 1796330243370
+        "vsl_2m": 1796330243370,
+        "vsl_3m": 1796330302848
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_ov2djvj_mx80kx8k",
