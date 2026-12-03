@@ -20773,6 +20773,30 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 180
+    },
+    {
+      "sessionId": "s_tpnlagg_mx7zrcxq",
+      "ip": "174.220.1***",
+      "ipHash": "e1e538231e2bbb23",
+      "country": "US",
+      "city": "Pembroke Pines",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796328753546,
+      "lastSeen": 1796328761413,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_view": 1796328753546,
+        "vsl_start": 1796328761308,
+        "form_submit": 1796328761413
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
