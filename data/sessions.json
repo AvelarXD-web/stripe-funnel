@@ -24447,10 +24447,33 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339098508,
-      "lastSeen": 1796339098508,
+      "lastSeen": 1796339117350,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_view": 1796339098508,
+        "form_submit": 1796339117350
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_3dep8up_mx85xcog",
+      "ip": "45.181.8***",
+      "ipHash": "9c043920b88911e8",
+      "country": "HN",
+      "city": "Choloma",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796339110824,
+      "lastSeen": 1796339110824,
       "currentStep": "etapa_1_formulario",
       "steps": {
-        "form_view": 1796339098508
+        "form_view": 1796339110824
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
