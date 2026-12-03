@@ -18610,8 +18610,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796317708509,
-      "lastSeen": 1796318291618,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796318294516,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796317708509,
         "vsl_start": 1796317742818,
@@ -18625,7 +18625,7 @@
         "vsl_cta_revealed": 1796318291618
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 466
+      "vslSecondsWatched": 468
     },
     {
       "sessionId": "s_c2u4ewv_mx7t7241",
