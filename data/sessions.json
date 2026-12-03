@@ -25618,6 +25618,50 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_ryp7fup_mx87ecdn",
+      "ip": "212.106.2***",
+      "ipHash": "d4e44de773ddd7d3",
+      "country": "ES",
+      "city": "Pozuelo de Alarcón",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "aD",
+        "campaign": "[fNOl] - [r1] - [rNCgCnppS] - [Uid (AAylr)] - [KIPj. TDeogO FbyDq.] p�� [MtoVoDpyP]|005240210386438870",
+        "medium": "ILzJ ARyGaCga FY wEhbnOwOs IE ZdqIut|094464443285030913",
+        "content": "rXip HbqZgSdp BJ eNhpGJ|660433486119582502"
+      },
+      "firstSeen": 1796341583586,
+      "lastSeen": 1796341583586,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796341583586
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_mcftl18_mx87ecid",
+      "ip": "212.106.2***",
+      "ipHash": "5433f7c42815c610",
+      "country": "ES",
+      "city": "Pozuelo de Alarcón",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "aD",
+        "campaign": "[fNOl] - [r1] - [rNCgCnppS] - [Uid (AAylr)] - [KIPj. TDeogO FbyDq.] p�� [MtoVoDpyP]|005240210386438870",
+        "medium": "ILzJ ARyGaCga FY wEhbnOwOs IE ZdqIut|094464443285030913",
+        "content": "rXip HbqZgSdp BJ eNhpGJ|660433486119582502"
+      },
+      "firstSeen": 1796341583718,
+      "lastSeen": 1796341583718,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796341583718
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
