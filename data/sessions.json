@@ -25488,8 +25488,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341206345,
-      "lastSeen": 1796341824338,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796341842382,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796341206345,
         "vsl_start": 1796341233733,
@@ -25500,7 +25500,8 @@
         "vsl_3m": 1796341413953,
         "vsl_5m": 1796341824150,
         "vsl_7m45s": 1796341824150,
-        "vsl_cta_revealed": 1796341824295
+        "vsl_cta_revealed": 1796341824295,
+        "vsl_cta_clicked": 1796341842382
       },
       "maxScroll": 0,
       "vslSecondsWatched": 590
@@ -25595,8 +25596,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTaWF8ByeLj8LjZ7KAd_ipqZCinX8mFkaWQBqzlQK5BlxHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-qCk8_9WvlUPPI1dYPssdxZ6X6gYeF_QuZrYhQw6RMep_bgBHtWcWAhh9C0w_aem_geMIfz_37_mi2_OGMsHA4w::"
       },
       "firstSeen": 1796341520937,
-      "lastSeen": 1796341782072,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796341842265,
+      "currentStep": "vsl_3m",
       "steps": {
         "btn_clicked": 1796341520937,
         "form_view": 1796341641606,
@@ -25604,10 +25605,11 @@
         "form_submit": 1796341662041,
         "vsl_30s": 1796341692007,
         "vsl_1m": 1796341722094,
-        "vsl_2m": 1796341782072
+        "vsl_2m": 1796341782072,
+        "vsl_3m": 1796341842265
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_mlu7vwh_mx87dz0v",
@@ -25763,6 +25765,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796341800166
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_zcol535_mx87jm4y",
+      "ip": "189.223.1***",
+      "ipHash": "61821c73f02e22a0",
+      "country": "MX",
+      "city": "Tijuana",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796341829438,
+      "lastSeen": 1796341829438,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796341829438
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
