@@ -14344,6 +14344,28 @@
       },
       "maxScroll": 90,
       "vslSecondsWatched": 465
+    },
+    {
+      "sessionId": "s_w7qw5az_mx72b1du",
+      "ip": "177.124.2***",
+      "ipHash": "466c06d765969787",
+      "country": "BR",
+      "city": "Camboriú",
+      "device": "Mac",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796272565912,
+      "lastSeen": 1796272565912,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796272565912
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
