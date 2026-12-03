@@ -24510,6 +24510,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_aoaq6ht_mx85ymcv",
+      "ip": "207.254.1***",
+      "ipHash": "5383f5dc42560d10",
+      "country": "TC",
+      "city": "Providenciales",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796339170383,
+      "lastSeen": 1796339170383,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796339170383
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
