@@ -15650,17 +15650,18 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796305678101,
-      "lastSeen": 1796305776258,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796305840573,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796305678101,
         "vsl_start": 1796305695338,
         "form_submit": 1796305695324,
         "vsl_30s": 1796305746005,
-        "vsl_1m": 1796305776258
+        "vsl_1m": 1796305776258,
+        "vsl_2m": 1796305840573
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 124
     },
     {
       "sessionId": "s_5yus9d7_mx7m30w0",
@@ -15676,15 +15677,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796305783429,
-      "lastSeen": 1796305818058,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796305848004,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796305783429,
         "form_submit": 1796305789972,
-        "vsl_start": 1796305818058
+        "vsl_start": 1796305818058,
+        "vsl_30s": 1796305848004
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     }
   ]
 }
