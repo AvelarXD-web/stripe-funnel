@@ -22658,8 +22658,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796333529137,
-      "lastSeen": 1796334023326,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796334074267,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796333529137,
         "vsl_start": 1796333544803,
@@ -22672,9 +22672,10 @@
         "vsl_cta_revealed": 1796334008334,
         "vsl_7m45s": 1796334012648,
         "vsl_cta_clicked": 1796334021221,
-        "resultado_view": 1796334023326
+        "resultado_view": 1796334023326,
+        "scroll_25": 1796334074267
       },
-      "maxScroll": 0,
+      "maxScroll": 25,
       "vslSecondsWatched": 465
     },
     {
@@ -22798,6 +22799,28 @@
       "steps": {
         "form_view": 1796334041127,
         "form_submit": 1796334058512
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_yn45mkp_mx82xouk",
+      "ip": "181.78.2***",
+      "ipHash": "fc7dabfdc850c8cc",
+      "country": "CO",
+      "city": "Barranquilla",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796334088503,
+      "lastSeen": 1796334088503,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796334088503
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
