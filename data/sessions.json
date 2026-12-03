@@ -17047,8 +17047,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796311356560,
-      "lastSeen": 1796314138854,
-      "currentStep": "resultado_scroll_50",
+      "lastSeen": 1796314209509,
+      "currentStep": "resultado_botao_visivel_na_tela",
       "steps": {
         "form_view": 1796311356560,
         "form_submit": 1796311360062,
