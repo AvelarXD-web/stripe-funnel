@@ -17392,13 +17392,13 @@
       "device": "Android Móvel",
       "utm": {
         "source": "jLj6b11928f55f7ae0f794a99ee",
-        "campaign": null,
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
         "medium": null,
         "content": null
       },
       "firstSeen": 1796313742694,
-      "lastSeen": 1796314831431,
-      "currentStep": "resultado_scroll_100",
+      "lastSeen": 1796314905420,
+      "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796313742694,
         "form_submit": 1796313778874,
