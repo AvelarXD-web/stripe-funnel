@@ -13055,6 +13055,7 @@
     {
       "sessionId": "s_3nuxtje_mx30qcet",
       "ip": "172.59.***",
+      "ipHash": "79d3361a334cc63d",
       "country": "PR",
       "city": "San Juan",
       "device": "iPhone (iOS)",
@@ -13065,8 +13066,8 @@
         "content": "Novo anúncio de Vendas|120251956402260223"
       },
       "firstSeen": 1796028054931,
-      "lastSeen": 1796028563726,
-      "currentStep": "resultado_botao_clicado",
+      "lastSeen": 1796308723396,
+      "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796028054931,
         "form_submit": 1796028063301,
@@ -16504,8 +16505,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796308177807,
-      "lastSeen": 1796308656610,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796308657705,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796308177807,
         "form_submit": 1796308187812,
@@ -16516,7 +16517,8 @@
         "vsl_3m": 1796308367982,
         "vsl_5m": 1796308487848,
         "vsl_7m45s": 1796308652941,
-        "vsl_cta_clicked": 1796308656610
+        "vsl_cta_clicked": 1796308656610,
+        "resultado_view": 1796308657705
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
