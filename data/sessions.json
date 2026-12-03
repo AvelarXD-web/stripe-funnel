@@ -21919,8 +21919,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796331508124,
-      "lastSeen": 1796331707301,
-      "currentStep": "vsl_3m",
+      "lastSeen": 1796331827086,
+      "currentStep": "vsl_5m",
       "steps": {
         "form_view": 1796331508124,
         "form_submit": 1796331527184,
@@ -21928,10 +21928,11 @@
         "vsl_30s": 1796331557105,
         "vsl_1m": 1796331587467,
         "vsl_2m": 1796331647057,
-        "vsl_3m": 1796331707301
+        "vsl_3m": 1796331707301,
+        "vsl_5m": 1796331827086
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 180
+      "vslSecondsWatched": 300
     },
     {
       "sessionId": "s_hgi5h47_mx81fsoq",
@@ -21975,16 +21976,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796331598992,
-      "lastSeen": 1796331802803,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796331832851,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796331598992,
         "vsl_start": 1796331772606,
         "form_submit": 1796331772688,
-        "vsl_30s": 1796331802803
+        "vsl_30s": 1796331802803,
+        "vsl_1m": 1796331832851
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_gf6zfeb_mx81hc1a",
@@ -22098,16 +22100,17 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796331736073,
-      "lastSeen": 1796331799420,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796331829533,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796331736073,
         "vsl_start": 1796331769633,
         "form_submit": 1796331769806,
-        "vsl_30s": 1796331799420
+        "vsl_30s": 1796331799420,
+        "vsl_1m": 1796331829533
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_mjqslcf_mx81jk23",
