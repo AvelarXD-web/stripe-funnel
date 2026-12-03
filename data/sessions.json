@@ -18955,6 +18955,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_5o2la1k_mx7ud6o7",
+      "ip": "186.75.6***",
+      "ipHash": "5bd14ec4a2319d31",
+      "country": "PA",
+      "city": "Panama City",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796319694519,
+      "lastSeen": 1796319694519,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796319694519
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
