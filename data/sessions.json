@@ -15202,17 +15202,18 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796303634584,
-      "lastSeen": 1796303733667,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796303793613,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796303634584,
         "vsl_start": 1796303673574,
         "form_submit": 1796303673621,
         "vsl_30s": 1796303703520,
-        "vsl_1m": 1796303733667
+        "vsl_1m": 1796303733667,
+        "vsl_2m": 1796303793613
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     }
   ]
 }
