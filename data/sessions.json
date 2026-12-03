@@ -16293,18 +16293,19 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796307295992,
-      "lastSeen": 1796307426542,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796307656076,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796307295992,
         "vsl_start": 1796307306397,
         "form_submit": 1796307306516,
         "vsl_30s": 1796307336436,
         "vsl_1m": 1796307366387,
-        "vsl_2m": 1796307426542
+        "vsl_2m": 1796307426542,
+        "vsl_3m": 1796307656076
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_okvnvq4_mx7n1ng0",
@@ -16333,6 +16334,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 180
+    },
+    {
+      "sessionId": "s_n5r1uiu_mx7n8mc5",
+      "ip": "187.185.1***",
+      "ipHash": "0d8f9baf33177113",
+      "country": "MX",
+      "city": "Poza Rica de Hidalgo",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796307724117,
+      "lastSeen": 1796307724117,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796307724117
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
