@@ -21921,6 +21921,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_hgi5h47_mx81fsoq",
+      "ip": "174.192.2***",
+      "ipHash": "7f762a2012b19a17",
+      "country": "US",
+      "city": "Fort George G Mead Junction",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796331573572,
+      "lastSeen": 1796331573572,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796331573572
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
