@@ -19644,8 +19644,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796323868440,
-      "lastSeen": 1796324188911,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796324353844,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796323868440,
         "form_submit": 1796323888831,
@@ -19654,10 +19654,11 @@
         "vsl_1m": 1796323966740,
         "vsl_2m": 1796324008911,
         "vsl_3m": 1796324068833,
-        "vsl_5m": 1796324188911
+        "vsl_5m": 1796324188911,
+        "vsl_7m45s": 1796324353844
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_agw48cs_mx7wuwvv",
@@ -19673,8 +19674,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796323880560,
-      "lastSeen": 1796324191082,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796324353968,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796323880560,
         "form_submit": 1796323888790,
@@ -19683,10 +19684,12 @@
         "vsl_1m": 1796323948870,
         "vsl_2m": 1796324008960,
         "vsl_3m": 1796324068974,
-        "vsl_5m": 1796324191082
+        "vsl_5m": 1796324191082,
+        "vsl_cta_revealed": 1796324353952,
+        "vsl_7m45s": 1796324353968
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 301
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_lfwtrtn_mx7wx9fu",
@@ -19729,16 +19732,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796324223766,
-      "lastSeen": 1796324320753,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796324350511,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796324223766,
         "form_submit": 1796324290733,
         "vsl_start": 1796324290484,
-        "vsl_30s": 1796324320753
+        "vsl_30s": 1796324320753,
+        "vsl_1m": 1796324350511
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     }
   ]
 }
