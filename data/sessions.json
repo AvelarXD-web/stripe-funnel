@@ -25876,6 +25876,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_0zpr4e6_mx87mdft",
+      "ip": "200.39.1***",
+      "ipHash": "3c914f36da799b6e",
+      "country": "MX",
+      "city": "Mexico City",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FBjLj6b11febed98a0e60ae6dd2ce",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTaQbISRErPRGxFMuQtmVTB37vnwJWFkaWQBqzlQK3ulRHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-1BMMG96-tqDmGgRU0cQhhgpn85yC1Wq20PdbYTOLw6o0pkN8JelyI76rSGA_aem_Qjg2K-Y9ls5f0IPZeX9Aiw::"
+      },
+      "firstSeen": 1796341957860,
+      "lastSeen": 1796341957860,
+      "currentStep": "etapa_3_resultado_aberto",
+      "steps": {
+        "resultado_view": 1796341957860
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
