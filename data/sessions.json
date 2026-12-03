@@ -25816,14 +25816,15 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341859333,
-      "lastSeen": 1796341906455,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796341936437,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796341859333,
-        "vsl_start": 1796341906455
+        "vsl_start": 1796341906455,
+        "vsl_30s": 1796341936437
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_hmi8voa_mx87ki74",
@@ -25863,10 +25864,12 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341900378,
-      "lastSeen": 1796341900378,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796341942231,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
-        "form_view": 1796341900378
+        "form_view": 1796341900378,
+        "vsl_start": 1796341942107,
+        "form_submit": 1796341942231
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
