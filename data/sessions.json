@@ -22940,6 +22940,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_zwq7xpi_mx838qjb",
+      "ip": "186.116.9***",
+      "ipHash": "c43d3acaf613e0e9",
+      "country": "CO",
+      "city": "Cartagena",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796334603702,
+      "lastSeen": 1796334603702,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796334603702
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
