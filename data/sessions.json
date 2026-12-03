@@ -21144,8 +21144,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796329414537,
-      "lastSeen": 1796329734126,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796329898646,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796329414537,
         "form_submit": 1796329433583,
@@ -21154,10 +21154,12 @@
         "vsl_1m": 1796329493829,
         "vsl_2m": 1796329553612,
         "vsl_3m": 1796329613609,
-        "vsl_5m": 1796329734126
+        "vsl_5m": 1796329734126,
+        "vsl_cta_revealed": 1796329898612,
+        "vsl_7m45s": 1796329898646
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_cf5rzzj_mx806jjl",
@@ -21307,16 +21309,17 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796329750766,
-      "lastSeen": 1796329872067,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796329902084,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796329750766,
         "vsl_start": 1796329842260,
         "form_submit": 1796329842315,
-        "vsl_30s": 1796329872067
+        "vsl_30s": 1796329872067,
+        "vsl_1m": 1796329902084
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_1lasc84_mx80dxqz",
@@ -21338,6 +21341,28 @@
         "form_view": 1796329806997,
         "vsl_start": 1796329823455,
         "form_submit": 1796329823593
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_jbwj4qi_mx80g3iq",
+      "ip": "168.243.1***",
+      "ipHash": "f5c69fd0b0e54d7f",
+      "country": "SV",
+      "city": "San Salvador",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796329908042,
+      "lastSeen": 1796329908042,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796329908042
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
