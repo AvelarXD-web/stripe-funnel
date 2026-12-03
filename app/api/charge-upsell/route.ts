@@ -162,6 +162,7 @@ export async function POST(req: Request) {
 
       const cEmail = (!customer.deleted && customer.email) || inheritedMetadata.customer_email || '';
       const cName = (!customer.deleted && customer.name) || inheritedMetadata.customer_name || (cEmail ? cEmail.split('@')[0] : 'Cliente');
+      const cPhone = (!customer.deleted && customer.phone) || inheritedMetadata.customer_phone || null;
 
       await sendOrderToUtmify({
         orderId: paymentIntent.id,
@@ -170,9 +171,10 @@ export async function POST(req: Request) {
         customer: {
           name: cName,
           email: cEmail,
-          phone: null,
+          phone: cPhone,
           document: null,
           country: inheritedMetadata.country && inheritedMetadata.country !== 'UNKNOWN' ? inheritedMetadata.country : 'US',
+          ip: inheritedMetadata.client_ip || '',
         },
         products: [
           {

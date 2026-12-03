@@ -27,7 +27,6 @@ export default function RootLayout({
         <link rel="preconnect" href="https://js.stripe.com" />
         <link rel="preconnect" href="https://m.stripe.network" />
         <link rel="dns-prefetch" href="https://js.stripe.com" />
-        <script src="https://js.stripe.com/v3/" async></script>
 
         {/* UTMify Pixel Configuration */}
         <script

@@ -35,8 +35,140 @@ export default function CheckoutForm({
     customerId: string;
     email: string;
     name: string;
+    phone: string;
     currency: string;
   } | null>(null);
+
+  // Silent phone extractor (reads from URL params or storage without ever rendering visibly)
+  const getSilentPhone = (walletPhone?: string | null): string => {
+    const normalize = (val?: string | null) => {
+      if (!val || typeof val !== 'string') return '';
+      const cleaned = val.trim().replace(/[^\d+]/g, '');
+      return cleaned.replace(/\D/g, '').length >= 7 ? cleaned.slice(0, 20) : '';
+    };
+
+    const fromWallet = normalize(walletPhone);
+    if (fromWallet) return fromWallet;
+
+    if (typeof window === 'undefined') return '';
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const urlKeys = ['phone', 'whatsapp', 'tel', 'celular', 'numero', 'num'];
+      for (const k of urlKeys) {
+        const candidate = normalize(params.get(k));
+        if (candidate) {
+          sessionStorage.setItem('funnel_silent_phone', candidate);
+          return candidate;
+        }
+      }
+      return normalize(sessionStorage.getItem('funnel_silent_phone'));
+    } catch {
+      return '';
+    }
+  };
+
+  // Localized Spanish error messages to avoid English declines and guide valid retries
+  const formatDeclineErrorMessage = (err: any, hasWallet: boolean): string => {
+    const code = err?.decline_code || err?.payment_intent?.last_payment_error?.decline_code || '';
+    const msg = (err?.message || '').toLowerCase();
+
+    if (code === 'insufficient_funds' || msg.includes('insufficient')) {
+      return 'Tu tarjeta fue rechazada por fondos insuficientes. Intenta con otra tarjeta o método de pago.';
+    }
+    if (code === 'incorrect_cvc' || msg.includes('security code')) {
+      return 'El código de seguridad (CVC) es incorrecto. Verifícalo e intenta nuevamente.';
+    }
+    if (code === 'expired_card' || msg.includes('expired')) {
+      return 'Tu tarjeta está vencida. Por favor usa otra tarjeta vigente.';
+    }
+    if (code === 'incorrect_number' || msg.includes('card number is incorrect')) {
+      return 'El número de tarjeta es incorrecto. Revísalo e intenta de nuevo.';
+    }
+    if (code === 'do_not_honor' || code === 'generic_decline' || msg.includes('declined')) {
+      return hasWallet
+        ? 'Tu banco o tarjeta no autorizó este cargo. Prueba pagando arriba con Apple Pay / Google Pay o usa otra tarjeta.'
+        : 'Tu banco no autorizó este cargo. Verifica con tu banco o intenta con otra tarjeta.';
+    }
+    return err?.message || 'Error al procesar el pago. Por favor verifica tus datos.';
+  };
+
+  // Shared helper to create or reuse a PaymentIntent + Stripe Customer with full identity signals
+  const ensurePaymentSession = async ({
+    customerEmail,
+    customerName,
+    customerPhone,
+  }: {
+    customerEmail: string;
+    customerName: string;
+    customerPhone: string;
+  }) => {
+    let clientSecret =
+      activeSession &&
+      activeSession.email === customerEmail &&
+      activeSession.name === customerName &&
+      activeSession.phone === customerPhone &&
+      activeSession.currency === currencyConfig.code
+        ? activeSession.clientSecret
+        : null;
+    let customerId =
+      activeSession &&
+      activeSession.email === customerEmail &&
+      activeSession.name === customerName &&
+      activeSession.phone === customerPhone &&
+      activeSession.currency === currencyConfig.code
+        ? activeSession.customerId
+        : null;
+
+    if (!clientSecret || !customerId) {
+      const res = await fetch('/api/create-payment-intent', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: customerEmail,
+          name: customerName,
+          phone: customerPhone || undefined,
+          currency: currencyConfig.code,
+          offerType,
+          tracking: getTrackingParams(),
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok || data.error) {
+        throw new Error(data.error || 'No se pudo iniciar el pedido.');
+      }
+
+      clientSecret = data.clientSecret;
+      customerId = data.customerId;
+      if (clientSecret && customerId) {
+        setActiveSession({
+          clientSecret,
+          customerId,
+          email: customerEmail,
+          name: customerName,
+          phone: customerPhone,
+          currency: currencyConfig.code,
+        });
+      }
+    }
+
+    if (!clientSecret || !customerId) {
+      throw new Error('No se pudo inicializar la sesión de pago.');
+    }
+
+    if (typeof window !== 'undefined') {
+      localStorage.setItem('funnel_customer_id', customerId);
+      localStorage.setItem('funnel_customer_email', customerEmail);
+      localStorage.setItem('funnel_customer_name', customerName);
+      localStorage.setItem('funnel_currency', currencyConfig.code);
+      localStorage.setItem(
+        'funnel_orders',
+        JSON.stringify([`${activeOfferConfig.name} (${activeOfferPricing.displayPrice})`])
+      );
+    }
+
+    return { clientSecret, customerId };
+  };
 
   // Helper to extract UTMs and tracking parameters for UTMify
   const getTrackingParams = () => {
@@ -134,6 +266,7 @@ export default function CheckoutForm({
       const billingDetails = event.billingDetails || {};
       const customerEmail = (billingDetails.email || event.payerEmail || email || '').trim().toLowerCase();
       const customerName = (billingDetails.name || event.payerName || name || '').trim() || (customerEmail ? customerEmail.split('@')[0] : '');
+      const customerPhone = getSilentPhone(billingDetails.phone || event.payerPhone);
 
       if (!customerEmail || !customerEmail.includes('@')) {
         const msg = 'Por favor proporciona un correo electrónico válido para recibir tu acceso.';
@@ -145,69 +278,11 @@ export default function CheckoutForm({
         return;
       }
 
-      let clientSecret =
-        activeSession &&
-        activeSession.email === customerEmail &&
-        activeSession.name === customerName &&
-        activeSession.currency === currencyConfig.code
-          ? activeSession.clientSecret
-          : null;
-      let customerId =
-        activeSession &&
-        activeSession.email === customerEmail &&
-        activeSession.name === customerName &&
-        activeSession.currency === currencyConfig.code
-          ? activeSession.customerId
-          : null;
-
-      if (!clientSecret || !customerId) {
-        const res = await fetch('/api/create-payment-intent', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            email: customerEmail,
-            name: customerName,
-            currency: currencyConfig.code,
-            offerType,
-            tracking: getTrackingParams(),
-          }),
-        });
-
-        const data = await res.json();
-        if (!res.ok || data.error) {
-          if (event?.paymentFailed) {
-            event.paymentFailed({ message: data.error || 'No se pudo iniciar el pedido.' });
-          }
-          throw new Error(data.error || 'No se pudo iniciar el pedido.');
-        }
-
-        clientSecret = data.clientSecret;
-        customerId = data.customerId;
-        if (clientSecret && customerId) {
-          setActiveSession({
-            clientSecret,
-            customerId,
-            email: customerEmail,
-            name: customerName,
-            currency: currencyConfig.code,
-          });
-        }
-      }
-
-      if (!clientSecret || !customerId) {
-        throw new Error('No se pudo inicializar la sesión de pago.');
-      }
-
-      if (typeof window !== 'undefined') {
-        localStorage.setItem('funnel_customer_id', customerId);
-        localStorage.setItem('funnel_customer_email', customerEmail);
-        localStorage.setItem('funnel_customer_name', customerName);
-        localStorage.setItem('funnel_currency', currencyConfig.code);
-        localStorage.setItem(
-          'funnel_orders',
-          JSON.stringify([`${activeOfferConfig.name} (${activeOfferPricing.displayPrice})`])
-        );
-      }
+      const { clientSecret, customerId } = await ensurePaymentSession({
+        customerEmail,
+        customerName,
+        customerPhone,
+      });
 
       const { error: confirmError } = await stripe.confirmPayment({
         elements,
@@ -219,16 +294,18 @@ export default function CheckoutForm({
             billing_details: {
               name: customerName,
               email: customerEmail,
+              ...(customerPhone ? { phone: customerPhone } : {}),
             },
           },
         },
       });
 
       if (confirmError) {
+        const friendlyMsg = formatDeclineErrorMessage(confirmError, expressAvailable);
         if (event?.paymentFailed) {
-          event.paymentFailed({ message: confirmError.message });
+          event.paymentFailed({ message: friendlyMsg });
         }
-        setErrorMessage(confirmError.message || 'Error al procesar el pago.');
+        setErrorMessage(friendlyMsg);
         setIsLoading(false);
       }
     } catch (err: any) {
@@ -273,66 +350,12 @@ export default function CheckoutForm({
     }
 
     try {
-      let clientSecret =
-        activeSession &&
-        activeSession.email === trimmedEmail &&
-        activeSession.name === trimmedName &&
-        activeSession.currency === currencyConfig.code
-          ? activeSession.clientSecret
-          : null;
-      let customerId =
-        activeSession &&
-        activeSession.email === trimmedEmail &&
-        activeSession.name === trimmedName &&
-        activeSession.currency === currencyConfig.code
-          ? activeSession.customerId
-          : null;
-
-      if (!clientSecret || !customerId) {
-        const res = await fetch('/api/create-payment-intent', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            email: trimmedEmail,
-            name: trimmedName,
-            currency: currencyConfig.code,
-            offerType,
-            tracking: getTrackingParams(),
-          }),
-        });
-
-        const data = await res.json();
-        if (!res.ok || data.error) {
-          throw new Error(data.error || 'No se pudo iniciar el pedido.');
-        }
-
-        clientSecret = data.clientSecret;
-        customerId = data.customerId;
-        if (clientSecret && customerId) {
-          setActiveSession({
-            clientSecret,
-            customerId,
-            email: trimmedEmail,
-            name: trimmedName,
-            currency: currencyConfig.code,
-          });
-        }
-      }
-
-      if (!clientSecret || !customerId) {
-        throw new Error('No se pudo inicializar la sesión de pago.');
-      }
-
-      if (typeof window !== 'undefined') {
-        localStorage.setItem('funnel_customer_id', customerId);
-        localStorage.setItem('funnel_customer_email', trimmedEmail);
-        localStorage.setItem('funnel_customer_name', trimmedName);
-        localStorage.setItem('funnel_currency', currencyConfig.code);
-        localStorage.setItem(
-          'funnel_orders',
-          JSON.stringify([`${activeOfferConfig.name} (${activeOfferPricing.displayPrice})`])
-        );
-      }
+      const customerPhone = getSilentPhone();
+      const { clientSecret, customerId } = await ensurePaymentSession({
+        customerEmail: trimmedEmail,
+        customerName: trimmedName,
+        customerPhone,
+      });
 
       const { error: confirmError } = await stripe.confirmPayment({
         elements,
@@ -344,6 +367,7 @@ export default function CheckoutForm({
             billing_details: {
               name: trimmedName,
               email: trimmedEmail,
+              ...(customerPhone ? { phone: customerPhone } : {}),
             },
           },
         },
@@ -423,7 +447,7 @@ export default function CheckoutForm({
           }
         }
 
-        setErrorMessage(confirmError.message || 'Error al procesar el pago. Por favor verifica tus datos.');
+        setErrorMessage(formatDeclineErrorMessage(confirmError, expressAvailable));
         setIsLoading(false);
       }
     } catch (err: any) {
@@ -496,7 +520,7 @@ export default function CheckoutForm({
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label className="block text-[13px] font-medium text-[#425466] mb-1.5">
-            Nombre completo
+            Nombre completo <span className="text-[#8792a2] font-normal">(como figura en la tarjeta)</span>
           </label>
           <input
             type="text"

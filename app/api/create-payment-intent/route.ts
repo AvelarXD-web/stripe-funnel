@@ -30,11 +30,14 @@ async function autoRegisterApplePayDomain(host?: string | null) {
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const { email, name, tracking = {}, currency: requestedCurrency, offerType } = body;
+    const { email, name, phone, tracking = {}, currency: requestedCurrency, offerType } = body;
     const isBackRedirect = offerType === 'back-redirect';
 
     const trimmedEmail = (typeof email === 'string' ? email : '').trim().toLowerCase();
     const trimmedName = (typeof name === 'string' ? name : '').trim();
+    const rawPhone = (typeof phone === 'string' ? phone : '').trim();
+    const cleanedPhone = rawPhone.replace(/[^\d+]/g, '');
+    const validPhone = cleanedPhone.replace(/\D/g, '').length >= 7 ? cleanedPhone.slice(0, 20) : '';
 
     if (!trimmedEmail || !trimmedEmail.includes('@')) {
       return NextResponse.json(
@@ -56,6 +59,8 @@ export async function POST(req: Request) {
     const currencyConfig = getCurrencyConfig();
     const offerPricing = isBackRedirect ? currencyConfig.backRedirect : currencyConfig.frontend;
     const ipCountry = req.headers.get('x-vercel-ip-country') || req.headers.get('cf-ipcountry') || 'UNKNOWN';
+    const forwardedFor = req.headers.get('x-forwarded-for') || '';
+    const clientIp = forwardedFor.split(',')[0]?.trim() || req.headers.get('x-real-ip') || '';
 
     // Filter tracking metadata for UTMify (Stripe metadata requires string key/values <= 500 chars)
     const trackingMetadata: Record<string, string> = {};
@@ -67,16 +72,19 @@ export async function POST(req: Request) {
       }
     }
 
-    // 1. Create Stripe Customer so payment method can be saved for 1-click upsells
+    // 1. Create Stripe Customer with full identity signals (email, name, phone)
     const customer = await stripe.customers.create({
       email: trimmedEmail,
       name: trimmedName || undefined,
+      phone: validPhone || undefined,
       metadata: {
         created_via: 'funnel_checkout',
         preferred_currency: currencyConfig.code,
         country: ipCountry || 'UNKNOWN',
+        client_ip: clientIp || '',
         customer_email: trimmedEmail,
         customer_name: trimmedName || '',
+        customer_phone: validPhone || '',
         ...trackingMetadata,
       },
     });
@@ -86,6 +94,7 @@ export async function POST(req: Request) {
       amount: offerPricing.price,
       currency: currencyConfig.code,
       customer: customer.id,
+      receipt_email: trimmedEmail,
       setup_future_usage: 'off_session',
       description: whitehatItem?.name || 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
       statement_descriptor_suffix: 'DATA REPORT',
@@ -98,6 +107,7 @@ export async function POST(req: Request) {
         product_id: funnelOffer.id,
         product_name: funnelOffer.name,
         country: ipCountry || 'UNKNOWN',
+        client_ip: clientIp || '',
         stripe_product_id: whitehatItem?.productId || (isBackRedirect ? 'prod_back' : 'prod_frontend'),
         stripe_price_id: whitehatItem?.priceId || (isBackRedirect ? 'price_back' : 'price_frontend'),
         stripe_product_name: whitehatItem?.name || 'DataAnalytics Pro - Relatório Digital de Análise e Métricas',
@@ -106,6 +116,7 @@ export async function POST(req: Request) {
         display_price: offerPricing.displayPrice,
         customer_email: trimmedEmail,
         customer_name: trimmedName || '',
+        customer_phone: validPhone || '',
         ...trackingMetadata,
       },
     });

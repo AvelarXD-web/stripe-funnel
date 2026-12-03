@@ -37,12 +37,14 @@ export async function POST(req: Request) {
         const metadata = paymentIntent.metadata || {};
         let customerEmail = paymentIntent.receipt_email || metadata.customer_email;
         let customerName = metadata.customer_name;
+        let customerPhone = metadata.customer_phone || null;
 
-        if (paymentIntent.customer && (!customerEmail || !customerName)) {
+        if (paymentIntent.customer && (!customerEmail || !customerName || !customerPhone)) {
           const customer = await stripe.customers.retrieve(paymentIntent.customer);
           if (!customer.deleted) {
             customerEmail = customerEmail || customer.email;
             customerName = customerName || customer.name;
+            customerPhone = customerPhone || customer.phone || null;
           }
         }
 
@@ -100,9 +102,10 @@ export async function POST(req: Request) {
           customer: {
             name: finalName,
             email: finalEmail,
-            phone: null,
+            phone: customerPhone,
             document: null,
             country: metadata.country && metadata.country !== 'UNKNOWN' ? metadata.country : 'US',
+            ip: metadata.client_ip || '',
           },
           products: [
             {
