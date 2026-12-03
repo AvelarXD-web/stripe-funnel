@@ -25845,8 +25845,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796341859333,
-      "lastSeen": 1796342206370,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796342371679,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796341859333,
         "form_submit": 1796341906106,
@@ -25855,10 +25855,12 @@
         "vsl_1m": 1796341966187,
         "vsl_2m": 1796342026515,
         "vsl_3m": 1796342086545,
-        "vsl_5m": 1796342206370
+        "vsl_5m": 1796342206370,
+        "vsl_cta_revealed": 1796342371180,
+        "vsl_7m45s": 1796342371679
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_hmi8voa_mx87ki74",
@@ -26026,11 +26028,34 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796342344584,
-      "lastSeen": 1796342370961,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796342371269,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
         "form_view": 1796342344584,
-        "vsl_start": 1796342370961
+        "vsl_start": 1796342370961,
+        "form_submit": 1796342371269
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_gl9henw_mx87vpde",
+      "ip": "67.80.2***",
+      "ipHash": "f9839c3cd2e26e0e",
+      "country": "US",
+      "city": "Rockaway",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796342393530,
+      "lastSeen": 1796342393530,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796342393530
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
