@@ -24645,8 +24645,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796339229802,
-      "lastSeen": 1796340765712,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796340796801,
+      "currentStep": "resultado_scroll_75",
       "steps": {
         "form_view": 1796339229802,
         "vsl_start": 1796339413036,
@@ -24662,9 +24662,10 @@
         "resultado_view": 1796340618729,
         "scroll_25": 1796340728837,
         "scroll_50": 1796340744298,
-        "btn_in_view": 1796340765712
+        "btn_in_view": 1796340765712,
+        "scroll_75": 1796340796801
       },
-      "maxScroll": 50,
+      "maxScroll": 75,
       "vslSecondsWatched": 465
     },
     {
@@ -24889,8 +24890,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796340053133,
-      "lastSeen": 1796340791442,
-      "currentStep": "resultado_scroll_75",
+      "lastSeen": 1796340793366,
+      "currentStep": "resultado_scroll_100",
       "steps": {
         "form_view": 1796340053133,
         "form_submit": 1796340097229,
@@ -24907,9 +24908,10 @@
         "scroll_25": 1796340709270,
         "scroll_50": 1796340723336,
         "btn_in_view": 1796340750643,
-        "scroll_75": 1796340791442
+        "scroll_75": 1796340791442,
+        "scroll_100": 1796340793366
       },
-      "maxScroll": 77,
+      "maxScroll": 92,
       "vslSecondsWatched": 465
     },
     {
@@ -25243,15 +25245,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796340751584,
-      "lastSeen": 1796340775855,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796340805579,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796340751584,
         "form_submit": 1796340775604,
-        "vsl_start": 1796340775855
+        "vsl_start": 1796340775855,
+        "vsl_30s": 1796340805579
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     }
   ]
 }
