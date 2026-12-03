@@ -23620,8 +23620,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796336965002,
-      "lastSeen": 1796337623815,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796337623829,
+      "currentStep": "vsl_cta_liberado",
       "steps": {
         "form_view": 1796336965002,
         "form_submit": 1796336984932,
@@ -23631,6 +23631,7 @@
         "vsl_2m": 1796337278507,
         "vsl_3m": 1796337338512,
         "vsl_5m": 1796337458523,
+        "vsl_cta_revealed": 1796337623829,
         "vsl_7m45s": 1796337623815
       },
       "maxScroll": 0,
@@ -23727,8 +23728,8 @@
         "vsl_2m": 1796337192140,
         "vsl_3m": 1796337252527,
         "vsl_5m": 1796337372344,
-        "vsl_7m45s": 1796337537375,
         "vsl_cta_revealed": 1796337537356,
+        "vsl_7m45s": 1796337537375,
         "vsl_cta_clicked": 1796337565190,
         "resultado_view": 1796337570820,
         "scroll_25": 1796337604800,
@@ -23759,9 +23760,9 @@
         "vsl_start": 1796337177193,
         "vsl_30s": 1796337207394,
         "vsl_1m": 1796337237563,
-        "vsl_5m": 1796337521976,
+        "vsl_3m": 1796337521976,
         "vsl_2m": 1796337521976,
-        "vsl_3m": 1796337521976
+        "vsl_5m": 1796337521976
       },
       "maxScroll": 0,
       "vslSecondsWatched": 344
@@ -23859,18 +23860,19 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796337350141,
-      "lastSeen": 1796337565279,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796337625275,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796337350141,
         "form_submit": 1796337445476,
         "vsl_start": 1796337445543,
         "vsl_30s": 1796337475585,
         "vsl_1m": 1796337505514,
-        "vsl_2m": 1796337565279
+        "vsl_2m": 1796337565279,
+        "vsl_3m": 1796337625275
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_rlrm3ur_mx850hlu",
@@ -23886,10 +23888,11 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796337577927,
-      "lastSeen": 1796337577927,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796337624244,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
-        "form_view": 1796337577927
+        "form_view": 1796337577927,
+        "form_submit": 1796337624244
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
