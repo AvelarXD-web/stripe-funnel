@@ -15292,8 +15292,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796304276089,
-      "lastSeen": 1796318183911,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796318213627,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796304276089,
         "form_submit": 1796304311518,
@@ -18640,6 +18640,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796317728805
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_ybykt3c_mx7tdk4b",
+      "ip": "72.50.7***",
+      "ipHash": "801f9a6fdf883ab0",
+      "country": "PR",
+      "city": "San Juan",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FBjLj6b11a16dd98a0e60ae4e83e0",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548::IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTYFHltYt3r2H6FjSazgQ5F6XZa8RGFkaWQBqzlQK3ulRHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8wHlhEkGMfh7GfIDnQMI1Xk-Ge0O_GHw5f8yJiCrAxXbXN4_kZplXstXnpjg_aem_OnWPNWIfGv5yPcAtlQrSGA::"
+      },
+      "firstSeen": 1796318213954,
+      "lastSeen": 1796318213954,
+      "currentStep": "resultado_botao_clicado",
+      "steps": {
+        "btn_clicked": 1796318213954
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
