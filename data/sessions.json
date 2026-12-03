@@ -14306,6 +14306,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_ogz2u7i_mx6w1kmq",
+      "ip": "192.141.1***",
+      "ipHash": "9ac3905593926852",
+      "country": "HN",
+      "city": "Catacamas",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796262046772,
+      "lastSeen": 1796262046772,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796262046772
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
