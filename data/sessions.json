@@ -22181,6 +22181,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_wllrvap_mx81ql7g",
+      "ip": "187.246.1***",
+      "ipHash": "50e58c1d79c5e363",
+      "country": "MX",
+      "city": "Guadalajara",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796332076936,
+      "lastSeen": 1796332076936,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796332076936
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
