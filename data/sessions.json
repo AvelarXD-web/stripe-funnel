@@ -20168,8 +20168,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796326918717,
-      "lastSeen": 1796327425949,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796327428601,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796326918717,
         "vsl_start": 1796326960368,
@@ -20180,7 +20180,8 @@
         "vsl_3m": 1796327141404,
         "vsl_5m": 1796327260807,
         "vsl_7m45s": 1796327425949,
-        "vsl_cta_revealed": 1796327425593
+        "vsl_cta_revealed": 1796327425593,
+        "resultado_view": 1796327428601
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -20291,12 +20292,35 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796327346974,
-      "lastSeen": 1796327398833,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796327429045,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796327346974,
         "form_submit": 1796327398810,
-        "vsl_start": 1796327398833
+        "vsl_start": 1796327398833,
+        "vsl_30s": 1796327429045
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_tomms2t_mx7yz4b7",
+      "ip": "138.94.1***",
+      "ipHash": "f30a0dc6bfed9886",
+      "country": "BR",
+      "city": "São José dos Pinhais",
+      "device": "Android Móvel",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796327437158,
+      "lastSeen": 1796327437158,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796327437158
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
