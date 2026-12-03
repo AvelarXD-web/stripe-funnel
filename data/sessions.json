@@ -20059,8 +20059,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796326249808,
-      "lastSeen": 1796326746673,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796327556456,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796326249808,
         "form_submit": 1796326281537,
@@ -20071,7 +20071,8 @@
         "vsl_3m": 1796326461428,
         "vsl_5m": 1796326581713,
         "vsl_cta_revealed": 1796326746514,
-        "vsl_7m45s": 1796326746673
+        "vsl_7m45s": 1796326746673,
+        "vsl_cta_clicked": 1796327556456
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
