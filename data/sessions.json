@@ -14460,6 +14460,50 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_d67bkwu_mx7fonuf",
+      "ip": "57.141.1***",
+      "ipHash": "3eec904efe3523c3",
+      "country": "US",
+      "city": "Dallas",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP+%28TODAS%29%5D+-+%5BATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D|120252789033730548",
+        "medium": "Novo+conjunto+de+an%C3%BAncios%2",
+        "content": null
+      },
+      "firstSeen": 1796295035758,
+      "lastSeen": 1796295035758,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796295035758
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_vq8zhdr_mx7foo16",
+      "ip": "57.141.1***",
+      "ipHash": "0670ca9c24e63903",
+      "country": "US",
+      "city": "Dallas",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "%5BWhat%5D+-+%5BC2%5D+-+%5BWORLDWIDE%5D+-+%5BESP+%28TODAS%29%5D+-+%5BATIV.+VARIOS+ANUNC.%5D+%E2%80%94+%5BBRENDINHA%5D|120252789033730548",
+        "medium": "Novo+conjunto+de+an%C3%BAncios%2",
+        "content": null
+      },
+      "firstSeen": 1796295035909,
+      "lastSeen": 1796295035909,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796295035909
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
