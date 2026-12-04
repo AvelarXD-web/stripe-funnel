@@ -18710,8 +18710,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796318399438,
-      "lastSeen": 1796343668366,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796343669120,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796318399438,
         "form_submit": 1796318415887,
@@ -26546,8 +26546,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796343191620,
-      "lastSeen": 1796343661046,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796343672511,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_submit": 1796343191620,
         "vsl_start": 1796343191946,
@@ -26558,9 +26558,10 @@
         "vsl_5m": 1796343491911,
         "vsl_cta_revealed": 1796343656977,
         "vsl_7m45s": 1796343656972,
-        "vsl_cta_clicked": 1796343661046
+        "vsl_cta_clicked": 1796343661046,
+        "scroll_25": 1796343672511
       },
-      "maxScroll": 0,
+      "maxScroll": 29,
       "vslSecondsWatched": 465
     },
     {
@@ -26591,6 +26592,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 300
+    },
+    {
+      "sessionId": "s_laejobe_mx88n54i",
+      "ip": "45.183.2***",
+      "ipHash": "fad76f11dc0d16ef",
+      "country": "GT",
+      "city": "Villa Canales",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796343675693,
+      "lastSeen": 1796343675693,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796343675693
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
