@@ -28501,6 +28501,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_aupkodp_mx8gn6d0",
+      "ip": "181.115.1***",
+      "ipHash": "dfa2931c8716b3dc",
+      "country": "BO",
+      "city": "Villazón",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796357626390,
+      "lastSeen": 1796357626390,
+      "currentStep": "vsl_cta_liberado",
+      "steps": {
+        "vsl_cta_revealed": 1796357626390
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
