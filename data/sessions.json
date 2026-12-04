@@ -26673,15 +26673,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796343754894,
-      "lastSeen": 1796343790927,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796343850790,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796343754894,
         "vsl_start": 1796343790927,
-        "form_submit": 1796343790797
+        "form_submit": 1796343790797,
+        "vsl_1m": 1796343850790,
+        "vsl_30s": 1796343850790
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_63d5phd_mx88qcil",
