@@ -29784,14 +29784,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796360291037,
-      "lastSeen": 1796360320970,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796360441124,
+      "currentStep": "vsl_3m",
       "steps": {
         "vsl_30s": 1796360291037,
-        "vsl_1m": 1796360320970
+        "vsl_1m": 1796360320970,
+        "vsl_3m": 1796360441124,
+        "vsl_2m": 1796360441124
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_woxke16_mx8ik1b7",
