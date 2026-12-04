@@ -27336,6 +27336,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_stp72cu_mx89ot91",
+      "ip": "38.166.4***",
+      "ipHash": "d7c9bb0252bc7759",
+      "country": "VE",
+      "city": "Coro",
+      "device": "Android Móvel",
+      "utm": {
+        "source": null,
+        "campaign": null,
+        "medium": null,
+        "content": null
+      },
+      "firstSeen": 1796345430914,
+      "lastSeen": 1796345430914,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796345430914
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
