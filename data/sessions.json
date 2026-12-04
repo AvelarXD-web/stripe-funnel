@@ -28165,8 +28165,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796347714178,
-      "lastSeen": 1796348272947,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796348274259,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796347714178,
         "form_submit": 1796347722779,
@@ -28175,7 +28175,8 @@
         "vsl_2m": 1796347842881,
         "vsl_5m": 1796348270034,
         "vsl_3m": 1796348270034,
-        "vsl_cta_clicked": 1796348272947
+        "vsl_cta_clicked": 1796348272947,
+        "resultado_view": 1796348274259
       },
       "maxScroll": 0,
       "vslSecondsWatched": 408
@@ -28315,13 +28316,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796348155877,
-      "lastSeen": 1796348155877,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796348275526,
+      "currentStep": "vsl_2m",
       "steps": {
-        "form_submit": 1796348155877
+        "form_submit": 1796348155877,
+        "vsl_2m": 1796348275526,
+        "vsl_30s": 1796348275526,
+        "vsl_1m": 1796348275526
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_wsbney7_mx8bbmki",
@@ -28366,6 +28370,28 @@
       "steps": {
         "form_submit": 1796348271199,
         "vsl_start": 1796348271254
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_23n0djp_mx8bdhy0",
+      "ip": "181.199.6***",
+      "ipHash": "b6cb055fc30cfa60",
+      "country": "EC",
+      "city": "Guayaquil",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796348275386,
+      "lastSeen": 1796348275386,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_submit": 1796348275386
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
