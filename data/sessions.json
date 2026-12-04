@@ -28618,18 +28618,19 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357733492,
-      "lastSeen": 1796357955985,
-      "currentStep": "vsl_2m",
+      "lastSeen": 1796358016257,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796357733492,
         "form_submit": 1796357750200,
         "vsl_start": 1796357750226,
         "vsl_30s": 1796357780203,
         "vsl_1m": 1796357895965,
-        "vsl_2m": 1796357955985
+        "vsl_2m": 1796357955985,
+        "vsl_3m": 1796358016257
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 120
+      "vslSecondsWatched": 180
     },
     {
       "sessionId": "s_qppefrl_mx8h0jf8",
@@ -28760,17 +28761,18 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357883628,
-      "lastSeen": 1796357952263,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796358012079,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796357883628,
         "vsl_start": 1796357892001,
         "form_submit": 1796357892058,
         "vsl_1m": 1796357952263,
-        "vsl_30s": 1796357952263
+        "vsl_30s": 1796357952263,
+        "vsl_2m": 1796358012079
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_7hyqlvg_mx8h37ag",
@@ -28786,16 +28788,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357888101,
-      "lastSeen": 1796357947862,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796358011009,
+      "currentStep": "vsl_2m",
       "steps": {
         "vsl_start": 1796357888101,
         "form_submit": 1796357888329,
         "vsl_30s": 1796357918118,
-        "vsl_1m": 1796357947862
+        "vsl_1m": 1796357947862,
+        "vsl_2m": 1796358011009
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 123
     },
     {
       "sessionId": "s_lc6byju_mx8h32oc",
