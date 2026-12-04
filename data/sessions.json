@@ -26123,8 +26123,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796342521054,
-      "lastSeen": 1796342882110,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796343047177,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796342521054,
         "form_submit": 1796342542315,
@@ -26133,10 +26133,12 @@
         "vsl_1m": 1796342642111,
         "vsl_2m": 1796342701785,
         "vsl_3m": 1796342762087,
-        "vsl_5m": 1796342882110
+        "vsl_5m": 1796342882110,
+        "vsl_cta_revealed": 1796343047119,
+        "vsl_7m45s": 1796343047177
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_55jzcrx_mx880uyb",
