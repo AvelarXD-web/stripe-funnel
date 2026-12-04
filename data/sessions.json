@@ -26084,8 +26084,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796342393530,
-      "lastSeen": 1796342876512,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796342877353,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796342393530,
         "vsl_start": 1796342416262,
@@ -26097,7 +26097,8 @@
         "vsl_5m": 1796342707387,
         "vsl_cta_revealed": 1796342872229,
         "vsl_7m45s": 1796342872262,
-        "vsl_cta_clicked": 1796342876512
+        "vsl_cta_clicked": 1796342876512,
+        "resultado_view": 1796342877353
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -26116,8 +26117,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796342521054,
-      "lastSeen": 1796342762087,
-      "currentStep": "vsl_3m",
+      "lastSeen": 1796342882110,
+      "currentStep": "vsl_5m",
       "steps": {
         "form_view": 1796342521054,
         "form_submit": 1796342542315,
@@ -26125,10 +26126,11 @@
         "vsl_30s": 1796342612089,
         "vsl_1m": 1796342642111,
         "vsl_2m": 1796342701785,
-        "vsl_3m": 1796342762087
+        "vsl_3m": 1796342762087,
+        "vsl_5m": 1796342882110
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 180
+      "vslSecondsWatched": 300
     },
     {
       "sessionId": "s_55jzcrx_mx880uyb",
