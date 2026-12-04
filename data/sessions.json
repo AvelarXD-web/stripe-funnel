@@ -29108,14 +29108,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358393958,
-      "lastSeen": 1796358431979,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796358491979,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796358393958,
-        "form_submit": 1796358431979
+        "form_submit": 1796358431979,
+        "vsl_1m": 1796358491979,
+        "vsl_30s": 1796358491979
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_s5gp390_mx8heo4b",
