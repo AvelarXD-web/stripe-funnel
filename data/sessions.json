@@ -29113,8 +29113,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358349911,
-      "lastSeen": 1796358922898,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796358945438,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796358349911,
         "vsl_start": 1796358383430,
@@ -29123,9 +29123,10 @@
         "vsl_2m": 1796358503690,
         "vsl_cta_clicked": 1796358855861,
         "resultado_view": 1796358856947,
-        "scroll_25": 1796358922898
+        "scroll_25": 1796358922898,
+        "scroll_50": 1796358945438
       },
-      "maxScroll": 25,
+      "maxScroll": 50,
       "vslSecondsWatched": 120
     },
     {
@@ -29142,8 +29143,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358393958,
-      "lastSeen": 1796358933425,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796358935145,
+      "currentStep": "resultado_scroll_100",
       "steps": {
         "form_view": 1796358393958,
         "form_submit": 1796358431979,
@@ -29158,9 +29159,11 @@
         "resultado_view": 1796358902661,
         "scroll_25": 1796358921653,
         "scroll_50": 1796358926762,
-        "btn_in_view": 1796358933425
+        "btn_in_view": 1796358933425,
+        "scroll_75": 1796358933942,
+        "scroll_100": 1796358935145
       },
-      "maxScroll": 50,
+      "maxScroll": 100,
       "vslSecondsWatched": 465
     },
     {
@@ -29306,15 +29309,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358890593,
-      "lastSeen": 1796358905840,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796358935823,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796358890593,
         "form_submit": 1796358905789,
-        "vsl_start": 1796358905840
+        "vsl_start": 1796358905840,
+        "vsl_30s": 1796358935823
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_u7wgux4_mx8hpkv0",
