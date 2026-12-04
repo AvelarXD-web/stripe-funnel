@@ -28635,15 +28635,18 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357735794,
-      "lastSeen": 1796357768370,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796357888264,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796357735794,
         "form_submit": 1796357768206,
-        "vsl_start": 1796357768370
+        "vsl_start": 1796357768370,
+        "vsl_2m": 1796357888264,
+        "vsl_30s": 1796357888264,
+        "vsl_1m": 1796357888264
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_vfkitp9_mx8h0l7b",
@@ -28716,6 +28719,51 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796357869631
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_a7gb4ox_mx8h3pv3",
+      "ip": "69.73.8***",
+      "ipHash": "b860b986ee544765",
+      "country": "US",
+      "city": "Panama City Beach",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796357883628,
+      "lastSeen": 1796357883628,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796357883628
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_7hyqlvg_mx8h37ag",
+      "ip": "190.113.1***",
+      "ipHash": "c6b56305fe989495",
+      "country": "AR",
+      "city": "Mendoza",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796357888101,
+      "lastSeen": 1796357888329,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "vsl_start": 1796357888101,
+        "form_submit": 1796357888329
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
