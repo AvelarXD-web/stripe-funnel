@@ -28336,14 +28336,15 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796348155877,
-      "lastSeen": 1796348335529,
-      "currentStep": "vsl_3m",
+      "lastSeen": 1796348620559,
+      "currentStep": "vsl_cta_liberado",
       "steps": {
         "form_submit": 1796348155877,
         "vsl_2m": 1796348275526,
         "vsl_30s": 1796348275526,
         "vsl_1m": 1796348275526,
-        "vsl_3m": 1796348335529
+        "vsl_3m": 1796348335529,
+        "vsl_cta_revealed": 1796348620559
       },
       "maxScroll": 0,
       "vslSecondsWatched": 180
