@@ -26326,6 +26326,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_arl4cls_mx886s1q",
+      "ip": "99.107.2***",
+      "ipHash": "104f1ba4aac3cd8c",
+      "country": "US",
+      "city": "Bothell",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796342910358,
+      "lastSeen": 1796342910358,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796342910358
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
