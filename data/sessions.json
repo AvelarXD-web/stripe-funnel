@@ -27680,16 +27680,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796346693458,
-      "lastSeen": 1796346795638,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796346855186,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796346693458,
         "vsl_start": 1796346737271,
         "vsl_30s": 1796346771403,
-        "vsl_1m": 1796346795638
+        "vsl_1m": 1796346795638,
+        "vsl_2m": 1796346855186
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_4525jai_mx8agjmj",
