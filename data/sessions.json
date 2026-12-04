@@ -28827,8 +28827,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357888101,
-      "lastSeen": 1796358640053,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796358648489,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "vsl_start": 1796357888101,
         "form_submit": 1796357888329,
@@ -28840,9 +28840,10 @@
         "vsl_7m45s": 1796358634568,
         "vsl_5m": 1796358634568,
         "vsl_cta_clicked": 1796358637790,
-        "resultado_view": 1796358640053
+        "resultado_view": 1796358640053,
+        "scroll_25": 1796358648489
       },
-      "maxScroll": 0,
+      "maxScroll": 25,
       "vslSecondsWatched": 746
     },
     {
@@ -28925,8 +28926,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358050697,
-      "lastSeen": 1796358366598,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796358642888,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796358050697,
         "form_submit": 1796358066557,
@@ -28935,9 +28936,10 @@
         "vsl_1m": 1796358126827,
         "vsl_2m": 1796358186796,
         "vsl_3m": 1796358246697,
-        "vsl_5m": 1796358366598
+        "vsl_5m": 1796358366598,
+        "scroll_25": 1796358642888
       },
-      "maxScroll": 0,
+      "maxScroll": 25,
       "vslSecondsWatched": 300
     },
     {
@@ -29197,15 +29199,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358589344,
-      "lastSeen": 1796358613409,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796358642931,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796358589344,
         "form_submit": 1796358613315,
-        "vsl_start": 1796358613409
+        "vsl_start": 1796358613409,
+        "vsl_30s": 1796358642931
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_jul9xjf_mx8hiuwp",
