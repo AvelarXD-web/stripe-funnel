@@ -27345,8 +27345,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796345427511,
-      "lastSeen": 1796345627216,
-      "currentStep": "vsl_3m",
+      "lastSeen": 1796345747612,
+      "currentStep": "vsl_5m",
       "steps": {
         "form_view": 1796345427511,
         "form_submit": 1796345447437,
@@ -27354,10 +27354,11 @@
         "vsl_30s": 1796345477495,
         "vsl_1m": 1796345507445,
         "vsl_2m": 1796345567228,
-        "vsl_3m": 1796345627216
+        "vsl_3m": 1796345627216,
+        "vsl_5m": 1796345747612
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 180
+      "vslSecondsWatched": 300
     },
     {
       "sessionId": "s_stp72cu_mx89ot91",
