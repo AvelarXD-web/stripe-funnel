@@ -26330,16 +26330,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796342894718,
-      "lastSeen": 1796342989819,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796343020104,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796342894718,
         "form_submit": 1796342960112,
         "vsl_start": 1796342960168,
-        "vsl_30s": 1796342989819
+        "vsl_30s": 1796342989819,
+        "vsl_1m": 1796343020104
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_arl4cls_mx886s1q",
