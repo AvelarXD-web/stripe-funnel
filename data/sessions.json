@@ -18710,8 +18710,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796318399438,
-      "lastSeen": 1796343738576,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796343746429,
+      "currentStep": "resultado_botao_clicado",
       "steps": {
         "form_view": 1796318399438,
         "form_submit": 1796318415887,
@@ -26584,8 +26584,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796343235275,
-      "lastSeen": 1796343745553,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796343746317,
+      "currentStep": "vsl_cta_liberado",
       "steps": {
         "form_view": 1796343235275,
         "form_submit": 1796343280653,
@@ -26595,7 +26595,8 @@
         "vsl_start": 1796343280626,
         "vsl_5m": 1796343580328,
         "vsl_3m": 1796343580328,
-        "vsl_7m45s": 1796343745553
+        "vsl_7m45s": 1796343745553,
+        "vsl_cta_revealed": 1796343746317
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -26646,6 +26647,28 @@
         "form_view": 1796343703018,
         "vsl_start": 1796343733664,
         "form_submit": 1796343733727
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_7bs91m0_mx88ovtq",
+      "ip": "73.49.1***",
+      "ipHash": "bb6f5105f150a502",
+      "country": "US",
+      "city": "Miami",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796343754894,
+      "lastSeen": 1796343754894,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796343754894
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
