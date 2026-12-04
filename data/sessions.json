@@ -28570,8 +28570,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357633683,
-      "lastSeen": 1796358142909,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796358143189,
+      "currentStep": "resultado_scroll_75",
       "steps": {
         "vsl_1m": 1796357633683,
         "vsl_30s": 1796357633683,
@@ -28583,9 +28583,10 @@
         "resultado_view": 1796358045400,
         "scroll_25": 1796358102061,
         "scroll_50": 1796358135225,
-        "btn_in_view": 1796358142909
+        "btn_in_view": 1796358142909,
+        "scroll_75": 1796358143189
       },
-      "maxScroll": 50,
+      "maxScroll": 75,
       "vslSecondsWatched": 465
     },
     {
@@ -28955,6 +28956,28 @@
       "steps": {
         "form_view": 1796358112878,
         "form_submit": 1796358127781
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_qd0h21k_mx8h9hkm",
+      "ip": "190.86.1***",
+      "ipHash": "63f72e03f890b88a",
+      "country": "SV",
+      "city": "San Salvador",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796358154042,
+      "lastSeen": 1796358154042,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796358154042
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
