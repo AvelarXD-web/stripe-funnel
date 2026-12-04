@@ -26664,8 +26664,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796343703018,
-      "lastSeen": 1796344249085,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796344255075,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796343703018,
         "vsl_start": 1796343733664,
@@ -26679,9 +26679,10 @@
         "vsl_7m45s": 1796344198668,
         "vsl_cta_clicked": 1796344204898,
         "resultado_view": 1796344208358,
-        "scroll_25": 1796344249085
+        "scroll_25": 1796344249085,
+        "scroll_50": 1796344255075
       },
-      "maxScroll": 28,
+      "maxScroll": 51,
       "vslSecondsWatched": 465
     },
     {
@@ -26827,16 +26828,17 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796344133380,
-      "lastSeen": 1796344239723,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796344270020,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796344133380,
         "form_submit": 1796344176148,
         "vsl_start": 1796344209654,
-        "vsl_30s": 1796344239723
+        "vsl_30s": 1796344239723,
+        "vsl_1m": 1796344270020
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_3ycv2uf_mx88xpmu",
@@ -26852,16 +26854,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796344167709,
-      "lastSeen": 1796344225062,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796344254707,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796344167709,
         "form_submit": 1796344194913,
         "vsl_start": 1796344195018,
-        "vsl_30s": 1796344225062
+        "vsl_30s": 1796344225062,
+        "vsl_1m": 1796344254707
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_g7ruxso_mx88z8ni",
