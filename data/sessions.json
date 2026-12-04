@@ -27561,6 +27561,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_f8mxmju_mx8a3n9w",
+      "ip": "190.128.1***",
+      "ipHash": "816660ae7d4ca36b",
+      "country": "CO",
+      "city": "Dosquebradas",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796346123286,
+      "lastSeen": 1796346123286,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796346123286
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
