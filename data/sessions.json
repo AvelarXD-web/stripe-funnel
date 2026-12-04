@@ -28581,6 +28581,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_2rq8uva_mx8h0hx4",
+      "ip": "200.5.5***",
+      "ipHash": "04e3499444a753c4",
+      "country": "CR",
+      "city": "Santa Cruz",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796357733492,
+      "lastSeen": 1796357733492,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796357733492
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
