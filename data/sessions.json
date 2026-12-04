@@ -29443,6 +29443,29 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_bjq89vs_mx8hw0de",
+      "ip": "190.104.1***",
+      "ipHash": "99cff9ca06263324",
+      "country": "GT",
+      "city": "Guatemala City",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796359293539,
+      "lastSeen": 1796359293539,
+      "currentStep": "vsl_1m",
+      "steps": {
+        "vsl_1m": 1796359293539,
+        "vsl_30s": 1796359293539
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 60
     }
   ]
 }
