@@ -28337,8 +28337,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796348155877,
-      "lastSeen": 1796348627872,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796348628407,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_submit": 1796348155877,
         "vsl_2m": 1796348275526,
@@ -28348,7 +28348,8 @@
         "vsl_cta_revealed": 1796348620559,
         "vsl_7m45s": 1796348620839,
         "vsl_5m": 1796348620839,
-        "vsl_cta_clicked": 1796348627872
+        "vsl_cta_clicked": 1796348627872,
+        "resultado_view": 1796348628407
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -28426,6 +28427,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_bjgvbyc_mx8bl1sn",
+      "ip": "173.79.0***",
+      "ipHash": "b569b2b018a8567d",
+      "country": "US",
+      "city": "Temple Hills",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796348637266,
+      "lastSeen": 1796348637266,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_submit": 1796348637266
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
