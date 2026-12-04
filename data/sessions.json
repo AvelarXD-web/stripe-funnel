@@ -27847,8 +27847,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796347050585,
-      "lastSeen": 1796347290369,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796347391987,
+      "currentStep": "vsl_5m",
       "steps": {
         "form_view": 1796347050585,
         "form_submit": 1796347071126,
@@ -27856,10 +27856,11 @@
         "vsl_1m": 1796347131109,
         "vsl_2m": 1796347191014,
         "vsl_3m": 1796347254846,
-        "vsl_start": 1796347290369
+        "vsl_start": 1796347290369,
+        "vsl_5m": 1796347391987
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 183
+      "vslSecondsWatched": 320
     },
     {
       "sessionId": "s_6u9kry1_mx8apxbb",
@@ -27926,10 +27927,33 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796347352808,
-      "lastSeen": 1796347352808,
+      "lastSeen": 1796347361618,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_view": 1796347352808,
+        "form_submit": 1796347361618
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_93yyhzk_mx8auu6a",
+      "ip": "177.229.2***",
+      "ipHash": "577bfa4d997191ee",
+      "country": "MX",
+      "city": "San Cristóbal de las Casas",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796347392251,
+      "lastSeen": 1796347392251,
       "currentStep": "etapa_1_formulario",
       "steps": {
-        "form_view": 1796347352808
+        "form_view": 1796347392251
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
