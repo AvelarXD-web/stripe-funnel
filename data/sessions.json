@@ -28700,8 +28700,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357772824,
-      "lastSeen": 1796357961384,
-      "currentStep": "resultado_scroll_50",
+      "lastSeen": 1796358000078,
+      "currentStep": "resultado_scroll_100",
       "steps": {
         "vsl_5m": 1796357772824,
         "vsl_30s": 1796357772824,
@@ -28713,9 +28713,11 @@
         "vsl_cta_clicked": 1796357939277,
         "resultado_view": 1796357940595,
         "scroll_25": 1796357952948,
-        "scroll_50": 1796357961384
+        "scroll_50": 1796357961384,
+        "scroll_100": 1796358000078,
+        "scroll_75": 1796358000078
       },
-      "maxScroll": 54,
+      "maxScroll": 90,
       "vslSecondsWatched": 465
     },
     {
