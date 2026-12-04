@@ -25498,9 +25498,9 @@
         "vsl_1m": 1796341294047,
         "vsl_2m": 1796341353839,
         "vsl_3m": 1796341413953,
-        "vsl_cta_revealed": 1796341824295,
         "vsl_5m": 1796341824150,
         "vsl_7m45s": 1796341824150,
+        "vsl_cta_revealed": 1796341824295,
         "vsl_cta_clicked": 1796341842382,
         "resultado_view": 1796341844151,
         "scroll_25": 1796341859604,
@@ -25620,8 +25620,8 @@
         "vsl_5m": 1796341963428,
         "vsl_cta_revealed": 1796342126694,
         "vsl_7m45s": 1796342128363,
-        "resultado_view": 1796342138921,
         "vsl_cta_clicked": 1796342138349,
+        "resultado_view": 1796342138921,
         "scroll_25": 1796342144147,
         "scroll_50": 1796342148253
       },
@@ -25712,13 +25712,13 @@
       "currentStep": "resultado_scroll_75",
       "steps": {
         "form_view": 1796341664725,
-        "vsl_start": 1796341682803,
         "form_submit": 1796341682776,
-        "vsl_1m": 1796341782578,
+        "vsl_start": 1796341682803,
         "vsl_30s": 1796341782578,
-        "vsl_3m": 1796341999917,
-        "vsl_2m": 1796341999917,
+        "vsl_1m": 1796341782578,
         "vsl_5m": 1796341999917,
+        "vsl_2m": 1796341999917,
+        "vsl_3m": 1796341999917,
         "vsl_cta_revealed": 1796342147903,
         "vsl_7m45s": 1796342149990,
         "vsl_cta_clicked": 1796342161562,
@@ -25909,8 +25909,8 @@
         "vsl_start": 1796341942107,
         "form_submit": 1796341942231,
         "vsl_30s": 1796341972235,
-        "vsl_1m": 1796342001908,
         "vsl_2m": 1796342062409,
+        "vsl_1m": 1796342001908,
         "vsl_3m": 1796342122299,
         "vsl_5m": 1796342242363
       },
@@ -26054,10 +26054,11 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796342393530,
-      "lastSeen": 1796342393530,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796342407474,
+      "currentStep": "etapa_1_numero_enviado",
       "steps": {
-        "form_view": 1796342393530
+        "form_view": 1796342393530,
+        "form_submit": 1796342407474
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
