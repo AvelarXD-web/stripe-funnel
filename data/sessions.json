@@ -27671,10 +27671,11 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796346693458,
-      "lastSeen": 1796346693458,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796346737271,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
-        "form_view": 1796346693458
+        "form_view": 1796346693458,
+        "vsl_start": 1796346737271
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
