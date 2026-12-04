@@ -29472,6 +29472,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 123
+    },
+    {
+      "sessionId": "s_wv48u3j_mx8hyruw",
+      "ip": "67.43.2***",
+      "ipHash": "cd27734587ae9b9a",
+      "country": "US",
+      "city": "Albin",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796359366369,
+      "lastSeen": 1796359366369,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_submit": 1796359366369
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
