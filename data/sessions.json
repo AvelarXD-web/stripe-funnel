@@ -26281,6 +26281,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_28f44du_mx886953",
+      "ip": "46.189.1***",
+      "ipHash": "7cf4f03e3c2b0864",
+      "country": "PT",
+      "city": "Lisbon",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796342885136,
+      "lastSeen": 1796342885136,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796342885136
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
