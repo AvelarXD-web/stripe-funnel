@@ -26952,6 +26952,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_kpuu0a1_mx892oqf",
+      "ip": "181.42.2***",
+      "ipHash": "10e0603f0fb2471e",
+      "country": "CL",
+      "city": "Concepción",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796344398393,
+      "lastSeen": 1796344398393,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796344398393
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
