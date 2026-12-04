@@ -3935,6 +3935,7 @@
     {
       "sessionId": "s_1r6yoh0_mwyjism0",
       "ip": "174.210***",
+      "ipHash": "fe842b5abfcd0695",
       "country": "US",
       "city": "St. Louis",
       "device": "iPhone (iOS)",
@@ -3945,8 +3946,8 @@
         "content": "Novo anúncio de Vendas|120251901988620223"
       },
       "firstSeen": 1795757284634,
-      "lastSeen": 1795759339246,
-      "currentStep": "resultado_botao_clicado",
+      "lastSeen": 1796358716082,
+      "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1795757284634,
         "form_submit": 1795757285280,
@@ -29208,16 +29209,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358589344,
-      "lastSeen": 1796358642931,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796358672917,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796358589344,
         "form_submit": 1796358613315,
         "vsl_start": 1796358613409,
-        "vsl_30s": 1796358642931
+        "vsl_30s": 1796358642931,
+        "vsl_1m": 1796358672917
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     },
     {
       "sessionId": "s_jul9xjf_mx8hiuwp",
