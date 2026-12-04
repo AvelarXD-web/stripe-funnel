@@ -28546,6 +28546,29 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_0ai86za_mx8f6e8d",
+      "ip": "179.5.1***",
+      "ipHash": "6c85c02f2fc12951",
+      "country": "SV",
+      "city": "San Salvador",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796357634789,
+      "lastSeen": 1796357647783,
+      "currentStep": "etapa_2_vsl_iniciada",
+      "steps": {
+        "form_view": 1796357634789,
+        "vsl_start": 1796357647783
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
