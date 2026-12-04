@@ -27347,8 +27347,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796345427511,
-      "lastSeen": 1796345747612,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796345912648,
+      "currentStep": "vsl_cta_liberado",
       "steps": {
         "form_view": 1796345427511,
         "form_submit": 1796345447437,
@@ -27357,10 +27357,12 @@
         "vsl_1m": 1796345507445,
         "vsl_2m": 1796345567228,
         "vsl_3m": 1796345627216,
-        "vsl_5m": 1796345747612
+        "vsl_5m": 1796345747612,
+        "vsl_7m45s": 1796345912513,
+        "vsl_cta_revealed": 1796345912648
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_stp72cu_mx89ot91",
