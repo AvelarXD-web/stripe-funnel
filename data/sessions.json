@@ -27169,6 +27169,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_7syg8gy_mx89gdxi",
+      "ip": "179.6.6***",
+      "ipHash": "8cbd46037b9965b5",
+      "country": "PE",
+      "city": "Piura",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796345037304,
+      "lastSeen": 1796345037304,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796345037304
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
