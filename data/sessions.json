@@ -26981,8 +26981,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796344395809,
-      "lastSeen": 1796344992431,
-      "currentStep": "resultado_botao_visivel_na_tela",
+      "lastSeen": 1796344993559,
+      "currentStep": "resultado_scroll_100",
       "steps": {
         "form_view": 1796344395809,
         "form_submit": 1796344399654,
@@ -26998,9 +26998,11 @@
         "vsl_cta_clicked": 1796344937049,
         "scroll_25": 1796344966625,
         "scroll_50": 1796344985199,
-        "btn_in_view": 1796344992431
+        "btn_in_view": 1796344992431,
+        "scroll_75": 1796344993327,
+        "scroll_100": 1796344993559
       },
-      "maxScroll": 51,
+      "maxScroll": 90,
       "vslSecondsWatched": 465
     },
     {
@@ -27017,8 +27019,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796344398393,
-      "lastSeen": 1796344989208,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796344998402,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796344398393,
         "form_submit": 1796344481084,
@@ -27030,7 +27032,8 @@
         "vsl_3m": 1796344820177,
         "vsl_cta_revealed": 1796344985125,
         "vsl_7m45s": 1796344985301,
-        "vsl_cta_clicked": 1796344989208
+        "vsl_cta_clicked": 1796344989208,
+        "resultado_view": 1796344998402
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
@@ -27150,16 +27153,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796344928445,
-      "lastSeen": 1796344967828,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796344997247,
+      "currentStep": "vsl_1m",
       "steps": {
         "form_view": 1796344928445,
         "vsl_start": 1796344937445,
         "form_submit": 1796344937061,
-        "vsl_30s": 1796344967828
+        "vsl_30s": 1796344967828,
+        "vsl_1m": 1796344997247
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 60
     }
   ]
 }
