@@ -29075,14 +29075,15 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358349911,
-      "lastSeen": 1796358383430,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796358413711,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796358349911,
-        "vsl_start": 1796358383430
+        "vsl_start": 1796358383430,
+        "vsl_30s": 1796358413711
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_ts92tnf_mx8hene5",
