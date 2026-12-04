@@ -29149,6 +29149,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_42gdlmz_mx8hi38d",
+      "ip": "186.47.1***",
+      "ipHash": "611f5794c8d152ee",
+      "country": "EC",
+      "city": "Ambato",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796358554797,
+      "lastSeen": 1796358554797,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796358554797
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
