@@ -26680,6 +26680,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_63d5phd_mx88qcil",
+      "ip": "38.196.1***",
+      "ipHash": "e6fdc6496842dbbe",
+      "country": "DO",
+      "city": "San Francisco de Macorís",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796343823076,
+      "lastSeen": 1796343823076,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796343823076
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
