@@ -28765,8 +28765,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357869631,
-      "lastSeen": 1796358370221,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796358392378,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796357869631,
         "vsl_start": 1796357902550,
@@ -28777,9 +28777,11 @@
         "vsl_3m": 1796358367307,
         "vsl_5m": 1796358367307,
         "vsl_cta_clicked": 1796358369243,
-        "resultado_view": 1796358370221
+        "resultado_view": 1796358370221,
+        "scroll_50": 1796358392378,
+        "scroll_25": 1796358392378
       },
-      "maxScroll": 0,
+      "maxScroll": 62,
       "vslSecondsWatched": 465
     },
     {
@@ -29078,6 +29080,50 @@
       "steps": {
         "form_view": 1796358349911,
         "vsl_start": 1796358383430
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_ts92tnf_mx8hene5",
+      "ip": "172.56.9***",
+      "ipHash": "e0014122bc2d8713",
+      "country": "US",
+      "city": "Austin",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796358393958,
+      "lastSeen": 1796358393958,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796358393958
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_s5gp390_mx8heo4b",
+      "ip": "190.14.1***",
+      "ipHash": "2d6a78aa97bbd711",
+      "country": "GT",
+      "city": "Guatemala City",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796358393996,
+      "lastSeen": 1796358393996,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796358393996
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
