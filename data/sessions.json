@@ -29289,8 +29289,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358590061,
-      "lastSeen": 1796359631806,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796359692704,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796358590061,
         "vsl_1m": 1796358860128,
@@ -29322,8 +29322,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358864361,
-      "lastSeen": 1796359655801,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796359685484,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796358864361,
         "vsl_start": 1796358889762,
@@ -29361,16 +29361,21 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358890593,
-      "lastSeen": 1796358935823,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796359687935,
+      "currentStep": "vsl_3m",
       "steps": {
         "form_view": 1796358890593,
         "form_submit": 1796358905789,
         "vsl_start": 1796358905840,
-        "vsl_30s": 1796358935823
+        "vsl_30s": 1796358935823,
+        "vsl_3m": 1796359687935,
+        "vsl_1m": 1796359687935,
+        "vsl_2m": 1796359687935,
+        "vsl_5m": 1796359687935,
+        "vsl_7m45s": 1796359687935
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 781
     },
     {
       "sessionId": "s_u7wgux4_mx8hpkv0",
@@ -29432,15 +29437,16 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796359272505,
-      "lastSeen": 1796359678249,
-      "currentStep": "vsl_7m45s",
+      "lastSeen": 1796359685884,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "vsl_1m": 1796359272505,
         "vsl_30s": 1796359272505,
         "vsl_5m": 1796359512818,
         "vsl_2m": 1796359512818,
         "vsl_3m": 1796359512818,
-        "vsl_7m45s": 1796359678249
+        "vsl_7m45s": 1796359678249,
+        "resultado_view": 1796359685884
       },
       "maxScroll": 0,
       "vslSecondsWatched": 465
