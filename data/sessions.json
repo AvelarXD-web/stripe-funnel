@@ -28607,8 +28607,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357733492,
-      "lastSeen": 1796357836465,
-      "currentStep": "etapa_2_vsl_iniciada",
+      "lastSeen": 1796357865965,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796357733492,
         "form_submit": 1796357750200,
@@ -28656,16 +28656,18 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796357737657,
-      "lastSeen": 1796357777989,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796357868007,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796357737657,
         "form_submit": 1796357743735,
         "vsl_start": 1796357748000,
-        "vsl_30s": 1796357777989
+        "vsl_30s": 1796357777989,
+        "vsl_2m": 1796357868007,
+        "vsl_1m": 1796357868007
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 120
     },
     {
       "sessionId": "s_1q0lh9w_mx8guqjg",
@@ -28692,6 +28694,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 300
+    },
+    {
+      "sessionId": "s_qa5t5mo_mx8h3el6",
+      "ip": "190.107.1***",
+      "ipHash": "55be8f22e227ab5a",
+      "country": "CO",
+      "city": "Candelaria",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796357869631,
+      "lastSeen": 1796357869631,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796357869631
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
