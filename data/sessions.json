@@ -29833,11 +29833,12 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796360404565,
-      "lastSeen": 1796360421106,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796360539463,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
         "form_view": 1796360404565,
-        "form_submit": 1796360421106
+        "form_submit": 1796360421106,
+        "vsl_start": 1796360539463
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
@@ -29865,6 +29866,51 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 120
+    },
+    {
+      "sessionId": "s_fu010jk_mx8io60w",
+      "ip": "201.191.1***",
+      "ipHash": "587d7ef753c3185a",
+      "country": "CR",
+      "city": "San José",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796360543222,
+      "lastSeen": 1796360543380,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "vsl_start": 1796360543222,
+        "form_submit": 1796360543380
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_0w66m6j_mx8iop1u",
+      "ip": "186.4.5***",
+      "ipHash": "2592b3e3727ee681",
+      "country": "CR",
+      "city": "Liberia",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796360543275,
+      "lastSeen": 1796360543275,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796360543275
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
