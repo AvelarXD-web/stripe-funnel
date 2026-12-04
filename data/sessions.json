@@ -18710,8 +18710,8 @@
         "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
       },
       "firstSeen": 1796318399438,
-      "lastSeen": 1796343661683,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796343668366,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796318399438,
         "form_submit": 1796318415887,
