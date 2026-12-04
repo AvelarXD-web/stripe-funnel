@@ -27902,8 +27902,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796347163684,
-      "lastSeen": 1796347755227,
-      "currentStep": "vsl_cta_liberado",
+      "lastSeen": 1796347758040,
+      "currentStep": "vsl_cta_clicado",
       "steps": {
         "form_view": 1796347163684,
         "form_submit": 1796347174124,
@@ -27911,7 +27911,8 @@
         "vsl_start": 1796347289997,
         "vsl_1m": 1796347350255,
         "vsl_2m": 1796347409995,
-        "vsl_cta_revealed": 1796347755227
+        "vsl_cta_revealed": 1796347755227,
+        "vsl_cta_clicked": 1796347758040
       },
       "maxScroll": 0,
       "vslSecondsWatched": 120
@@ -28120,6 +28121,28 @@
       "steps": {
         "form_view": 1796347714178,
         "form_submit": 1796347722779
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_wq4s8ha_mx8b0rjk",
+      "ip": "65.75.8***",
+      "ipHash": "ca2ea5d34d202d46",
+      "country": "BS",
+      "city": "Freeport",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796347755926,
+      "lastSeen": 1796347755926,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796347755926
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
