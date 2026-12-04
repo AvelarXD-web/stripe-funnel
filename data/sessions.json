@@ -29288,8 +29288,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796358590061,
-      "lastSeen": 1796359501485,
-      "currentStep": "etapa_1_formulario",
+      "lastSeen": 1796359571766,
+      "currentStep": "etapa_2_vsl_iniciada",
       "steps": {
         "form_view": 1796358590061,
         "vsl_1m": 1796358860128,
@@ -29532,14 +29532,15 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796359414617,
-      "lastSeen": 1796359504080,
-      "currentStep": "etapa_1_numero_enviado",
+      "lastSeen": 1796359568966,
+      "currentStep": "vsl_30s",
       "steps": {
         "form_view": 1796359414617,
-        "form_submit": 1796359504080
+        "form_submit": 1796359504080,
+        "vsl_30s": 1796359568966
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 0
+      "vslSecondsWatched": 30
     },
     {
       "sessionId": "s_j1fwv1c_mx8i15sm",
@@ -29565,6 +29566,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 60
+    },
+    {
+      "sessionId": "s_y3h67ho_mx8i3vp3",
+      "ip": "190.56.3***",
+      "ipHash": "5632033d8d42bb48",
+      "country": "GT",
+      "city": "Guatemala City",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796359571881,
+      "lastSeen": 1796359571881,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796359571881
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
