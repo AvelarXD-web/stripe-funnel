@@ -29738,15 +29738,17 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796360280207,
-      "lastSeen": 1796360326744,
-      "currentStep": "vsl_30s",
+      "lastSeen": 1796360443202,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796360280207,
         "form_submit": 1796360296961,
-        "vsl_30s": 1796360326744
+        "vsl_30s": 1796360326744,
+        "vsl_2m": 1796360443202,
+        "vsl_1m": 1796360443202
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 30
+      "vslSecondsWatched": 146
     },
     {
       "sessionId": "s_isry4mo_mx8ij6ot",
@@ -29839,6 +29841,30 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_m34feg1_mx8il6j6",
+      "ip": "69.106.1***",
+      "ipHash": "f4809e7e342c139c",
+      "country": "US",
+      "city": "Newark",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796360538011,
+      "lastSeen": 1796360538011,
+      "currentStep": "vsl_2m",
+      "steps": {
+        "vsl_2m": 1796360538011,
+        "vsl_30s": 1796360538011,
+        "vsl_1m": 1796360538011
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 120
     }
   ]
 }
