@@ -27179,8 +27179,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796344928445,
-      "lastSeen": 1796345463771,
-      "currentStep": "resultado_scroll_50",
+      "lastSeen": 1796345487519,
+      "currentStep": "resultado_botao_visivel_na_tela",
       "steps": {
         "form_view": 1796344928445,
         "vsl_start": 1796344937445,
@@ -27195,7 +27195,8 @@
         "vsl_cta_clicked": 1796345406400,
         "resultado_view": 1796345407111,
         "scroll_25": 1796345436382,
-        "scroll_50": 1796345463771
+        "scroll_50": 1796345463771,
+        "btn_in_view": 1796345487519
       },
       "maxScroll": 50,
       "vslSecondsWatched": 465
@@ -27360,6 +27361,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796345430914
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_20n8t2v_mx89pulv",
+      "ip": "190.87.1***",
+      "ipHash": "ff1823735dfce97e",
+      "country": "SV",
+      "city": "Santa Tecla",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP] - [ATIV. VARIOS ANUNC.] — [BRENDINHA] — Cópia|120252789116420548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789116430548",
+        "content": "Novo anúncio de Vendas — Cópia|120252831500140548"
+      },
+      "firstSeen": 1796345478976,
+      "lastSeen": 1796345478976,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796345478976
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
