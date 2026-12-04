@@ -27991,8 +27991,8 @@
         "content": "Novo anúncio de Vendas|120252831430930548"
       },
       "firstSeen": 1796347392251,
-      "lastSeen": 1796347764991,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796347950594,
+      "currentStep": "etapa_3_resultado_aberto",
       "steps": {
         "form_view": 1796347392251,
         "vsl_start": 1796347464246,
@@ -28001,7 +28001,9 @@
         "vsl_1m": 1796347524014,
         "vsl_2m": 1796347584845,
         "vsl_3m": 1796347644360,
-        "vsl_5m": 1796347764991
+        "vsl_5m": 1796347764991,
+        "vsl_cta_clicked": 1796347946730,
+        "resultado_view": 1796347950594
       },
       "maxScroll": 0,
       "vslSecondsWatched": 300
@@ -28203,6 +28205,28 @@
       "currentStep": "etapa_1_formulario",
       "steps": {
         "form_view": 1796347818470
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_u9q2iy2_mx8b5v8q",
+      "ip": "189.143.1***",
+      "ipHash": "2eda296b2002d641",
+      "country": "MX",
+      "city": "Acapulco de Juárez",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "[What] - [C2] - [WORLDWIDE] - [ESP (TODAS)] - [ATIV. VARIOS ANUNC.] — [BRENDINHA]|120252789033730548",
+        "medium": "Novo conjunto de anúncios de Vendas|120252789033720548",
+        "content": "Novo anúncio de Vendas|120252831430930548"
+      },
+      "firstSeen": 1796347946631,
+      "lastSeen": 1796347946631,
+      "currentStep": "etapa_1_numero_enviado",
+      "steps": {
+        "form_submit": 1796347946631
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
