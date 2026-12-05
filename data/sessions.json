@@ -30161,8 +30161,8 @@
         "content": "Novo anúncio de Vendas|120249506865740340"
       },
       "firstSeen": 1796489298526,
-      "lastSeen": 1796490154296,
-      "currentStep": "vsl_cta_clicado",
+      "lastSeen": 1796490190240,
+      "currentStep": "resultado_scroll_25",
       "steps": {
         "form_view": 1796489298526,
         "form_submit": 1796489310422,
@@ -30174,9 +30174,11 @@
         "vsl_5m": 1796489790215,
         "vsl_7m45s": 1796489955495,
         "vsl_cta_revealed": 1796489955218,
-        "vsl_cta_clicked": 1796490154296
+        "vsl_cta_clicked": 1796490154296,
+        "resultado_view": 1796490154889,
+        "scroll_25": 1796490190240
       },
-      "maxScroll": 0,
+      "maxScroll": 25,
       "vslSecondsWatched": 465
     },
     {
@@ -30193,8 +30195,8 @@
         "content": "Novo anúncio de Vendas|120249506865740340"
       },
       "firstSeen": 1796489391344,
-      "lastSeen": 1796490075584,
-      "currentStep": "resultado_scroll_50",
+      "lastSeen": 1796490164316,
+      "currentStep": "resultado_botao_clicado",
       "steps": {
         "form_view": 1796489391344,
         "form_submit": 1796489513404,
@@ -30209,7 +30211,9 @@
         "vsl_cta_clicked": 1796490019174,
         "resultado_view": 1796490020536,
         "scroll_25": 1796490058766,
-        "scroll_50": 1796490075584
+        "scroll_50": 1796490075584,
+        "btn_in_view": 1796490158343,
+        "btn_clicked": 1796490164316
       },
       "maxScroll": 53,
       "vslSecondsWatched": 498
@@ -30250,8 +30254,8 @@
         "content": "Novo anúncio de Vendas|120249506865740340"
       },
       "firstSeen": 1796489634188,
-      "lastSeen": 1796490125964,
-      "currentStep": "etapa_3_resultado_aberto",
+      "lastSeen": 1796490184801,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796489634188,
         "form_submit": 1796489649957,
@@ -30264,9 +30268,11 @@
         "vsl_cta_revealed": 1796490117252,
         "vsl_7m45s": 1796490116733,
         "vsl_cta_clicked": 1796490123709,
-        "resultado_view": 1796490125964
+        "resultado_view": 1796490125964,
+        "scroll_25": 1796490169940,
+        "scroll_50": 1796490184801
       },
-      "maxScroll": 0,
+      "maxScroll": 51,
       "vslSecondsWatched": 465
     },
     {
