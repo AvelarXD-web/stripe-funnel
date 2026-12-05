@@ -30107,6 +30107,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 30
+    },
+    {
+      "sessionId": "s_kycikef_mxamxs93",
+      "ip": "186.6.2***",
+      "ipHash": "ae954a7c637cb60b",
+      "country": "DO",
+      "city": "Santiago de los Caballeros",
+      "device": "iPhone (iOS)",
+      "utm": {
+        "source": "FB",
+        "campaign": "Escala - 02|120249506865730340",
+        "medium": "Novo conjunto de anúncios de Vendas|120249506865750340",
+        "content": "Novo anúncio de Vendas|120249506865740340"
+      },
+      "firstSeen": 1796488616982,
+      "lastSeen": 1796488616982,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796488616982
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
