@@ -30167,6 +30167,28 @@
       },
       "maxScroll": 0,
       "vslSecondsWatched": 0
+    },
+    {
+      "sessionId": "s_cz8hlgz_mxaned97",
+      "ip": "38.127.2***",
+      "ipHash": "5784d5fbc0d585e6",
+      "country": "VE",
+      "city": "Guarenas",
+      "device": "Android Móvel",
+      "utm": {
+        "source": "FB",
+        "campaign": "Escala - 02|120249506865730340",
+        "medium": "Novo conjunto de anúncios de Vendas|120249506865750340",
+        "content": "Novo anúncio de Vendas|120249506865740340"
+      },
+      "firstSeen": 1796489391344,
+      "lastSeen": 1796489391344,
+      "currentStep": "etapa_1_formulario",
+      "steps": {
+        "form_view": 1796489391344
+      },
+      "maxScroll": 0,
+      "vslSecondsWatched": 0
     }
   ]
 }
