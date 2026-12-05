@@ -30192,8 +30192,8 @@
         "content": "Novo anúncio de Vendas|120249506865740340"
       },
       "firstSeen": 1796489391344,
-      "lastSeen": 1796490058766,
-      "currentStep": "resultado_scroll_25",
+      "lastSeen": 1796490075584,
+      "currentStep": "resultado_scroll_50",
       "steps": {
         "form_view": 1796489391344,
         "vsl_start": 1796489513804,
@@ -30206,9 +30206,10 @@
         "form_submit": 1796489513404,
         "vsl_cta_clicked": 1796490019174,
         "resultado_view": 1796490020536,
-        "scroll_25": 1796490058766
+        "scroll_25": 1796490058766,
+        "scroll_50": 1796490075584
       },
-      "maxScroll": 25,
+      "maxScroll": 53,
       "vslSecondsWatched": 318
     },
     {
@@ -30247,8 +30248,8 @@
         "content": "Novo anúncio de Vendas|120249506865740340"
       },
       "firstSeen": 1796489634188,
-      "lastSeen": 1796489950080,
-      "currentStep": "vsl_5m",
+      "lastSeen": 1796490116733,
+      "currentStep": "vsl_7m45s",
       "steps": {
         "form_view": 1796489634188,
         "form_submit": 1796489649957,
@@ -30257,10 +30258,11 @@
         "vsl_1m": 1796489716469,
         "vsl_2m": 1796489769925,
         "vsl_3m": 1796489831136,
-        "vsl_5m": 1796489950080
+        "vsl_5m": 1796489950080,
+        "vsl_7m45s": 1796490116733
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 300
+      "vslSecondsWatched": 465
     },
     {
       "sessionId": "s_zfxjm0f_mxanpzle",
@@ -30276,17 +30278,18 @@
         "content": "Novo anúncio de Vendas|120249506865740340"
       },
       "firstSeen": 1796489933116,
-      "lastSeen": 1796490003788,
-      "currentStep": "vsl_1m",
+      "lastSeen": 1796490063795,
+      "currentStep": "vsl_2m",
       "steps": {
         "form_view": 1796489933116,
         "vsl_start": 1796489943778,
         "form_submit": 1796489943864,
         "vsl_30s": 1796489973803,
-        "vsl_1m": 1796490003788
+        "vsl_1m": 1796490003788,
+        "vsl_2m": 1796490063795
       },
       "maxScroll": 0,
-      "vslSecondsWatched": 60
+      "vslSecondsWatched": 120
     }
   ]
 }
