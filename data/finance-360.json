@@ -121,8 +121,85 @@
       "notes": "Gasto direto em US$ pela cotação comercial, sem IOF nem spread."
     }
   ],
-  "days": {},
+  "days": {
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "usdRate": 5.70255,
+      "sales": [
+        {
+          "id": "base_front",
+          "offerId": "front",
+          "qty": 0,
+          "unitPriceUsd": 27,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_back",
+          "offerId": "back",
+          "qty": 0,
+          "unitPriceUsd": 19,
+          "gatewayId": "stripe_gfa"
+        },
+        {
+          "id": "base_rec_front",
+          "offerId": "rec_front",
+          "qty": 0,
+          "unitPriceUsd": 17,
+          "gatewayId": "stripe_gfa"
+        },
+        {
+          "id": "base_rec_back",
+          "offerId": "rec_back",
+          "qty": 0,
+          "unitPriceUsd": 7,
+          "gatewayId": "stripe_gfa"
+        },
+        {
+          "id": "base_up1",
+          "offerId": "up1",
+          "qty": 0,
+          "unitPriceUsd": 47,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up2",
+          "offerId": "up2",
+          "qty": 0,
+          "unitPriceUsd": 37,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up3",
+          "offerId": "up3",
+          "qty": 0,
+          "unitPriceUsd": 27,
+          "gatewayId": "paggins"
+        }
+      ],
+      "adSpends": [
+        {
+          "id": "spend_9qxs2w_mxcllqk1",
+          "label": "Meta Ads Principal",
+          "bankId": "itau_platinum",
+          "inputCurrency": "BRL",
+          "amount": 0,
+          "iofAlreadyIncluded": false
+        },
+        {
+          "id": "spend_zm0q93_mxcllwnc",
+          "label": "Meta Ads #2",
+          "bankId": "itau_platinum",
+          "inputCurrency": "BRL",
+          "amount": 0,
+          "iofAlreadyIncluded": false
+        }
+      ],
+      "extraCosts": [],
+      "notes": "",
+      "updatedAt": 1796607315336
+    }
+  },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796602207339
+  "lastUpdated": 1796607316314
 }
