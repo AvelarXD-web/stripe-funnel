@@ -193,7 +193,7 @@
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796609906677,
+  "lastUpdated": 1796609918348,
   "prepaidTopups": [],
   "payouts": [
     {
@@ -202,7 +202,8 @@
       "scheduledDate": "2026-12-08",
       "gatewayId": "stripe_gfa",
       "amountBrl": 250,
-      "status": "scheduled",
+      "status": "received",
+      "receivedDate": "2026-12-06",
       "createdAt": 1796609906052
     }
   ]
