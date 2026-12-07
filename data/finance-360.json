@@ -144,7 +144,7 @@
         {
           "id": "base_rec_front",
           "offerId": "rec_front",
-          "qty": 1,
+          "qty": 0,
           "unitPriceUsd": 17,
           "gatewayId": "paggins"
         },
@@ -172,8 +172,8 @@
         {
           "id": "base_up3",
           "offerId": "up3",
-          "qty": 0,
-          "unitPriceUsd": 27,
+          "qty": 1,
+          "unitPriceUsd": 17,
           "gatewayId": "paggins"
         }
       ],
@@ -189,13 +189,13 @@
         }
       ],
       "extraCosts": [],
-      "notes": "Venda Paygins: 4 itens ($27 + 3 upsells/downsells = $128,00 | CLP 145.559). Taxas 8,9% + $1/item = -$15,39 -> Lojista recebe $112,61 ($93,41 saldo + $19,20 retenção 15%). Descontando -$9 líquido (-$49 atual + $40 retenção que libera amanhã), sobra $84,41 disponível em saldo. Gasto de R$ 40 saiu de saldo colocado ontem (não abate dos US$ 15 da GF2 de amanhã).",
-      "updatedAt": 1796611575565
+      "notes": "1 cliente completo na Paygins (4 cobranças = CLP 145.559 = $128,00 bruto): Front ($27) + Upsell 1 ($47) + Upsell 2 ($37) + Upsell 3 ($17). Taxas Paygins (8,9% + $1/item): -$15,39. Reserva financeira / retenção (15% sobre o bruto $128): -$19,20. Líquido em saldo disponível para sacar: $93,41. Descontando -$9,00 de saldo negativo líquido anterior (-$49 atual + $40 retenção amanhã), resta $84,41 p/ sacar. Gasto de R$ 40 saiu de saldo colocado ontem (não abate dos US$ 15 da GF2 de amanhã).",
+      "updatedAt": 1796613477351
     }
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796611575925,
+  "lastUpdated": 1796613477692,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
