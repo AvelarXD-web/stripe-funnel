@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "settings": {
+    "defaultUsdRate": 5.70255,
+    "commercialUsdRate": 5.6934,
+    "companyName": "Meu Painel 360°"
+  },
+  "offers": [
+    {
+      "id": "front",
+      "label": "Front (/resultado)",
+      "shortLabel": "Front",
+      "defaultPriceUsd": 27,
+      "defaultGatewayId": "paggins",
+      "color": "#10b981"
+    },
+    {
+      "id": "back",
+      "label": "Back Redirect (/back)",
+      "shortLabel": "Back",
+      "defaultPriceUsd": 19,
+      "defaultGatewayId": "stripe_gfa",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "rec_front",
+      "label": "Recovery Front ($17)",
+      "shortLabel": "Rec. Front",
+      "defaultPriceUsd": 17,
+      "defaultGatewayId": "stripe_gfa",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "rec_back",
+      "label": "Recovery Back ($7)",
+      "shortLabel": "Rec. Back",
+      "defaultPriceUsd": 7,
+      "defaultGatewayId": "stripe_gfa",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "up1",
+      "label": "Upsell 1 (/up1)",
+      "shortLabel": "Upsell 1",
+      "defaultPriceUsd": 47,
+      "defaultGatewayId": "paggins",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "up2",
+      "label": "Upsell 2 (/up2)",
+      "shortLabel": "Upsell 2",
+      "defaultPriceUsd": 37,
+      "defaultGatewayId": "paggins",
+      "color": "#d946ef"
+    },
+    {
+      "id": "up3",
+      "label": "Upsell 3 (/upp3)",
+      "shortLabel": "Upsell 3",
+      "defaultPriceUsd": 27,
+      "defaultGatewayId": "paggins",
+      "color": "#f43f5e"
+    }
+  ],
+  "gateways": [
+    {
+      "id": "stripe_gfa",
+      "name": "Stripe (GFA - BR)",
+      "processingPct": 3.99,
+      "fixedFeeBrl": 0.39,
+      "fixedFeeUsd": 0,
+      "currencyConversionPct": 2,
+      "iofPct": 0,
+      "chargebackFeeBrl": 55,
+      "payoutLabel": "Stripe BR",
+      "color": "#635bff"
+    },
+    {
+      "id": "paggins",
+      "name": "Paggins (D+2)",
+      "processingPct": 5.99,
+      "fixedFeeBrl": 0,
+      "fixedFeeUsd": 0,
+      "currencyConversionPct": 0,
+      "iofPct": 0,
+      "chargebackFeeBrl": 55,
+      "payoutLabel": "D+2 (editável)",
+      "color": "#22c55e"
+    }
+  ],
+  "banks": [
+    {
+      "id": "itau_platinum",
+      "name": "Itaú Platinum (Internacional)",
+      "defaultInputCurrency": "BRL",
+      "spreadPct": 5.4,
+      "iofPct": 3.5,
+      "extraFeeFixedBrl": 0,
+      "color": "#f97316",
+      "notes": "Câmbio ~R$ 6,00 + IOF 3,5% (~R$ 6,21/US$). Se lançar em R$, soma +3,5% de IOF."
+    },
+    {
+      "id": "conta_br_pix",
+      "name": "Conta BR / Pix (Sem IOF)",
+      "defaultInputCurrency": "BRL",
+      "spreadPct": 0,
+      "iofPct": 0,
+      "extraFeeFixedBrl": 0,
+      "color": "#10b981",
+      "notes": "Sem spread e sem IOF (1:1 em R$)."
+    },
+    {
+      "id": "usd_card",
+      "name": "Cartão Dólar / Payoneer / Wise",
+      "defaultInputCurrency": "USD",
+      "spreadPct": 0,
+      "iofPct": 0,
+      "extraFeeFixedBrl": 0,
+      "color": "#3b82f6",
+      "notes": "Gasto direto em US$ pela cotação comercial, sem IOF nem spread."
+    }
+  ],
+  "days": {},
+  "chargebacks": [],
+  "companyCosts": [],
+  "lastUpdated": 1796602207339
+}
