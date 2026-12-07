@@ -195,7 +195,7 @@
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796613477692,
+  "lastUpdated": 1796613871801,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -214,11 +214,11 @@
     {
       "id": "payout_2026_12_06_paygins",
       "salesDate": "2026-12-06",
-      "scheduledDate": "2026-12-07",
+      "scheduledDate": "2026-12-09",
       "gatewayId": "paggins",
       "amountBrl": 481.35,
       "status": "scheduled",
-      "note": "Paygins: $93,41 em saldo - $9,00 negativo líquido (após liberar $40 amanhã) = $84,41 livre (+ $19,20 em retenção)",
+      "note": "Paygins (saque 09/12): $93,41 em saldo − $9,00 saldo negativo líquido = $84,41 livre (+ $19,20 em retenção)",
       "createdAt": 1796611575565
     }
   ],
