@@ -193,7 +193,30 @@
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796609930362,
-  "prepaidTopups": [],
-  "payouts": []
+  "lastUpdated": 1796611108387,
+  "prepaidTopups": [
+    {
+      "id": "topup_init_sdb_gf2_15",
+      "date": "2026-12-06",
+      "adAccountId": "fb_sdb_gf2",
+      "accountLabel": "SDB Comércio de Alimentos • GF2",
+      "bankId": "itau_platinum",
+      "inputCurrency": "USD",
+      "amount": 15,
+      "iofAlreadyIncluded": false,
+      "note": "Saldo inicial para rodar segunda-feira (confirmar cartão)",
+      "createdAt": 1796611108025
+    }
+  ],
+  "payouts": [],
+  "adAccounts": [
+    {
+      "id": "fb_sdb_gf2",
+      "businessManager": "SDB Comércio de Alimentos",
+      "accountName": "GF2",
+      "defaultBankId": "itau_platinum",
+      "active": true,
+      "notes": "Conta principal subida para rodar anúncios."
+    }
+  ]
 }
