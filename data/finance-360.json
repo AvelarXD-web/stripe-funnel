@@ -78,15 +78,16 @@
     },
     {
       "id": "paggins",
-      "name": "Paggins (D+2)",
-      "processingPct": 5.99,
+      "name": "Paygins (8,9% + $1)",
+      "processingPct": 8.9,
       "fixedFeeBrl": 0,
-      "fixedFeeUsd": 0,
+      "fixedFeeUsd": 1,
       "currencyConversionPct": 0,
       "iofPct": 0,
       "chargebackFeeBrl": 55,
-      "payoutLabel": "D+2 (editável)",
-      "color": "#22c55e"
+      "payoutLabel": "Retenção 15% + D+2",
+      "color": "#22c55e",
+      "reservePct": 15
     }
   ],
   "banks": [
@@ -129,7 +130,7 @@
         {
           "id": "base_front",
           "offerId": "front",
-          "qty": 0,
+          "qty": 1,
           "unitPriceUsd": 27,
           "gatewayId": "paggins"
         },
@@ -138,33 +139,33 @@
           "offerId": "back",
           "qty": 0,
           "unitPriceUsd": 19,
-          "gatewayId": "stripe_gfa"
+          "gatewayId": "paggins"
         },
         {
           "id": "base_rec_front",
           "offerId": "rec_front",
-          "qty": 0,
+          "qty": 1,
           "unitPriceUsd": 17,
-          "gatewayId": "stripe_gfa"
+          "gatewayId": "paggins"
         },
         {
           "id": "base_rec_back",
           "offerId": "rec_back",
           "qty": 0,
           "unitPriceUsd": 7,
-          "gatewayId": "stripe_gfa"
+          "gatewayId": "paggins"
         },
         {
           "id": "base_up1",
           "offerId": "up1",
-          "qty": 0,
+          "qty": 1,
           "unitPriceUsd": 47,
           "gatewayId": "paggins"
         },
         {
           "id": "base_up2",
           "offerId": "up2",
-          "qty": 0,
+          "qty": 1,
           "unitPriceUsd": 37,
           "gatewayId": "paggins"
         },
@@ -178,22 +179,23 @@
       ],
       "adSpends": [
         {
-          "id": "spend_bs1ld1_mxcllzi7",
-          "label": "Meta Ads #4",
-          "bankId": "itau_platinum",
+          "id": "spend_2026_12_06_prior",
+          "label": "Campanha anterior (saldo de ontem — sem UTM)",
+          "bankId": "conta_br_pix",
           "inputCurrency": "BRL",
-          "amount": 0,
-          "iofAlreadyIncluded": false
+          "amount": 40,
+          "iofAlreadyIncluded": true,
+          "ignoreInPrepaidWallet": true
         }
       ],
       "extraCosts": [],
-      "notes": "",
-      "updatedAt": 1796607329407
+      "notes": "Venda Paygins: 4 itens ($27 + 3 upsells/downsells = $128,00 | CLP 145.559). Taxas 8,9% + $1/item = -$15,39 -> Lojista recebe $112,61 ($93,41 saldo + $19,20 retenção 15%). Descontando -$9 líquido (-$49 atual + $40 retenção que libera amanhã), sobra $84,41 disponível em saldo. Gasto de R$ 40 saiu de saldo colocado ontem (não abate dos US$ 15 da GF2 de amanhã).",
+      "updatedAt": 1796611575565
     }
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796611108387,
+  "lastUpdated": 1796611575925,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -208,7 +210,18 @@
       "createdAt": 1796611108025
     }
   ],
-  "payouts": [],
+  "payouts": [
+    {
+      "id": "payout_2026_12_06_paygins",
+      "salesDate": "2026-12-06",
+      "scheduledDate": "2026-12-07",
+      "gatewayId": "paggins",
+      "amountBrl": 481.35,
+      "status": "scheduled",
+      "note": "Paygins: $93,41 em saldo - $9,00 negativo líquido (após liberar $40 amanhã) = $84,41 livre (+ $19,20 em retenção)",
+      "createdAt": 1796611575565
+    }
+  ],
   "adAccounts": [
     {
       "id": "fb_sdb_gf2",
