@@ -193,5 +193,17 @@
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796607330249
+  "lastUpdated": 1796609855263,
+  "prepaidTopups": [
+    {
+      "id": "topup_vptmwt_mxcn4bwe",
+      "date": "2026-12-06",
+      "accountLabel": "Meta Ads - Pré-pago",
+      "bankId": "itau_platinum",
+      "inputCurrency": "USD",
+      "amount": 15,
+      "iofAlreadyIncluded": false,
+      "createdAt": 1796609854526
+    }
+  ]
 }
