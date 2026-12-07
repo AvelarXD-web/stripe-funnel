@@ -178,14 +178,6 @@
       ],
       "adSpends": [
         {
-          "id": "spend_9qxs2w_mxcllqk1",
-          "label": "Meta Ads Principal",
-          "bankId": "itau_platinum",
-          "inputCurrency": "BRL",
-          "amount": 0,
-          "iofAlreadyIncluded": false
-        },
-        {
           "id": "spend_bs1ld1_mxcllzi7",
           "label": "Meta Ads #4",
           "bankId": "itau_platinum",
@@ -196,10 +188,10 @@
       ],
       "extraCosts": [],
       "notes": "",
-      "updatedAt": 1796607327689
+      "updatedAt": 1796607329407
     }
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796607328547
+  "lastUpdated": 1796607330249
 }
