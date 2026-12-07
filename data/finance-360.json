@@ -192,14 +192,22 @@
           "inputCurrency": "BRL",
           "amount": 0,
           "iofAlreadyIncluded": false
+        },
+        {
+          "id": "spend_9aeo1g_mxcllyp2",
+          "label": "Meta Ads #3",
+          "bankId": "itau_platinum",
+          "inputCurrency": "BRL",
+          "amount": 0,
+          "iofAlreadyIncluded": false
         }
       ],
       "extraCosts": [],
       "notes": "",
-      "updatedAt": 1796607315336
+      "updatedAt": 1796607317990
     }
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796607316314
+  "lastUpdated": 1796607318862
 }
