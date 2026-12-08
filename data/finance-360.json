@@ -191,11 +191,90 @@
       "extraCosts": [],
       "notes": "1 cliente completo na Paygins (4 cobranças = CLP 145.559 = $128,00 bruto): Front ($27) + Upsell 1 ($47) + Upsell 2 ($37) + Upsell 3 ($17). Taxas Paygins (8,9% + $1/item): -$15,39. Reserva financeira / retenção (15% sobre o bruto $128): -$19,20. Líquido em saldo disponível para sacar: $93,41. Descontando -$9,00 de saldo negativo líquido anterior (-$49 atual + $40 retenção amanhã), resta $84,41 p/ sacar. Gasto de R$ 40 saiu de saldo colocado ontem (não abate dos US$ 15 da GF2 de amanhã).",
       "updatedAt": 1796613477351
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "usdRate": 5.70255,
+      "sales": [
+        {
+          "id": "base_front",
+          "offerId": "front",
+          "qty": 2,
+          "unitPriceUsd": 27,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_back",
+          "offerId": "back",
+          "qty": 0,
+          "unitPriceUsd": 19,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_rec_front",
+          "offerId": "rec_front",
+          "qty": 0,
+          "unitPriceUsd": 17,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_rec_back",
+          "offerId": "rec_back",
+          "qty": 0,
+          "unitPriceUsd": 7,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up1",
+          "offerId": "up1",
+          "qty": 1,
+          "unitPriceUsd": 47,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up2",
+          "offerId": "up2",
+          "qty": 1,
+          "unitPriceUsd": 37,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up3",
+          "offerId": "up3",
+          "qty": 1,
+          "unitPriceUsd": 17,
+          "gatewayId": "paggins"
+        }
+      ],
+      "adSpends": [
+        {
+          "id": "spend_07_gf2_prepaid",
+          "adAccountId": "fb_sdb_gf2",
+          "label": "SDB Comércio de Alimentos • GF2 (Pré-pago $15)",
+          "bankId": "itau_platinum",
+          "inputCurrency": "USD",
+          "amount": 15,
+          "iofAlreadyIncluded": false
+        },
+        {
+          "id": "spend_07_gf2_postpaid",
+          "adAccountId": "fb_sdb_gf2",
+          "label": "SDB Comércio de Alimentos • GF2 (Ciclo pós-pago $25)",
+          "bankId": "itau_platinum",
+          "inputCurrency": "BRL",
+          "amount": 95.38,
+          "iofAlreadyIncluded": false,
+          "ignoreInPrepaidWallet": true
+        }
+      ],
+      "extraCosts": [],
+      "notes": "Paygins (2 clientes = 5 itens, $155,00 bruto): Venda 1 ($27 Front -> -$3,40 taxa, -$4,05 ret., $19,55 saldo) + Venda 2 ($27 Front + 3 upsells $101 = $128 -> -$15,38 taxa, -$19,20 ret., $93,42 saldo). Total em saldo p/ sacar 09/12: $112,97 (+ $23,25 retenção). Retenção antiga de $40 liberou hoje (saldo anterior ficou -$9 até o saque de 09/12). Meta GF2 gastou R$ 185,39 + 3,5% IOF Itaú = R$ 191,88 (zerou os $15 pré-pagos e entrou no ciclo de $25).",
+      "updatedAt": 1796702227104
     }
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796613871801,
+  "lastUpdated": 1796702227682,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -220,6 +299,16 @@
       "status": "scheduled",
       "note": "Paygins (saque 09/12): $93,41 em saldo − $9,00 saldo negativo líquido = $84,41 livre (+ $19,20 em retenção)",
       "createdAt": 1796611575565
+    },
+    {
+      "id": "payout_2026_12_07_paygins",
+      "salesDate": "2026-12-07",
+      "scheduledDate": "2026-12-09",
+      "gatewayId": "paggins",
+      "amountBrl": 644.22,
+      "status": "scheduled",
+      "note": "Paygins (saque 09/12): $19,55 + $93,42 = $112,97 livre em saldo (+ $23,25 retenção 15%)",
+      "createdAt": 1796702227104
     }
   ],
   "adAccounts": [
