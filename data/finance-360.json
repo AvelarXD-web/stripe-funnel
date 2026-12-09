@@ -270,11 +270,81 @@
       "extraCosts": [],
       "notes": "Paygins (2 clientes = 5 itens, $155,00 bruto): Venda 1 ($27 Front -> -$3,40 taxa, -$4,05 ret., $19,55 saldo) + Venda 2 ($27 Front + 3 upsells $101 = $128 -> -$15,38 taxa, -$19,20 ret., $93,42 saldo). Total em saldo p/ sacar 09/12: $112,97 (+ $23,25 retenção). Retenção antiga de $40 liberou hoje (saldo anterior ficou -$9 até o saque de 09/12). Meta GF2 gastou R$ 185,39 + 3,5% IOF Itaú = R$ 191,88 (zerou os $15 pré-pagos e entrou no ciclo de $25).",
       "updatedAt": 1796702227104
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "usdRate": 5.70255,
+      "sales": [
+        {
+          "id": "base_front",
+          "offerId": "front",
+          "qty": 2,
+          "unitPriceUsd": 27,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_back",
+          "offerId": "back",
+          "qty": 0,
+          "unitPriceUsd": 19,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_rec_front",
+          "offerId": "rec_front",
+          "qty": 0,
+          "unitPriceUsd": 17,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_rec_back",
+          "offerId": "rec_back",
+          "qty": 0,
+          "unitPriceUsd": 7,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up1",
+          "offerId": "up1",
+          "qty": 1,
+          "unitPriceUsd": 47,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up2",
+          "offerId": "up2",
+          "qty": 1,
+          "unitPriceUsd": 37,
+          "gatewayId": "paggins"
+        },
+        {
+          "id": "base_up3",
+          "offerId": "up3",
+          "qty": 0,
+          "unitPriceUsd": 17,
+          "gatewayId": "paggins"
+        }
+      ],
+      "adSpends": [
+        {
+          "id": "spend_08_gf2_postpaid",
+          "adAccountId": "fb_sdb_gf2",
+          "label": "SDB Comércio de Alimentos • GF2",
+          "bankId": "itau_platinum",
+          "inputCurrency": "BRL",
+          "amount": 143.32,
+          "iofAlreadyIncluded": false,
+          "ignoreInPrepaidWallet": true
+        }
+      ],
+      "extraCosts": [],
+      "notes": "Paygins (2 clientes = 4 itens, $138,00 bruto): Cliente 1 Peru (S/ 423,38 | Front $27 + Up1 $47 + Up2 $37 = $111,00 -> -$12,88 taxa, -$16,65 ret., $81,47 saldo) + Cliente 2 (Front $27 -> -$3,40 taxa, -$4,05 ret., $19,55 saldo). Total em saldo p/ sacar 10/12: $101,02 (+ $20,70 retenção 15%). Tráfego Meta: R$ 143,32 + 3,5% IOF Itaú = R$ 148,34 (confirmar se rodou na GF2 no ciclo pós-pago).",
+      "updatedAt": 1796787478070
     }
   },
   "chargebacks": [],
   "companyCosts": [],
-  "lastUpdated": 1796702227682,
+  "lastUpdated": 1796787478715,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -309,6 +379,16 @@
       "status": "scheduled",
       "note": "Paygins (saque 09/12): $19,55 + $93,42 = $112,97 livre em saldo (+ $23,25 retenção 15%)",
       "createdAt": 1796702227104
+    },
+    {
+      "id": "payout_2026_12_08_paygins",
+      "salesDate": "2026-12-08",
+      "scheduledDate": "2026-12-10",
+      "gatewayId": "paggins",
+      "amountBrl": 576.07,
+      "status": "scheduled",
+      "note": "Paygins (saque 10/12): $81,47 + $19,55 = $101,02 livre em saldo (+ $20,70 retenção 15%)",
+      "createdAt": 1796787478070
     }
   ],
   "adAccounts": [
