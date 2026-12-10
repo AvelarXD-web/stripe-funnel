@@ -356,7 +356,7 @@
       "notes": "Saldo negativo de -$9,42 de estorno anterior antes de retomar as vendas (abatido automaticamente do repasse de 06/12)."
     }
   ],
-  "lastUpdated": 1796788290439,
+  "lastUpdated": 1796867812738,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -378,19 +378,21 @@
       "scheduledDate": "2026-12-09",
       "gatewayId": "paggins",
       "amountBrl": 478.96,
-      "status": "scheduled",
+      "status": "received",
       "note": "Paygins (saque 09/12): $93,41 em saldo − $9,42 estorno antigo = $83,99 livre (+ $19,20 em retenção)",
-      "createdAt": 1796611575565
+      "createdAt": 1796611575565,
+      "receivedDate": "2026-12-09"
     },
     {
       "id": "payout_2026_12_07_paygins",
       "salesDate": "2026-12-07",
       "scheduledDate": "2026-12-09",
       "gatewayId": "paggins",
-      "amountBrl": 644.22,
-      "status": "scheduled",
-      "note": "Paygins (saque 09/12): $19,55 + $93,42 = $112,97 livre em saldo (+ $23,25 retenção 15%)",
-      "createdAt": 1796702227104
+      "amountBrl": 644.27,
+      "status": "received",
+      "note": "Paygins (recebido 09/12): $112,98 livre em saldo (total do saque confirmado $196,97)",
+      "createdAt": 1796702227104,
+      "receivedDate": "2026-12-09"
     },
     {
       "id": "payout_2026_12_08_paygins",
