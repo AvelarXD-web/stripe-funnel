@@ -348,7 +348,7 @@
         {
           "id": "base_front",
           "offerId": "front",
-          "qty": 11,
+          "qty": 13,
           "unitPriceUsd": 27,
           "gatewayId": "paggins"
         },
@@ -376,21 +376,21 @@
         {
           "id": "base_up1",
           "offerId": "up1",
-          "qty": 5,
+          "qty": 7,
           "unitPriceUsd": 47,
           "gatewayId": "paggins"
         },
         {
           "id": "base_up2",
           "offerId": "up2",
-          "qty": 5,
+          "qty": 7,
           "unitPriceUsd": 37,
           "gatewayId": "paggins"
         },
         {
           "id": "base_up3",
           "offerId": "up3",
-          "qty": 2,
+          "qty": 3,
           "unitPriceUsd": 17,
           "gatewayId": "paggins"
         }
@@ -418,8 +418,8 @@
         }
       ],
       "extraCosts": [],
-      "notes": "Paygins (11 clientes, 23 itens = $751,00 bruto): 11 Fronts ($27) + 5 Access GPS ($47) + 5 Protección ($37) + 2 Plus Finale ($17). Países: EUA (5), México (3, sendo 1 SPEI), Panamá (1), Equador (1), Guatemala (1), Porto Rico (1) -> corrigindo: 4 EUA + 3 MX + 1 PA + 1 EC + 1 GT + 1 PR = 11 clientes. Taxas Paygins (8,9% + $1/item): -$89,84 | Retenção 15%: -$112,65 | Em saldo p/ sacar 11/12: ~$548,51. Tráfego GF2 (R$ 507,25 no tracker): $83,44 no Itaú (c/ spread 5,4% + IOF 3,5% = R$ 518,26) + $5,65 na Payoneer 1549 (0% IOF = R$ 32,17).",
-      "updatedAt": 1796872277853
+      "notes": "Paggins fechamento completo 09/12 (30 itens = $990,00 bruto): 13 Fronts ($27) + 7 Up1 ($47) + 7 Up2 ($37) + 3 Up3 ($17). Taxas Paggins (8,9% + $1/item): -$118,11 | Retenção 15%: -$148,50 | Em saldo p/ sacar em 11/12: $723,48 na tabela Paggins (~$723,39 cálculo direto). Tráfego GF2 (R$ 507,25 tracker): $83,44 Itaú Platinum (c/ spread+IOF = R$ 518,23) + $5,65 Payoneer ••••1549 (0% IOF = R$ 32,17).",
+      "updatedAt": 1796872994891
     }
   },
   "chargebacks": [],
@@ -436,7 +436,7 @@
       "notes": "Saldo negativo de -$9,42 de estorno anterior antes de retomar as vendas (abatido automaticamente do repasse de 06/12)."
     }
   ],
-  "lastUpdated": 1796872278323,
+  "lastUpdated": 1796872995108,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -479,9 +479,9 @@
       "salesDate": "2026-12-08",
       "scheduledDate": "2026-12-10",
       "gatewayId": "paggins",
-      "amountBrl": 576.07,
+      "amountBrl": 576.13,
       "status": "scheduled",
-      "note": "Paygins (saque 10/12): $81,47 + $19,55 = $101,02 livre em saldo (+ $20,70 retenção 15%)",
+      "note": "Paggins (saque 10/12 - 4 itens): $101,03 confirmado na agenda Paggins",
       "createdAt": 1796787478070
     },
     {
@@ -489,9 +489,9 @@
       "salesDate": "2026-12-09",
       "scheduledDate": "2026-12-11",
       "gatewayId": "paggins",
-      "amountBrl": 3127.91,
+      "amountBrl": 4125.68,
       "status": "scheduled",
-      "note": "Paygins (saque 11/12): 11 clientes / 23 itens ($751 bruto - $89,84 taxa - $112,65 ret. 15% = ~$548,51 livre em saldo)",
+      "note": "Paggins (saque 11/12 - 30 itens): $723,48 confirmado na agenda Paggins (+ $148,50 retenção 15%)",
       "createdAt": 1796872277853
     }
   ],
