@@ -423,7 +423,7 @@
     },
     "2026-12-10": {
       "date": "2026-12-10",
-      "usdRate": 5.70255,
+      "usdRate": 5.7709,
       "sales": [
         {
           "id": "base_front",
@@ -495,8 +495,8 @@
         }
       ],
       "extraCosts": [],
-      "notes": "Fechamento 10/12 (Paggins + Stripe): Paggins 3 pedidos / 9 itens ($283,00 bruto -> -$34,16 taxas -> -$42,45 retenção 15% = $206,39 em saldo, saque projetado p/ seg 14/12 por bug D+30). Stripe GFA 10 cobranças aprovadas via diagnostics: 9 Fronts ($27) + 1 Back ($19) = $262,00 bruto (~R$ 1.400,71 est. 3,99%+R$0,39+2%; confirmar R$ líquido exato e data repasse; atenção 2x $27 marangeliequiles@gmail.com). Tráfego GF2 100% Payoneer: R$ 639,33 tracker (~$112,29).",
-      "updatedAt": 1796963174854
+      "notes": "Fechamento 10/12 (Paggins + Stripe): Paggins 3 pedidos / 9 itens ($283,00 bruto -> -$34,16 taxas -> -$42,45 retenção 15% = $206,39 em saldo, saque projetado seg 14/12). Stripe GFA 10 cobranças aprovadas (9 Fronts $27 + 1 Back $19 = $262,00 bruto): Volume líquido confirmado na print da Stripe = R$ 1.417,47 (dólar do dia calibrado em R$ 5,7709 -> R$ 1.417,50 no motor; confirmar data do repasse e 2x $27 marangeliequiles@gmail.com). Tráfego GF2 100% Payoneer: R$ 639,33.",
+      "updatedAt": 1796963405352
     }
   },
   "chargebacks": [],
@@ -513,7 +513,7 @@
       "notes": "Saldo negativo de -$9,42 de estorno anterior antes de retomar as vendas (abatido automaticamente do repasse de 06/12)."
     }
   ],
-  "lastUpdated": 1796963194089,
+  "lastUpdated": 1796963405712,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -576,9 +576,9 @@
       "salesDate": "2026-12-10",
       "scheduledDate": "2026-12-14",
       "gatewayId": "paggins",
-      "amountBrl": 1176.95,
+      "amountBrl": 1191.06,
       "status": "scheduled",
-      "note": "Paggins 10/12 (3 pedidos / 9 itens): $206,39 em saldo (já pós-taxas -$34,16 e retenção 15% -$42,45). Painel Paggins c/ bug D+30; projetado p/ seg 14/12 (D+2 úteis).",
+      "note": "Paggins 10/12 (3 pedidos / 9 itens): $206,39 em saldo (já pós-taxas -$34,16 e retenção 15% -$42,45, cotação 10/12 R$ 5,7709). Painel Paggins c/ bug D+30; projetado p/ seg 14/12 (D+2 úteis).",
       "createdAt": 1796963174854
     }
   ],
