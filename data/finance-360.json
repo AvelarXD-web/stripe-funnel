@@ -495,7 +495,7 @@
         }
       ],
       "extraCosts": [],
-      "notes": "Fechamento 10/12 (Paggins + Stripe): Paggins 3 pedidos / 9 itens (,00 bruto -> -,16 taxas -> -,45 retenção 15% = ,39 em saldo, saque projetado p/ seg 14/12 por bug D+30). Stripe GFA 10 cobranças aprovadas via diagnostics: 9 Fronts () + 1 Back () = ,00 bruto (~R$ 1.400,71 est. 3,99%+Rzsh,39+2%; confirmar R$ líquido exato e data repasse; atenção 2x  marangeliequiles@gmail.com). Tráfego GF2 100% Payoneer: R$ 639,33 tracker (~,29).",
+      "notes": "Fechamento 10/12 (Paggins + Stripe): Paggins 3 pedidos / 9 itens ($283,00 bruto -> -$34,16 taxas -> -$42,45 retenção 15% = $206,39 em saldo, saque projetado p/ seg 14/12 por bug D+30). Stripe GFA 10 cobranças aprovadas via diagnostics: 9 Fronts ($27) + 1 Back ($19) = $262,00 bruto (~R$ 1.400,71 est. 3,99%+R$0,39+2%; confirmar R$ líquido exato e data repasse; atenção 2x $27 marangeliequiles@gmail.com). Tráfego GF2 100% Payoneer: R$ 639,33 tracker (~$112,29).",
       "updatedAt": 1796963174854
     }
   },
@@ -513,7 +513,7 @@
       "notes": "Saldo negativo de -$9,42 de estorno anterior antes de retomar as vendas (abatido automaticamente do repasse de 06/12)."
     }
   ],
-  "lastUpdated": 1796963175086,
+  "lastUpdated": 1796963194089,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -578,7 +578,7 @@
       "gatewayId": "paggins",
       "amountBrl": 1176.95,
       "status": "scheduled",
-      "note": "Paggins 10/12 (3 pedidos / 9 itens): ,39 em saldo (já pós-taxas -,16 e retenção 15% -,45). Painel Paggins c/ bug D+30; projetado p/ seg 14/12 (D+2 úteis).",
+      "note": "Paggins 10/12 (3 pedidos / 9 itens): $206,39 em saldo (já pós-taxas -$34,16 e retenção 15% -$42,45). Painel Paggins c/ bug D+30; projetado p/ seg 14/12 (D+2 úteis).",
       "createdAt": 1796963174854
     }
   ],
