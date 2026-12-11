@@ -436,7 +436,7 @@
       "notes": "Saldo negativo de -$9,42 de estorno anterior antes de retomar as vendas (abatido automaticamente do repasse de 06/12)."
     }
   ],
-  "lastUpdated": 1796872995108,
+  "lastUpdated": 1796961526842,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
@@ -481,7 +481,7 @@
       "gatewayId": "paggins",
       "amountBrl": 576.13,
       "status": "scheduled",
-      "note": "Paggins (saque 10/12 - 4 itens): $101,03 confirmado na agenda Paggins",
+      "note": "Paggins (era 10/12 - 4 itens, $101,03): ainda não liberado pela atualização da Paggins",
       "createdAt": 1796787478070
     },
     {
