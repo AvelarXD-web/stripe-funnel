@@ -500,7 +500,7 @@
     },
     "2026-12-11": {
       "date": "2026-12-11",
-      "usdRate": 5.7709,
+      "usdRate": 5.745,
       "sales": [
         {
           "id": "base_front",
@@ -552,10 +552,21 @@
           "gatewayId": "paggins"
         }
       ],
-      "adSpends": [],
+      "adSpends": [
+        {
+          "id": "spend_11_gf2_payoneer",
+          "adAccountId": "fb_sdb_gf2",
+          "label": "SDB Comércio de Alimentos • GF2 (Payoneer •••• 1549)",
+          "bankId": "usd_card",
+          "inputCurrency": "USD",
+          "amount": 117.21,
+          "iofAlreadyIncluded": true,
+          "ignoreInPrepaidWallet": true
+        }
+      ],
       "extraCosts": [],
-      "notes": "Dia 11/12 (parcial): Paggins R$ 0 (confirmado sem vendas). Stripe GFA 4 Fronts ($27) = $108,00 bruto via diagnostics (atenção: 3x $27 benitezayossoluisruben@gmail.com). Aguardando gasto de tráfego Meta Ads e Volume líquido real da Stripe de 11/12.",
-      "updatedAt": 1797093197033
+      "notes": "Fechamento 11/12: Paggins R$ 0 (sem vendas). Stripe GFA 4 Fronts ($27) = $108,00 bruto (~R$ 581,72 est. na cotação 5,7450; atenção 3x $27 benitezayossoluisruben@gmail.com). Tráfego GF2 (Payoneer): $117,21 USD (0% IOF/spread). Confirmar Volume líquido real na Stripe, data de repasse Stripe e se o gasto de $117,21 foi 100% GF2/Payoneer.",
+      "updatedAt": 1797093376566
     }
   },
   "chargebacks": [
@@ -632,7 +643,7 @@
       "notes": "Compra de BM na GG Contingência em 12/12 às 01:30 (R$ 197,00)."
     }
   ],
-  "lastUpdated": 1797093197513,
+  "lastUpdated": 1797093377212,
   "prepaidTopups": [
     {
       "id": "topup_init_sdb_gf2_15",
